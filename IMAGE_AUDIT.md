@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-11-27: **862**. With their own picture: **845** (98%). Showing the venue's logo instead: **7**. No picture at all: **10**.
+Current and upcoming events on 2026-11-28: **866**. With their own picture: **848** (98%). Showing the venue's logo instead: **7**. No picture at all: **11**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -14,6 +14,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `sf` | Marin Society of Artists | 3 | 1 | 2 | 0 |
+| `mtl` | Chiguer Art contemporain | 1 | 0 | 0 | 1 |
 | `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
@@ -24,7 +25,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Jessica Silverman Gallery** (`sf`)
 
-- [Clare Rojas: Have a Seat](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-11-14
+- [Clare Rojas: Have a Seat](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-11-28
 - [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-11-22
 - [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-11-22
 - [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-keobounpheng/): venue logo; page last checked 2026-11-24
@@ -46,9 +47,13 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [MSA All About Women 2026](https://www.marinsocietyofartists.org/all-about-women-2026): venue logo; page last checked 2026-11-18
 - [MSA Visionary Marin](https://www.marinsocietyofartists.org/visionarymarin): venue logo; page last checked 2026-11-18
 
+**Chiguer Art contemporain** (`mtl`)
+
+- [Sarah Maloney: Pastimes](https://chiguerartcontemporain.com/expositions/pastimes/): blank; page last checked 2026-11-28
+
 **Espace DÈS_** (`mtl`)
 
-- [Aurélie Painnecé: Ses souffles qui effleurent, ses clartés qui affleurent](https://espacedes.art): venue logo; page last checked 2026-11-22
+- [Ses souffles qui effleurent, ses clartés qui affleurent](https://espacedes.art): venue logo; page last checked 2026-11-28
 
 **Dia Chelsea** (`nyc`)
 
