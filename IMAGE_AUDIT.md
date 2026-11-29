@@ -4,13 +4,14 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-11-28: **866**. With their own picture: **848** (98%). Showing the venue's logo instead: **7**. No picture at all: **11**.
+Current and upcoming events on 2026-11-29: **863**. With their own picture: **842** (98%). Showing the venue's logo instead: **7**. No picture at all: **14**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
 | Region | Venue | Events | Own picture | Logo | None |
 |---|---|---:|---:|---:|---:|
 | `sf` | Jessica Silverman Gallery | 6 | 2 | 4 | 0 |
+| `mtl` | Art Mûr | 5 | 2 | 0 | 3 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `sf` | Marin Society of Artists | 3 | 1 | 2 | 0 |
@@ -30,11 +31,17 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-11-22
 - [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-keobounpheng/): venue logo; page last checked 2026-11-24
 
+**Art Mûr** (`mtl`)
+
+- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-11-29
+- [Holly King & David Hall](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-11-29
+- [David Garneau](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-11-29
+
 **Queens Museum** (`nyc`)
 
-- [¡Te Amo Porque S.O.S. Pueblo!: Altares Ocultos de Duelo y Memoria (Hidden Altars of Grief and Remembrance)](https://queensmuseum.org/exhibition/te-amo-porque-sos-pueblo-altares-ocultos-de-duelo-y-memoria-hidden-altars-of-grief-and-remembrance/): blank; page last checked 2026-11-15
-- [Community Ofrenda: Where Memory Becomes Home](https://queensmuseum.org/exhibition/community-ofrenda-altar-where-memory-becomes-home-2026/): blank; page last checked 2026-11-15
-- [Collection Spotlight: The Panorama Archives](https://queensmuseum.org/exhibition/collection-spotlight-the-panorama-archives-2026/): blank; page last checked 2026-11-15
+- [¡Te Amo Porque S.O.S. Pueblo!: Altares Ocultos de Duelo y Memoria (Hidden Altars of Grief and Remembrance)](https://queensmuseum.org/exhibition/te-amo-porque-sos-pueblo-altares-ocultos-de-duelo-y-memoria-hidden-altars-of-grief-and-remembrance/): blank; page last checked 2026-11-29
+- [Community Ofrenda: Where Memory Becomes Home](https://queensmuseum.org/exhibition/community-ofrenda-altar-where-memory-becomes-home-2026/): blank; page last checked 2026-11-29
+- [Collection Spotlight: The Panorama Archives](https://queensmuseum.org/exhibition/collection-spotlight-the-panorama-archives-2026/): blank; page last checked 2026-11-29
 
 **Adams and Ollman** (`pdx`)
 
@@ -57,7 +64,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Dia Chelsea** (`nyc`)
 
-- [David Lamelas: The Machine](https://diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition): blank; page last checked 2026-11-15
+- [David Lamelas: The Machine](https://diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition): blank; page last checked 2026-11-29
 
 **Nationale** (`pdx`)
 
@@ -65,7 +72,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Portland Art Museum** (`pdx`)
 
-- [Titus Kaphar: Ascension](https://portlandartmuseum.org/event/titus-kaphar-ascension/): blank; page last checked 2026-11-15
+- [Titus Kaphar: Ascension](https://portlandartmuseum.org/event/titus-kaphar-ascension/): blank; page last checked 2026-11-29
 
 **Cooper Cole** (`tor`)
 
