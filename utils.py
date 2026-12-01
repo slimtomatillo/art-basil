@@ -284,6 +284,7 @@ PROXY_SLOW_REFRESH_DAYS = 8
 PROXY_SLOW_VENUES = frozenset({
     "Gagosian", "Dia Chelsea", "El Museo del Barrio", "Asia Society Museum",
     "SFAC Galleries", "Marin Civic Center", "Armory Center for the Arts", "David Zwirner",
+    "Gagosian Beverly Hills",
 })
 
 def proxy_refresh_days(venue):

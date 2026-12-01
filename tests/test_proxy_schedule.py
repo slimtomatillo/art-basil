@@ -195,6 +195,23 @@ class SlowVenueTest(unittest.TestCase):
         for venue in utils.PROXY_SLOW_VENUES:
             self.assertEqual(main.PROXIED_VENUES[venue], [venue])    # the stale check goes by the data's venue name
 
+    def test_every_scraper_that_reads_a_proxied_site_is_on_the_schedule(self):
+        # Gagosian Beverly Hills read gagosian.com through the proxy but was left out of PROXIED_VENUES,
+        # so it ran every day (about 1,500 credits a month) until 2026-12
+        import inspect
+        import re
+        venues, _ = main.get_venue_scrapers()
+        missing = []
+        for venue, scraper in venues.items():
+            src = ''.join(inspect.getsource(inspect.getmodule(s)) for s in (scraper if isinstance(scraper, list) else [scraper]))
+            hosts = [h for h in utils.PROXY_DOMAINS if re.search(r'//' + re.escape(h) + r'[/\'"]', src)]
+            if hosts and venue not in main.PROXIED_VENUES:
+                missing.append((venue, hosts))
+        self.assertEqual(missing, [])
+
+    def test_gagosian_beverly_hills_refreshes_every_eight_days(self):
+        self.assertEqual(utils.proxy_refresh_days('Gagosian Beverly Hills'), 8)
+
     def test_the_stale_check_waits_for_a_slow_venue(self):
         import scraper_health
         self.assertEqual(scraper_health.stale_after_days('Brooklyn Museum'), 7)

@@ -83,6 +83,9 @@ PROXIED_VENUES = {
     "Museum of Modern Art": ["Museum of Modern Art"],
     "Brooklyn Museum": ["Brooklyn Museum"],
     "Gagosian": ["Gagosian"],
+    # Los Angeles: reads the same two gagosian.com pages (50 credits) for its Beverly Hills shows. It was missing
+    # from this list, so it was fetched every day (about 1,500 credits a month); now every 8 days (utils.PROXY_SLOW_VENUES)
+    "Gagosian Beverly Hills": ["Gagosian Beverly Hills"],
     "Hauser & Wirth": ["Hauser & Wirth"],
     "Asia Society Museum": ["Asia Society Museum"],
     "El Museo del Barrio": ["El Museo del Barrio"],
