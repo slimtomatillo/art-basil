@@ -1,6 +1,6 @@
 # Running Art Basil and Peach Tart at the same time
 
-Status: **built, not live.** Nothing here touches `docs/` or the Art Basil site.
+Status: **live at peachtart.com** (hidden from search engines while `noindex` is on). Nothing here touches `docs/` or the Art Basil site.
 
 ## How it works
 

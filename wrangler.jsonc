@@ -9,11 +9,11 @@
     // Pages-style URLs: /sf/ serves sf/index.html, and a missing page shows 404.html
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
-  // Turn this on once peachtart.com is on Cloudflare DNS. Until then the site is at
-  // peach-tart.<your-subdomain>.workers.dev.
-  // ,"routes": [
-  //   { "pattern": "peachtart.com", "custom_domain": true },
-  //   { "pattern": "www.peachtart.com", "custom_domain": true }
-  // ]
+  },
+  // peachtart.com is on Cloudflare DNS, so Cloudflare adds the DNS records and the HTTPS
+  // certificate when this deploys. The site is also still at peach-tart.<subdomain>.workers.dev.
+  "routes": [
+    { "pattern": "peachtart.com", "custom_domain": true },
+    { "pattern": "www.peachtart.com", "custom_domain": true }
+  ]
 }
