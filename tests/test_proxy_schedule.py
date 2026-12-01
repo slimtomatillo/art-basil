@@ -216,3 +216,70 @@ class SlowVenueTest(unittest.TestCase):
         import scraper_health
         self.assertEqual(scraper_health.stale_after_days('Brooklyn Museum'), 7)
         self.assertEqual(scraper_health.stale_after_days('Gagosian'), 11)
+
+
+class SharedFetchTest(unittest.TestCase):
+    """Gagosian's New York and Beverly Hills scrapers read the same two proxied pages: they run on the same days
+    (main.PROXY_SHARED_FETCH) and the second reads the pages from the run's cache (utils.PROXY_PAGE_CACHE)."""
+    URL = 'https://gagosian.com/exhibitions/'
+
+    def setUp(self):
+        for name, value in (('ZENROWS_API_KEY', 'test-key'), ('PROXY_EXHAUSTED', False)):
+            patcher = mock.patch.object(utils, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        self.addCleanup(setattr, utils, 'PROXY_PAGE_CACHE', None)
+
+    def fetch_twice(self):
+        page = mock.Mock(status_code=200, content=b'<html><title>Exhibitions</title><body>shows</body></html>',
+                         text='', headers={})
+        with mock.patch.object(utils, '_proxy_get', return_value=page) as proxy_get:
+            first, second = utils.fetch_and_parse(self.URL), utils.fetch_and_parse(self.URL)
+        self.assertEqual(first.title.get_text(), 'Exhibitions')
+        self.assertEqual(second.title.get_text(), 'Exhibitions')
+        return proxy_get.call_count
+
+    def test_a_run_fetches_a_proxied_page_once(self):
+        utils.PROXY_PAGE_CACHE = {}
+        self.assertEqual(self.fetch_twice(), 1)
+
+    def test_without_a_run_every_call_fetches(self):
+        utils.PROXY_PAGE_CACHE = None
+        self.assertEqual(self.fetch_twice(), 2)
+
+    def test_a_failed_fetch_is_not_kept(self):
+        utils.PROXY_PAGE_CACHE = {}
+        refused = mock.Mock(status_code=403, content=b'', text='blocked', headers={})
+        refused.raise_for_status.side_effect = utils.requests.HTTPError('403')
+        with mock.patch.object(utils, '_proxy_get', return_value=refused):
+            self.assertIsNone(utils.fetch_and_parse(self.URL))
+        self.assertEqual(utils.PROXY_PAGE_CACHE, {})
+
+    def due_this_run(self, due_venues, asks):
+        decided = {}
+        with mock.patch.object(main, 'proxy_refresh_due', side_effect=lambda region, venue: venue in due_venues):
+            return [main.proxy_due_this_run(region, venue, decided) for region, venue in asks]
+
+    def test_both_run_when_either_is_due(self):
+        asks = [('la', 'Gagosian Beverly Hills'), ('nyc', 'Gagosian')]
+        self.assertEqual(self.due_this_run({'Gagosian'}, asks), [True, True])
+        self.assertEqual(self.due_this_run({'Gagosian Beverly Hills'}, asks), [True, True])
+        self.assertEqual(self.due_this_run(set(), asks), [False, False])
+
+    def test_the_answer_holds_for_the_whole_run(self):
+        # Beverly Hills runs first and makes its own data fresh; New York must still run
+        decided, due = {}, {'Gagosian Beverly Hills'}
+        with mock.patch.object(main, 'proxy_refresh_due', side_effect=lambda region, venue: venue in due):
+            self.assertTrue(main.proxy_due_this_run('la', 'Gagosian Beverly Hills', decided))
+            due.clear()
+            self.assertTrue(main.proxy_due_this_run('nyc', 'Gagosian', decided))
+
+    def test_other_venues_keep_their_own_schedule(self):
+        self.assertEqual(self.due_this_run({'Gagosian'}, [('nyc', 'Brooklyn Museum')]), [False])
+
+    def test_every_group_member_is_a_proxied_scraper_in_its_region(self):
+        _, venue_to_region = main.get_venue_scrapers()
+        for group in main.PROXY_SHARED_FETCH:
+            for region, venue in group:
+                self.assertIn(venue, main.PROXIED_VENUES)
+                self.assertEqual(venue_to_region[venue], region)

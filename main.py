@@ -112,6 +112,23 @@ def proxy_refresh_due(region, venue, now=None):
               for e in db.get(data_venue, {}).values() if e.get('last_updated')]
     return not stamps or now - max(stamps) >= proxy_min_age(venue)
 
+# Proxied venues whose scrapers read the same pages, as (region, venue) pairs. When one of a group is due, all of it
+# runs in that run, so the members stay on the same days and the later ones read the pages from utils.PROXY_PAGE_CACHE
+# at no cost. Gagosian: both scrapers read gagosian.com's Current and Upcoming pages (50 credits) and keep their own city.
+PROXY_SHARED_FETCH = [
+    frozenset({('nyc', 'Gagosian'), ('la', 'Gagosian Beverly Hills')}),
+]
+
+def proxy_due_this_run(region, venue, decided):
+    """proxy_refresh_due, but a venue in a PROXY_SHARED_FETCH group is due when any of its group is. The group's answer is
+    worked out once and kept in `decided` (one dict per run), because the first member to run makes its own data fresh."""
+    for group in PROXY_SHARED_FETCH:
+        if (region, venue) in group:
+            if group not in decided:
+                decided[group] = any(proxy_refresh_due(r, v) for r, v in sorted(group))
+            return decided[group]
+    return proxy_refresh_due(region, venue)
+
 def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=None):
     """Return dictionary of venue:scraper pairs and venue-to-region mapping"""
     all_scrapers = {
@@ -374,6 +391,8 @@ def main(env='prod', selected_regions=None, selected_venues=None, skip_venues=No
     # follows) - a site redesign in one venue would otherwise lose the whole day's
     # data for every region. Crashes are collected and reported below.
     failed = []
+    utils.PROXY_PAGE_CACHE = {}     # proxied pages are fetched once per run (PROXY_SHARED_FETCH)
+    shared_due = {}
     for venue, scraper in venues.items():
         region = venue_to_region[venue]
         # A venue named on the command line fetches everything, past pages included
@@ -386,7 +405,7 @@ def main(env='prod', selected_regions=None, selected_venues=None, skip_venues=No
             if utils.PROXY_EXHAUSTED:
                 logging.warning(f"[{region}] Skipping {venue}: the ZenRows account is out of credits; existing data kept.")
                 continue
-            if not proxy_refresh_due(region, venue):
+            if not proxy_due_this_run(region, venue, shared_due):
                 logging.info(f"[{region}] Skipping {venue}: refreshed recently (this venue refreshes about every {utils.proxy_refresh_days(venue)} days); existing data kept.")
                 continue
         logging.info(f"[{region}] Starting scrape for {venue}")
@@ -403,6 +422,7 @@ def main(env='prod', selected_regions=None, selected_venues=None, skip_venues=No
             # between shows (WEBSITE-123)
             logging.warning(f"[{region}] {venue} stored no events; fetched {utils.fetch_summary()}")
         logging.info(f"[{region}] Finished scrape for {venue}")
+    utils.PROXY_PAGE_CACHE = None
 
     if env == 'prod' and write_summary:
         # Give image-less current and upcoming events a picture from their own page (images.py).

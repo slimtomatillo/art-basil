@@ -268,6 +268,11 @@ PROXY_JS_RETRY_HOSTS = frozenset({'www.moma.org'})
 # How many pages were fetched a second time with js_render in this run (descriptions.py adds their credits to its report)
 PROXY_JS_RETRIES = 0
 
+# Pages already fetched through the proxy in this run, by URL (their raw HTML). main.py turns it on for a run (an empty
+# dict); None, the default, means off, so tests and one-off calls always fetch. Lets two scrapers that read the same
+# page (Gagosian's New York and Beverly Hills scrapers, main.PROXY_SHARED_FETCH) pay for it once.
+PROXY_PAGE_CACHE = None
+
 # Proxied venues are refreshed about every PROXY_REFRESH_DAYS days (main.py). Their
 # "past exhibitions" pages change rarely but cost as much as any other page, so they
 # are pulled on every second refresh only, about every 8 days. Which refreshes those
@@ -394,6 +399,13 @@ def fetch_and_parse(url, headers=None):
     proxy_params = PROXY_DOMAINS.get(urlparse(url).netloc)
     started = time.monotonic()
 
+    if proxy_params and ZENROWS_API_KEY and PROXY_PAGE_CACHE is not None and url in PROXY_PAGE_CACHE:
+        content = PROXY_PAGE_CACHE[url]
+        logging.info(f"Reusing {url}, fetched through the proxy earlier in this run (no credits).")
+        soup = BeautifulSoup(content, 'html.parser')
+        _note_fetch(url, 'reused', len(content), soup.title.get_text(' ', strip=True) if soup.title else '', '', 0.0)
+        return soup
+
     try:
         if proxy_params and ZENROWS_API_KEY:
             if PROXY_EXHAUSTED:
@@ -427,6 +439,8 @@ def fetch_and_parse(url, headers=None):
         _note_fetch(url, response.status_code, len(getattr(response, 'content', b'') or b''),
                     '', (getattr(response, 'headers', None) or {}).get('Server', ''), time.monotonic() - started)
         response.raise_for_status()
+        if proxy_params and ZENROWS_API_KEY and PROXY_PAGE_CACHE is not None:
+            PROXY_PAGE_CACHE[url] = response.content
         soup = BeautifulSoup(response.content, 'html.parser')
         if not (proxy_params and ZENROWS_API_KEY) and _looks_empty(soup):
             logging.warning(f"{url} came back nearly empty ({len(response.content)} bytes); trying once more.")
