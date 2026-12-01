@@ -38,8 +38,8 @@
     "CNAME"
   ],
   "overlay": {
-    "images/logo.svg": "rebrand/assets/logo-oneline-black.svg",
-    "images/logo.png": "rebrand/assets/logo-oneline-black.png",
+    "images/logo.svg": "rebrand/assets/logo-oneline-black-underline.svg",
+    "images/logo.png": "rebrand/assets/logo-oneline-black-underline.png",
     "images/favicon.svg": "rebrand/assets/favicon.svg",
     "images/favicon.ico": "rebrand/assets/favicon.ico",
     "favicon.ico": "rebrand/assets/favicon.ico",
