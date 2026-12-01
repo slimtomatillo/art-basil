@@ -1,0 +1,19 @@
+// Cloudflare Worker that serves the Peach Tart copy of the site (built by build_brand.py into
+// dist/peachtart). Static files only: there is no Worker script, so serving them costs nothing.
+// See rebrand/DUAL_SITE.md for setup.
+{
+  "name": "peach-tart",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/peachtart",
+    // Pages-style URLs: /sf/ serves sf/index.html, and a missing page shows 404.html
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+  // Turn this on once peachtart.com is on Cloudflare DNS. Until then the site is at
+  // peach-tart.<your-subdomain>.workers.dev.
+  // ,"routes": [
+  //   { "pattern": "peachtart.com", "custom_domain": true },
+  //   { "pattern": "www.peachtart.com", "custom_domain": true }
+  // ]
+}

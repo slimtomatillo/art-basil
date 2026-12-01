@@ -1,0 +1,89 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import build_brand
+
+ROOT = Path(build_brand.ROOT)
+BRAND = json.loads((ROOT / 'brands' / 'peachtart.json').read_text(encoding='utf-8'))
+
+
+class BuildBrandTest(unittest.TestCase):
+    def build(self, files, brand=BRAND):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
+        src, dst = tmp / 'docs', tmp / 'out'
+        for rel, text in files.items():
+            p = src / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding='utf-8')
+        hits = build_brand.build(brand, src, dst)
+        return dst, hits
+
+    def test_renames_text_domain_and_storage_keys(self):
+        dst, hits = self.build({
+            'index.html': '<html><head><title>Art Basil</title><link rel="canonical" href="https://artbasil.info/"></head></html>',
+            'a.js': "const K = 'artbasil.fx'; const H = ['artbasil.info', 'www.artbasil.info'];",
+        })
+        self.assertEqual(hits, [])
+        html = (dst / 'index.html').read_text()
+        self.assertIn('<title>Peach Tart</title>', html)
+        self.assertIn('https://peachtart.com/', html)
+        js = (dst / 'a.js').read_text()
+        self.assertIn("'peachtart.fx'", js)
+        self.assertIn("'www.peachtart.com'", js)
+
+    def test_footer_drops_art_basel(self):
+        dst, hits = self.build({
+            'siteFooter.js': "const TEXT = 'Art Basil is an independent guide and isn\\'t affiliated with Art Basel or endorsed by any of the venues listed. ';"})
+        self.assertEqual(hits, [])
+        text = (dst / 'siteFooter.js').read_text()
+        self.assertIn("Peach Tart is an independent guide and isn\\'t endorsed by any of the venues listed.", text)
+        self.assertNotIn('Basel', text)
+
+    def test_contact_email_is_kept(self):
+        dst, hits = self.build({'a.js': "const E = 'info.artbasil@gmail.com'; // Art Basil"})
+        self.assertEqual(hits, [])
+        text = (dst / 'a.js').read_text()
+        self.assertIn('info.artbasil@gmail.com', text)
+        self.assertIn('// Peach Tart', text)
+
+    def test_noindex_tag_and_header(self):
+        dst, _ = self.build({'index.html': '<html><head><title>x</title></head></html>'})
+        self.assertIn('<meta name="robots" content="noindex">', (dst / 'index.html').read_text())
+        self.assertIn('X-Robots-Tag: noindex', (dst / '_headers').read_text())
+        off = dict(BRAND, noindex=False)
+        dst2, _ = self.build({'index.html': '<html><head></head></html>'}, off)
+        self.assertNotIn('noindex', (dst2 / 'index.html').read_text())
+        self.assertFalse((dst2 / '_headers').exists())
+
+    def test_data_and_vendor_left_alone_except_whats_new(self):
+        dst, hits = self.build({
+            'data/sf_events.json': '{"x": "Art Basil"}',
+            'vendor/lib.js': '// Art Basil',
+            'data/whats_new.json': '[{"text": "Art Basil is new"}]',
+        }, dict(BRAND, overlay={}))
+        self.assertEqual(hits, [])
+        self.assertIn('Art Basil', (dst / 'data/sf_events.json').read_text())
+        self.assertIn('Art Basil', (dst / 'vendor/lib.js').read_text())
+        self.assertIn('Peach Tart is new', (dst / 'data/whats_new.json').read_text())
+
+    def test_leftover_old_name_is_reported(self):
+        brand = dict(BRAND, replace=[['Art Basil', 'Peach Tart']], overlay={})
+        _, hits = self.build({'x.html': '<p>Art Basel</p><p>art basil</p>'}, brand)
+        self.assertEqual(len(hits), 2)
+
+    def test_cname_dropped_and_images_overlaid(self):
+        dst, _ = self.build({'CNAME': 'artbasil.info', 'index.html': '<head></head>', 'images/logo.svg': '<svg>old</svg>'})
+        self.assertFalse((dst / 'CNAME').exists())
+        self.assertIn('peach', (dst / 'images/logo.svg').read_text().lower())
+
+    def test_real_site_builds_clean(self):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
+        self.assertEqual(build_brand.build(BRAND, ROOT / 'docs', tmp / 'out'), [])
+
+
+if __name__ == '__main__':
+    unittest.main()

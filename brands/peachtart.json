@@ -1,0 +1,50 @@
+{
+  "_about": "Peach Tart copy of the site. Built from docs/ by build_brand.py; nothing in docs/ is changed. Replacements run in order and are plain text, not patterns.",
+  "output": "dist/peachtart",
+  "noindex": true,
+  "replace": [
+    [
+      "isn\\'t affiliated with Art Basel or endorsed",
+      "isn\\'t endorsed"
+    ],
+    [
+      "artbasil.info",
+      "peachtart.com"
+    ],
+    [
+      "artBasilAnalytics",
+      "peachTartAnalytics"
+    ],
+    [
+      "artbasil.",
+      "peachtart."
+    ],
+    [
+      "Art Basil",
+      "Peach Tart"
+    ],
+    [
+      "width: min(460px, 100%); height: auto",
+      "width: min(430px, 100%); height: auto"
+    ]
+  ],
+  "keep": [
+    "info.artbasil@gmail.com"
+  ],
+  "also_rewrite": [
+    "data/whats_new.json"
+  ],
+  "drop": [
+    "CNAME"
+  ],
+  "overlay": {
+    "images/logo.svg": "rebrand/assets/logo-oneline-black-underline.svg",
+    "images/logo.png": "rebrand/assets/logo-oneline-black-underline.png",
+    "images/favicon.svg": "rebrand/assets/favicon.svg",
+    "images/favicon.ico": "rebrand/assets/favicon.ico",
+    "favicon.ico": "rebrand/assets/favicon.ico",
+    "images/apple-touch-icon.png": "rebrand/assets/apple-touch-icon.png",
+    "images/og-image.png": "rebrand/assets/og-image.png"
+  },
+  "forbidden": "art ?basil|art ?basel"
+}
