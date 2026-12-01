@@ -1,0 +1,28 @@
+# Running Art Basil and Peach Tart at the same time
+
+Status: **built, not live.** Nothing here touches `docs/` or the Art Basil site.
+
+## How it works
+
+- `docs/` stays the one source for the site. `python build_brand.py peachtart` reads `brands/peachtart.json` and writes a re-branded copy to `dist/peachtart/` (ignored by git): new name, domain, storage keys, footer line, logo, favicon and share image.
+- The copy has a `noindex` tag and header so search engines skip it. Set `"noindex": false` in the brand file when you want it found.
+- The build fails if "Art Basil", "Art Basel" or "artbasil" is left anywhere in the copy (the contact email is kept on purpose, see below).
+- `wrangler.jsonc` publishes `dist/peachtart/` as a Cloudflare Worker with static assets. `.github/workflows/deploy-peachtart.yml` builds and deploys after pushes to `main` that touch the site and after each daily scrape. It does nothing until the `CLOUDFLARE_API_TOKEN` secret exists.
+- Both sites read event data from the same place (`raw.githubusercontent.com/.../main/`), so they always agree.
+
+## What is shared on purpose, for now
+
+- **Contact email and Web3Forms key:** the forms still go to `info.artbasil@gmail.com`. Form emails say "Peach Tart" in the subject. Change this in `brands/peachtart.json` ("keep") and `docs/web3forms.js` when there is a Peach Tart address and key.
+- **Google Analytics:** same measurement ID, so both sites report into one property.
+- **GitHub repo name** stays `art-basil`.
+
+## To go live (needs you)
+
+1. Cloudflare account. Create an API token (Workers edit), and add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` as GitHub repo secrets.
+2. Try it first without the domain: `npm i -g wrangler`, `python build_brand.py peachtart`, `wrangler deploy` (or run the workflow by hand). It appears at `peach-tart.<subdomain>.workers.dev`.
+3. Put `peachtart.com` on Cloudflare DNS (change the nameservers at the registrar, or transfer it). Then uncomment `routes` in `wrangler.jsonc` and deploy again.
+4. When ready for visitors, set `noindex` to false, and decide what happens to artbasil.info (keep, or redirect to the new domain; the redirect needs that domain on Cloudflare too).
+
+## Merging this branch
+
+Merging adds files outside `docs/` only, so the Art Basil site does not change. Per `CLAUDE.md`, a visitor-facing What's new entry goes in the PR that makes Peach Tart public, not this one.
