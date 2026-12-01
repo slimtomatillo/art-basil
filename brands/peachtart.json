@@ -3,18 +3,43 @@
   "output": "dist/peachtart",
   "noindex": true,
   "replace": [
-    ["isn\\'t affiliated with Art Basel or endorsed", "isn\\'t endorsed"],
-    ["artbasil.info", "peachtart.com"],
-    ["artBasilAnalytics", "peachTartAnalytics"],
-    ["artbasil.", "peachtart."],
-    ["Art Basil", "Peach Tart"]
+    [
+      "isn\\'t affiliated with Art Basel or endorsed",
+      "isn\\'t endorsed"
+    ],
+    [
+      "artbasil.info",
+      "peachtart.com"
+    ],
+    [
+      "artBasilAnalytics",
+      "peachTartAnalytics"
+    ],
+    [
+      "artbasil.",
+      "peachtart."
+    ],
+    [
+      "Art Basil",
+      "Peach Tart"
+    ],
+    [
+      "width: min(460px, 100%); height: auto",
+      "width: min(250px, 100%); height: auto"
+    ]
   ],
-  "keep": ["info.artbasil@gmail.com"],
-  "also_rewrite": ["data/whats_new.json"],
-  "drop": ["CNAME"],
+  "keep": [
+    "info.artbasil@gmail.com"
+  ],
+  "also_rewrite": [
+    "data/whats_new.json"
+  ],
+  "drop": [
+    "CNAME"
+  ],
   "overlay": {
-    "images/logo.svg": "rebrand/assets/logo-framed.svg",
-    "images/logo.png": "rebrand/assets/logo-framed.png",
+    "images/logo.svg": "rebrand/assets/logo-oneline-black.svg",
+    "images/logo.png": "rebrand/assets/logo-oneline-black.png",
     "images/favicon.svg": "rebrand/assets/favicon.svg",
     "images/favicon.ico": "rebrand/assets/favicon.ico",
     "favicon.ico": "rebrand/assets/favicon.ico",
