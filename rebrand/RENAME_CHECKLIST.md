@@ -48,7 +48,7 @@ GitHub Pages serves **one** custom domain per repo, so the old domain can't just
 ## 5. Brand assets (`docs/images/`)
 
 Final art is drawn: see `rebrand/assets/` (outlined lettering, no font needed).
-- [ ] `docs/images/logo.svg` and `logo.png` ← `assets/logo-framed.*` (main) or `logo-swipe.*` (narrow header). Check the header `<img>` height and the `alt` text.
+- [ ] `docs/images/logo.svg` and `logo.png` ← `assets/logo-oneline-black.*` (chosen for now; the build does this), with `logo-framed.*` and `logo-swipe.*` kept for later. Check the header `<img>` height and the `alt` text.
 - [ ] `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` ← `assets/favicon.svg`, `favicon.ico`, `apple-touch-icon.png`.
 - [ ] `og-image.png` ← `assets/og-image.png`.
 - [ ] Check the region pickers and any inline images that embed the old logo.
