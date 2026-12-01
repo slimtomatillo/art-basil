@@ -26,10 +26,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:42",
+            "last_updated": "2026-12-01 02:38:51",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "399bd25f71ca9c7d16545f275b9396ea"
+            "hash": "4e9a115934b6fdca64b692123d1ac9a0"
         },
         "UnEarthed: Nicola L\u00f3pez-Elizabeth Leach Gallery": {
             "name": "UnEarthed: Nicola L\u00f3pez",
@@ -58,10 +58,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:42",
+            "last_updated": "2026-12-01 02:38:51",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "b285b02074cadc75b3aa174af042aed9"
+            "hash": "0d2bca4f21f42daf10c95e87e5a40f2b"
         }
     },
     "Russo Lee Gallery": {
@@ -154,10 +154,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:44",
+            "last_updated": "2026-12-01 02:38:53",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "8558c528fdb8c2f04e3cdb093961d0b8"
+            "hash": "6368a18eb114db4a04e70eacf9d5079d"
         },
         "Northwest Masters: Works from Estates & Private Collections-Russo Lee Gallery": {
             "name": "Northwest Masters: Works from Estates & Private Collections",
@@ -185,10 +185,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:44",
+            "last_updated": "2026-12-01 02:38:53",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "9c65a5bfa151d3cbcf9082765e73483a"
+            "hash": "729943aa9ee89200f1d752103508e4a5"
         }
     },
     "Froelick Gallery": {
@@ -264,9 +264,9 @@
                 "exhibition",
                 "future",
                 "gallery",
-                "free",
                 "printmaking",
-                "indigenous"
+                "indigenous",
+                "free"
             ],
             "phase": "future",
             "dates": {
@@ -284,10 +284,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:49",
+            "last_updated": "2026-12-01 02:38:57",
+            "description_source": "page",
             "description_checked": "2026-11-29",
-            "hash": "cce4f8088304eb1be79aaca253fb8a51",
-            "description_source": "page"
+            "hash": "3f1868e5bbeaa2451c45aa140ec2ac42"
         }
     },
     "Augen Gallery": {
@@ -318,9 +318,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:50",
+            "last_updated": "2026-12-01 02:38:58",
             "description_checked": "2026-11-29",
-            "hash": "c6da1b28d8e4a0787a3c526dd5b63372"
+            "hash": "bc051637ba286297fcfc8bab87981a96"
         }
     },
     "PDX Contemporary Art": {
@@ -384,11 +384,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:51",
+            "last_updated": "2026-12-01 02:38:58",
+            "description_source": "page",
             "description_checked": "2026-11-29",
             "image_checked": "2026-11-15",
-            "hash": "7e489eb06ee9ea176f67c9ef3e5d91e3",
-            "description_source": "page"
+            "hash": "40707bf26028d1e6ab7a99b847de3820"
         }
     },
     "Blue Sky Gallery": {
@@ -455,6 +455,38 @@
             "description_source": "page",
             "description_checked": "2026-11-15",
             "hash": "f70c103c61d225f8d83b1266ec7c2861"
+        },
+        "In Their Own Words-Blue Sky Gallery": {
+            "name": "In Their Own Words",
+            "venue": "Blue Sky Gallery",
+            "description": "Looking at the world through someone else\u2019s eyes is the definition of empathy, but it\u2019s also the definition of photography. Lots of people talk about the homeless, but very few take the care to listen to them. When passing an unhoused person in the street, it\u2019s an unusual person who will even look at him or her, much less talk to them.",
+            "tags": [
+                "exhibition",
+                "future",
+                "gallery",
+                "free",
+                "photography"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2026-12-03",
+                "end": "2027-01-02"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.blueskygallery.org/gallery-exhibitions/2026/in-their-own-words",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://images.weserv.nl/?url=images.squarespace-cdn.com%2Fcontent%2Fv1%2F58fbed77f5e2316109a0d3ed%2F1796077529731-BR75XQPBZPYUEF7X371D%2F2d.jpg&w=640&we&output=jpg&q=80",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-01 02:38:59",
+            "hash": "1a79cac210c340aaa2dcf9aba486cda0",
+            "description_checked": "2026-12-01",
+            "description_source": "page"
         }
     },
     "Oregon Jewish Museum and Center for Holocaust Education": {
@@ -464,10 +496,10 @@
             "description": "What does civic participation look like? How do communities shape the places where they live? How We Show Up explores the many ways Jews in Oregon have participated in public life\u2014from building towns and holding office in the nineteenth century to advocating for civil rights, immigrant communities, and social justice...",
             "tags": [
                 "exhibition",
-                "current",
-                "museum"
+                "museum",
+                "past"
             ],
-            "phase": "current",
+            "phase": "past",
             "dates": {
                 "start": "2026-06-28",
                 "end": "2026-11-29"
@@ -495,10 +527,10 @@
             "description": "One Nation brings together contemporary artists who explore the ideals and contradictions embedded in the American promise. Drawing on the national motto E Pluribus Unum \u2014 \u201cOut of Many, One\u201d \u2014 the exhibition reflects on how a diverse society strives toward unity while confronting social, political, and cultural divisions....",
             "tags": [
                 "exhibition",
-                "current",
-                "museum"
+                "museum",
+                "past"
             ],
-            "phase": "current",
+            "phase": "past",
             "dates": {
                 "start": "2026-06-28",
                 "end": "2026-11-29"
@@ -546,11 +578,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "0b5cf77260829c17b9351a7f35024bde"
+            "hash": "ed70c5f610302db8e7c47907ccb43d8d"
         }
     },
     "Portland Art Museum": {
@@ -580,14 +612,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "1ba0621fa4b8aaca9037ea1753168525"
+            "hash": "312db4a95a73049e2ccdd09ff36f6bf0"
         },
         "Mickalene Thomas: Do I Look Like a Lady? (Comedians and Singers)-Portland Art Museum": {
             "name": "Mickalene Thomas: Do I Look Like a Lady? (Comedians and Singers)",
@@ -651,14 +683,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "05fd07c34c80c5b66ebf23f481287691"
+            "hash": "2642a3f24de189cd8382adb31b98285b"
         },
         "Facing Ourselves-Portland Art Museum": {
             "name": "Facing Ourselves",
@@ -685,14 +717,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "6d2f416a224d471cddc4a5aea481acd3"
+            "hash": "7a8fa6ac5fd3d6dca9ffb4c31f49c756"
         },
         "For the Enjoyment of All: Celebrating the Kress Gift-Portland Art Museum": {
             "name": "For the Enjoyment of All: Celebrating the Kress Gift",
@@ -719,14 +751,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "21e5f93dbc91b4b3271f1c0ffadbe251"
+            "hash": "dde435be39b0c6b99f6cac1186588185"
         },
         "Black Arts PDX at the CREATE SPACE-Portland Art Museum": {
             "name": "Black Arts PDX at the CREATE SPACE",
@@ -753,14 +785,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "22495cadc2166c2235bb77219fdd800a"
+            "hash": "2930ec0808fe323631a0a0d85eb30858"
         },
         "Heaven and Earth: Chinese Art from the Collections-Portland Art Museum": {
             "name": "Heaven and Earth: Chinese Art from the Collections",
@@ -787,14 +819,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "cd44f7f51c2cf4175542ae5d0331e8ed"
+            "hash": "24fbca5997d843e3e8d7159d18a37f54"
         },
         "American Land-Portland Art Museum": {
             "name": "American Land",
@@ -823,14 +855,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "4e4fce74e22b28ec058570a1917fac37"
+            "hash": "419b7c404f0b39a85fccfd8cf8a564d8"
         },
         "Mirror Mirror: Silver in the 20th Century-Portland Art Museum": {
             "name": "Mirror Mirror: Silver in the 20th Century",
@@ -857,14 +889,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "a018c5fa32edbea6848d6ea78d14ec8e"
+            "hash": "b833da2382d4c540a9626efd913fe168"
         },
         "Myth and Memory: Mediterranean Antiquity and its Revivals-Portland Art Museum": {
             "name": "Myth and Memory: Mediterranean Antiquity and its Revivals",
@@ -893,14 +925,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "79bcaac2bba666676d148bf5274d27be"
+            "hash": "227df262ddc31c013d964f6120ae2097"
         },
         "Mystic Mountain: Mount Hood in Art-Portland Art Museum": {
             "name": "Mystic Mountain: Mount Hood in Art",
@@ -927,14 +959,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "0440b5d8c16663b6b226b8adc00d1f09"
+            "hash": "e250b625f92ecbc788c5c623554f4088"
         },
         "Harriet Tubman Center Museum-Portland Art Museum": {
             "name": "Harriet Tubman Center Museum",
@@ -961,14 +993,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "bbeba77a7a9ed8829a08c5a0a6978e22"
+            "hash": "c237cd85f8c7306b8cd923c2029e8ac9"
         },
         "Lisa Jarrett: Tenderhead-Portland Art Museum": {
             "name": "Lisa Jarrett: Tenderhead",
@@ -996,14 +1028,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "322f5a93de70576ef4f193e3edee33f8"
+            "hash": "f58b487e6b3bf13e95b52d940f65302e"
         },
         "Forming Nature, Nature Formed-Portland Art Museum": {
             "name": "Forming Nature, Nature Formed",
@@ -1032,14 +1064,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "6de68290096147b90462be2b424c7fa8"
+            "hash": "5c9969c613d80585532ad6a3555c161a"
         },
         "Todd McGrain: Debut of York-Portland Art Museum": {
             "name": "Todd McGrain: Debut of York",
@@ -1067,14 +1099,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "133baa434b0b0ea72f3e2aeede24252a"
+            "hash": "e979500fec9dfa183be4d45051a0c703"
         },
         "Pipilotti Rist: 4th Floor to Mildness-Portland Art Museum": {
             "name": "Pipilotti Rist: 4th Floor to Mildness",
@@ -1102,14 +1134,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "3491070cc67426484a0b3e78447a4e2f"
+            "hash": "81a1be2fa36c29ea47583795c33f834b"
         },
         "Marco Brambilla: Maximalist Dreamscapes-Portland Art Museum": {
             "name": "Marco Brambilla: Maximalist Dreamscapes",
@@ -1137,14 +1169,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "7e3d65789356a2c86af1d24389efa091"
+            "hash": "3bf14bf473859865f13aba317c978942"
         },
         "Nine Women Artists-Portland Art Museum": {
             "name": "Nine Women Artists",
@@ -1172,14 +1204,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "32b488e264ba024a1899a4ff2e7b54b7"
+            "hash": "25b5c6e49278fe85ebba002a0ec583ae"
         },
         "An Honest Day\u2019s Work: Photographs of Labor-Portland Art Museum": {
             "name": "An Honest Day\u2019s Work: Photographs of Labor",
@@ -1207,14 +1239,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "acdb6f1a02f047d14cabcb3ea0b8361e"
+            "hash": "f01483e9eff23ccbe82d4c156f19225a"
         },
         "A Brief History of Photography: The Portrait-Portland Art Museum": {
             "name": "A Brief History of Photography: The Portrait",
@@ -1242,14 +1274,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "bf83ab842741fa3f9e7069557ecc8a78"
+            "hash": "5500a0a812f824fa3d60db461f21dec0"
         },
         "Imagine Monuments: A Partnership with Arts in Education of the Gorge-Portland Art Museum": {
             "name": "Imagine Monuments: A Partnership with Arts in Education of the Gorge",
@@ -1276,14 +1308,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "40cd78da4ef458e68499d9d9c509fafb"
+            "hash": "e8168eeb649b7430b7f386f752177a0d"
         },
         "To Gather Your Leaving: Themes of Diasporic Experiences in the Northwest-Portland Art Museum": {
             "name": "To Gather Your Leaving: Themes of Diasporic Experiences in the Northwest",
@@ -1311,14 +1343,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "ecbca87983862e8dca82d22faeb51fba"
+            "hash": "e3c4fc0f5eecc3c3916f3cd14fba7455"
         },
         "Here we are-Portland Art Museum": {
             "name": "Here we are",
@@ -1345,14 +1377,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "e288c3e7387e11340252ebc2eade1bde"
+            "hash": "f18ad87ef1ddf0111eca33fadd57aedb"
         },
         "MAKERS: The Culture of Craft-Portland Art Museum": {
             "name": "MAKERS: The Culture of Craft",
@@ -1379,14 +1411,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "21dad4641ad7d3879a1f3ab4d8ae8cd0"
+            "hash": "72f2b77fd89a2b6ef1628fd6237093e9"
         },
         "The Art of Mark Rothko-Portland Art Museum": {
             "name": "The Art of Mark Rothko",
@@ -1413,14 +1445,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "e95aa905950be3a19474be6a4e5b11e3"
+            "hash": "351f6394162aef7f67f4317701b394f8"
         },
         "Conversations in Clay-Portland Art Museum": {
             "name": "Conversations in Clay",
@@ -1449,14 +1481,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "9eea7ebcec9d0f52fe1b5829712be9d7"
+            "hash": "d9e4388ad23b7c084c6cb42353e971e4"
         },
         "Highest Heaven-Portland Art Museum": {
             "name": "Highest Heaven",
@@ -1483,14 +1515,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "8adf3f5d3ad9f4758d0cef691e31416e"
+            "hash": "b0de3d7503c451eba4342452d4c56d3e"
         },
         "Black Art and Experiences-Portland Art Museum": {
             "name": "Black Art and Experiences",
@@ -1518,14 +1550,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:01",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "25883e152d969e85160a8139943f0df3"
+            "hash": "a288a3c26db9b6b94be1b3a0053bfa6a"
         },
         "Word in Flower: Arts of Buddhism-Portland Art Museum": {
             "name": "Word in Flower: Arts of Buddhism",
@@ -1555,14 +1587,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "b19655358457adc6e6e515db732970f3"
+            "hash": "d0142f8cf621f7e35466569f4eed02b6"
         },
         "Watanabe Sadao-Portland Art Museum": {
             "name": "Watanabe Sadao",
@@ -1590,14 +1622,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "ba2e0c94f5360c2d574af71415be3bca"
+            "hash": "2d184e41c72556960639bf3d23a05460"
         },
         "Mary Henry: A Long Unbroken Line-Portland Art Museum": {
             "name": "Mary Henry: A Long Unbroken Line",
@@ -1624,14 +1656,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "31e6fdc3e47069803d10d965155eccca"
+            "hash": "f5917d398541c9f7853ef0261370f230"
         },
         "Rick Bartow: Storyteller-Portland Art Museum": {
             "name": "Rick Bartow: Storyteller",
@@ -1658,14 +1690,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "77525ca0293da71963c03724d7db28b0"
+            "hash": "c82a56f9bf31bfbeb4759ad2800eb183"
         },
         "Shifting the Narrative: 21st Century Acquisitions-Portland Art Museum": {
             "name": "Shifting the Narrative: 21st Century Acquisitions",
@@ -1693,14 +1725,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "8b793f00b911bbdca57bd0b0b4427365"
+            "hash": "a2e34c574dd71810ee948f276b8830e3"
         },
         "Global Impressionism-Portland Art Museum": {
             "name": "Global Impressionism",
@@ -1728,14 +1760,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "9acd4f8fb6dcf739cf2030afd8179db0"
+            "hash": "659f9c92106edf29537a70906fcd57a6"
         },
         "Im/Material-Portland Art Museum": {
             "name": "Im/Material",
@@ -1762,14 +1794,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "49bbe6ee1ff08ed744df7bf69d0503f0"
+            "hash": "fd1e4ec8528c7275e6999dc38b5a6c46"
         },
         "Yinka Ilori: Mountains Full of Blessings-Portland Art Museum": {
             "name": "Yinka Ilori: Mountains Full of Blessings",
@@ -1796,14 +1828,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:54",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "1eae241036981ddf4e2f65dea2635fdf"
+            "hash": "922e58fdd2d9714dc20028425bd56c98"
         },
         "Prints of Darkness: The Modern Mezzotint-Portland Art Museum": {
             "name": "Prints of Darkness: The Modern Mezzotint",
@@ -1831,14 +1863,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "d464e25dc28b4365fb60b5ce963b9dce"
+            "hash": "88d81c7f631368e3f50f4aa6ccf142ad"
         },
         "Data Consciousness: Reframing Blackness in Contemporary Print-Portland Art Museum": {
             "name": "Data Consciousness: Reframing Blackness in Contemporary Print",
@@ -1869,14 +1901,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "d07b1f9c7dc53ce8abeb06743e2180e0"
+            "hash": "560ec356d76e09b66fd51cec610b8d21"
         },
         "German Expressionism in Art and Film-Portland Art Museum": {
             "name": "German Expressionism in Art and Film",
@@ -1904,14 +1936,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "1d072c8f1af7f63ce05af8fb2cf9628c"
+            "hash": "6ad05bde2334c1064876df5031e7ebf8"
         },
         "Titus Kaphar: Ascension-Portland Art Museum": {
             "name": "Titus Kaphar: Ascension",
@@ -1934,14 +1966,14 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-29",
-            "hash": "7a7c76e128a00a90793b395132ea71ec"
+            "hash": "dc0d46f0cfc0e17b955bf0a2ab37247d"
         },
         "M. C. Escher: Infinite Variations-Portland Art Museum": {
             "name": "M. C. Escher: Infinite Variations",
@@ -1969,14 +2001,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "locations": [
                 "Park Avenue"
             ],
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "4a2b9aa0dafae132eb32ec1eb6083845"
+            "hash": "8780c984e4aef1e80def225e1a1f1360"
         }
     },
     "Oregon Contemporary": {
@@ -2007,11 +2039,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "406ba2a74a3769dc955ddf3dd48877a0"
+            "hash": "934b64b90b083888c43f85eaf6d2c92f"
         },
         "Thought Forms: Open Studio-Oregon Contemporary": {
             "name": "Thought Forms: Open Studio",
@@ -2039,11 +2071,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:55",
+            "last_updated": "2026-12-01 02:39:02",
             "description_source": "page",
             "description_checked": "2026-11-15",
             "image_checked": "2026-11-15",
-            "hash": "e9d900b830b0744c7ca436114098025a"
+            "hash": "6bed0b7871bd4de1a281130ba37e0329"
         }
     },
     "Carnation Contemporary": {
@@ -2053,11 +2085,11 @@
             "description": null,
             "tags": [
                 "exhibition",
-                "current",
                 "gallery",
-                "free"
+                "free",
+                "past"
             ],
-            "phase": "current",
+            "phase": "past",
             "dates": {
                 "start": "2026-11-07",
                 "end": "2026-11-29"
@@ -2106,9 +2138,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:57",
+            "last_updated": "2026-12-01 02:39:03",
             "image_checked": "2026-11-15",
-            "hash": "32b978dc194572481d15673be2623bbe"
+            "hash": "4980f78fd68a0c6f21e8377688b25656"
         }
     },
     "Adams and Ollman": {
@@ -2134,10 +2166,10 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:59",
-            "description_checked": "2026-11-16",
-            "image_checked": "2026-11-16",
-            "hash": "5ba728e43a95aff5b38fe1bd197ce0db"
+            "last_updated": "2026-12-01 02:39:07",
+            "description_checked": "2026-12-01",
+            "image_checked": "2026-12-01",
+            "hash": "45ec381e0d92243b9cc9dd17fc62458e"
         },
         "Bethann Parker-Adams and Ollman": {
             "name": "Bethann Parker",
@@ -2161,10 +2193,10 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:59",
-            "description_checked": "2026-11-16",
-            "image_checked": "2026-11-16",
-            "hash": "64bada216265a2e2850e6825fbc3b60e"
+            "last_updated": "2026-12-01 02:39:07",
+            "description_checked": "2026-12-01",
+            "image_checked": "2026-12-01",
+            "hash": "95ea9cf8e7d1ef33343b5c3dede7b967"
         },
         "Conny Purtill: The Ground-Adams and Ollman": {
             "name": "Conny Purtill: The Ground",
@@ -2188,10 +2220,10 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:59",
-            "description_checked": "2026-11-16",
-            "image_checked": "2026-11-16",
-            "hash": "57b4980b587d57f9ab8df266c5becdb1"
+            "last_updated": "2026-12-01 02:39:07",
+            "description_checked": "2026-12-01",
+            "image_checked": "2026-12-01",
+            "hash": "b5a3e19a57d52498af131b97d2857e8b"
         }
     },
     "Littman and White Galleries": {
@@ -2221,9 +2253,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:59",
+            "last_updated": "2026-12-01 02:39:07",
             "image_checked": "2026-11-16",
-            "hash": "2d9c090883ff1b04296c260b171a5dff"
+            "hash": "e0208076dd14534443895d0ccfb15633"
         },
         "Ofrenda-Littman and White Galleries": {
             "name": "Ofrenda",
@@ -2252,9 +2284,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:59",
+            "last_updated": "2026-12-01 02:39:07",
             "image_checked": "2026-11-16",
-            "hash": "21c3c08d7ee3a9c61f1af6135153bec0"
+            "hash": "5709ed607f0a84e9228402ffd351045e"
         },
         "Micro-Manifesto-Littman and White Galleries": {
             "name": "Micro-Manifesto",
@@ -2283,9 +2315,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:52:59",
+            "last_updated": "2026-12-01 02:39:07",
             "image_checked": "2026-11-16",
-            "hash": "58adc1f302c2725e3b4f3fb97ba0a1f0"
+            "hash": "29173a9df97a4b790ebece12e23e6236"
         }
     },
     "Hoffman Gallery": {
@@ -2315,8 +2347,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:00",
-            "hash": "1679bed8d19a4e9ddb7d36cb41fb3d55"
+            "last_updated": "2026-12-01 02:39:08",
+            "hash": "d3cbc9bd8edb443b71e53f360b8ebfbe"
         }
     },
     "Nationale": {
@@ -2377,11 +2409,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:01",
+            "last_updated": "2026-12-01 02:39:09",
             "description_source": "page",
             "description_checked": "2026-11-16",
             "image_checked": "2026-11-16",
-            "hash": "f47d3f5e793e5f60f05e3ecaf871587b"
+            "hash": "b6d33e80480acb513a05356a014324e6"
         },
         "William Matheson: Under the Firmament-Nationale": {
             "name": "William Matheson: Under the Firmament",
@@ -2406,11 +2438,11 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:00",
+            "last_updated": "2026-12-01 02:39:08",
             "description_source": "page",
             "description_checked": "2026-11-25",
             "image_checked": "2026-11-25",
-            "hash": "4364a8edb707ec0449e1717d30c6db74"
+            "hash": "e2796bda27a02b26caaab82e1829b000"
         }
     },
     "Chefas Projects": {

@@ -25,9 +25,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:11",
+            "last_updated": "2026-12-01 02:39:21",
             "description_checked": "2026-11-29",
-            "hash": "f64a1c37e08bd480340f8dcffbe13c38"
+            "hash": "83528001554d496b8918454a2f0d74aa"
         },
         "Semiha Berksoy: Aria of All Colors-Istanbul Modern": {
             "name": "Semiha Berksoy: Aria of All Colors",
@@ -54,10 +54,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:15",
+            "last_updated": "2026-12-01 02:39:27",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "b4385647fd025e5181e33f40f2a1ac05"
+            "hash": "f1d289f638bbc2470f2118a68afe2807"
         },
         "Panorama: Dreams and Places-Istanbul Modern": {
             "name": "Panorama: Dreams and Places",
@@ -84,8 +84,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:17",
-            "hash": "8370d0086ad5df4b7ae8fc5885b116ba"
+            "last_updated": "2026-12-01 02:39:29",
+            "hash": "74decf2c05b0754b968dd0e1131f35d1"
         },
         "Renzo Piano: Genius Loci-Istanbul Modern": {
             "name": "Renzo Piano: Genius Loci",
@@ -112,10 +112,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:13",
+            "last_updated": "2026-12-01 02:39:23",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "523e9fd8abb66dbc671f33b00ee9ef55"
+            "hash": "8c2969bddb92d4df93ce9e797faa64de"
         },
         "Manuel \u00c7\u0131tak: An Island of One\u2019s Own-Istanbul Modern": {
             "name": "Manuel \u00c7\u0131tak: An Island of One\u2019s Own",
@@ -143,10 +143,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:09",
+            "last_updated": "2026-12-01 02:39:19",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "9aa046f05fa04fe550928a61ebb47f5c"
+            "hash": "b3f9d199263240a2b0fcb519cde09a0c"
         },
         "Ali Kazma: Landscapes of the Mind-Istanbul Modern": {
             "name": "Ali Kazma: Landscapes of the Mind",
@@ -173,8 +173,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:19",
-            "hash": "9b25d248190822bc2a7b4d6731784987"
+            "last_updated": "2026-12-01 02:39:32",
+            "hash": "ee18385f1f44bbfa82d2da8208c2a7fb"
         },
         "\u00d6mer Ulu\u00e7: Beyond the Horizon-Istanbul Modern": {
             "name": "\u00d6mer Ulu\u00e7: Beyond the Horizon",
@@ -201,8 +201,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:21",
-            "hash": "c128ddb3c400d23f5b16436574929eaa"
+            "last_updated": "2026-12-01 02:39:34",
+            "hash": "29c3f7b743469aa6cacaf951331888ec"
         },
         "\u0130zzet Keribar: Journey of Colors-Istanbul Modern": {
             "name": "\u0130zzet Keribar: Journey of Colors",
@@ -229,8 +229,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:23",
-            "hash": "4ce6517f289d120d2762b570408ed9aa"
+            "last_updated": "2026-12-01 02:39:36",
+            "hash": "29137ceb559d8de2fc9def2081e8999c"
         },
         "Chiharu Shiota: Between Worlds-Istanbul Modern": {
             "name": "Chiharu Shiota: Between Worlds",
@@ -257,8 +257,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:25",
-            "hash": "359a59c052002600032a3a4dc419357c"
+            "last_updated": "2026-12-01 02:39:38",
+            "hash": "56384d1ba160ea73d4db90e2dc451b22"
         },
         "Olafur Eliasson: Your unexpected encounter-Istanbul Modern": {
             "name": "Olafur Eliasson: Your unexpected encounter",
@@ -342,10 +342,41 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:08",
+            "last_updated": "2026-12-01 02:39:17",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "4574d420ba64e284f7a8616581e4104d"
+            "hash": "9fb2992b59c9d159528db85b1d3460d0"
+        },
+        "Display: Stories We Wear-Istanbul Modern": {
+            "name": "Display: Stories We Wear",
+            "venue": "Istanbul Modern",
+            "description": "Istanbul Modern\u2019s new exhibition, \u201cDisplay: Stories We Wear,\u201d brings together modern and contemporary artworks from T\u00fcrkiye and around the world to explore the relationship between the body and dress. Taking as its starting point the forms and images that fashion and art borrow from one another, the exhibition examines their mutual influence across social, cultural, and political contexts.",
+            "tags": [
+                "exhibition",
+                "future",
+                "museum",
+                "fashion"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-01-14",
+                "end": "2027-08-01"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.istanbulmodern.org/en/exhibitions/display-stories-we-wear",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.istanbulmodern.org/contents/piclib/content/4299/sejla-kameric-30-years-after-2006-80x55cm-300dpi-35761-3254599.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-01 02:39:25",
+            "hash": "315ee8f02a2729e7be3237c6de05afe7",
+            "description_checked": "2026-12-01",
+            "description_source": "page"
         }
     },
     "Sak\u0131p Sabanc\u0131 Museum": {
@@ -374,9 +405,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:28",
+            "last_updated": "2026-12-01 02:39:42",
             "description_checked": "2026-11-18",
-            "hash": "9fb50715a91b10a7b2994f881a513c4f"
+            "hash": "975e253cce5f63b2d5b39d018d25aba5"
         },
         "Scribbled Exercises, Practice Pages-Sak\u0131p Sabanc\u0131 Museum": {
             "name": "Scribbled Exercises, Practice Pages",
@@ -403,8 +434,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:30",
-            "hash": "93db381ba21175728a7dc4b15cc8b53c"
+            "last_updated": "2026-12-01 02:39:44",
+            "hash": "69e8fd44bf9e7a4ad6d49dc97af39ade"
         },
         "Sak\u0131p Sabanc\u0131 Museum Painting Collection-Sak\u0131p Sabanc\u0131 Museum": {
             "name": "Sak\u0131p Sabanc\u0131 Museum Painting Collection",
@@ -432,8 +463,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:31",
-            "hash": "755f5e85e113c97e7de4cf144ca9732c"
+            "last_updated": "2026-12-01 02:39:46",
+            "hash": "01bd6a7e8be8c8724c46da533c123ddd"
         },
         "Sak\u0131p Sabanc\u0131 Museum The Arts of the Book and Calligraphy Collection-Sak\u0131p Sabanc\u0131 Museum": {
             "name": "Sak\u0131p Sabanc\u0131 Museum The Arts of the Book and Calligraphy Collection",
@@ -460,8 +491,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:33",
-            "hash": "61f442f803900b27f98e02e097fcf3dc"
+            "last_updated": "2026-12-01 02:39:48",
+            "hash": "cedf2d094b7f11a84c16bac29036743a"
         },
         "Suzanne Lacy: Birlikte/Tog\u00e6ther-Sak\u0131p Sabanc\u0131 Museum": {
             "name": "Suzanne Lacy: Birlikte/Tog\u00e6ther",
@@ -488,8 +519,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:35",
-            "hash": "79b3be586909a949c241886acb111efa"
+            "last_updated": "2026-12-01 02:39:50",
+            "hash": "f6f999c3aa4e2524e769ec39d65dc256"
         },
         "Georg Baselitz: The Last Decade-Sak\u0131p Sabanc\u0131 Museum": {
             "name": "Georg Baselitz: The Last Decade",
@@ -519,8 +550,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:37",
-            "hash": "c9d8e562f7145bec1f364f84aeb317ff"
+            "last_updated": "2026-12-01 02:39:51",
+            "hash": "e57e4852a120ca90f1b459f6b92ee9c3"
         }
     },
     "Salt Galata": {
@@ -550,8 +581,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:50",
-            "hash": "31f92b7e7bdbd3f7a6d88e0258e7c55c"
+            "last_updated": "2026-12-01 02:40:04",
+            "hash": "4754e67d570ee4006c9a1b855d1e8ac9"
         },
         "Subsoil Onur G\u00f6kmen-Salt Galata": {
             "name": "Subsoil Onur G\u00f6kmen",
@@ -579,8 +610,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:54",
-            "hash": "5a3f3ef7b7d04099fcf135e6ae332f62"
+            "last_updated": "2026-12-01 02:40:08",
+            "hash": "92128584df4730e41f2e28b80ef4ec1c"
         },
         "Epipe G\u00fcne\u015f Terkol-Salt Galata": {
             "name": "Epipe G\u00fcne\u015f Terkol",
@@ -608,8 +639,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:59",
-            "hash": "4a9bd5749b0ef21373aa6947a03e5312"
+            "last_updated": "2026-12-01 02:40:12",
+            "hash": "3641899cd51f9e09a2e0a1ce7381a0c1"
         },
         "Dark World-Salt Galata": {
             "name": "Dark World",
@@ -637,8 +668,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:03",
-            "hash": "cf2ac70bacfad0dc9ccefa2c93859fde"
+            "last_updated": "2026-12-01 02:40:18",
+            "hash": "28278894540a34e96d62c117e0f11da4"
         },
         "Ali Tapt\u0131k, Merve Mepa, Asl\u0131 Uluda\u011f-Salt Galata": {
             "name": "Ali Tapt\u0131k, Merve Mepa, Asl\u0131 Uluda\u011f",
@@ -666,8 +697,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:08",
-            "hash": "5b1aa504435c63771c64ea501929fbf3"
+            "last_updated": "2026-12-01 02:40:25",
+            "hash": "d39adacfd61bedd6f74a1b8207d19fa0"
         },
         "Ayamama Swa(m)p: Urban Resilience & Revival of the River Corridor-Salt Galata": {
             "name": "Ayamama Swa(m)p: Urban Resilience & Revival of the River Corridor",
@@ -695,8 +726,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:10",
-            "hash": "582f9862c1b9df00bddb338ed6846d15"
+            "last_updated": "2026-12-01 02:40:27",
+            "hash": "1ff3e93f45a7b21a8a72f77e544b58b6"
         },
         "Translated into Socialism-Salt Galata": {
             "name": "Translated into Socialism",
@@ -724,8 +755,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:11",
-            "hash": "bc5d0a6eff2ddee569e64eff29962274"
+            "last_updated": "2026-12-01 02:40:29",
+            "hash": "2ff777145a602543ffb01431a4476ee5"
         },
         "No Admittance Except on Business-Salt Galata": {
             "name": "No Admittance Except on Business",
@@ -753,8 +784,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:48",
-            "hash": "fd7b547f5a7df5e392daceae8e82ed2a"
+            "last_updated": "2026-12-01 02:40:02",
+            "hash": "66a561330f53f9b19630897689e9ca78"
         }
     },
     "Salt Beyo\u011flu": {
@@ -785,8 +816,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:44",
-            "hash": "202a96f5e8ae9894907a00f13a53b644"
+            "last_updated": "2026-12-01 02:39:58",
+            "hash": "f4021fc4c0ce0a3a895367b5d6ff6555"
         },
         "15 Years at Salt: Exhibition Posters-Salt Beyo\u011flu": {
             "name": "15 Years at Salt: Exhibition Posters",
@@ -814,8 +845,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:46",
-            "hash": "6b119793148b009e2eaa3652783c40ba"
+            "last_updated": "2026-12-01 02:40:00",
+            "hash": "4cbdccfbd1567b0961072bd6385feec6"
         },
         "Breaking Through a Dam-Salt Beyo\u011flu": {
             "name": "Breaking Through a Dam",
@@ -843,8 +874,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:52",
-            "hash": "a75a8477848acc99cd1ac668efb6ce3d"
+            "last_updated": "2026-12-01 02:40:06",
+            "hash": "58daac45ef65d5db4c30073c77ddb809"
         },
         "Trash-Salt Beyo\u011flu": {
             "name": "Trash",
@@ -872,8 +903,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:53:56",
-            "hash": "5d614c9128d6fad92c1241b75b7fc85d"
+            "last_updated": "2026-12-01 02:40:10",
+            "hash": "01b0826491895cc31e793fc745b009ad"
         },
         "We've Been at the Tapestry Studio Since the 90s-Salt Beyo\u011flu": {
             "name": "We've Been at the Tapestry Studio Since the 90s",
@@ -902,8 +933,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:00",
-            "hash": "2237d8795c4a271e15d81db710e383f0"
+            "last_updated": "2026-12-01 02:40:15",
+            "hash": "f567ec1af030e3548380b658832f4d30"
         },
         "Anatolian Plant Legacy-Salt Beyo\u011flu": {
             "name": "Anatolian Plant Legacy",
@@ -931,8 +962,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:04",
-            "hash": "87519e7ffccd742fb2939775dab4c639"
+            "last_updated": "2026-12-01 02:40:21",
+            "hash": "9f353dbdac6a3fac6a4368dcd65f66ac"
         },
         "The Lives of Animals-Salt Beyo\u011flu": {
             "name": "The Lives of Animals",
@@ -960,8 +991,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:06",
-            "hash": "81a7ccf82dcd43fa78d11a0bcf395e70"
+            "last_updated": "2026-12-01 02:40:23",
+            "hash": "a209b5794f588c0c2e407e34ead516e8"
         },
         "Designer's Note-Salt Beyo\u011flu": {
             "name": "Designer's Note",
@@ -989,8 +1020,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:14",
-            "hash": "17a7f5efdb9b84be73cc4d7f73deffbf"
+            "last_updated": "2026-12-01 02:40:31",
+            "hash": "4dbd7cffbe25aa3fc9e92adf2bf79228"
         }
     },
     "Pera Museum": {
@@ -1020,8 +1051,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "b3ce0d078e070c0c614bc68cf927b7c4"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "ed5544e851b84a3e714c23ad91bac2c8"
         },
         "Frank Bowling: Creation and Destruction-Pera Museum": {
             "name": "Frank Bowling: Creation and Destruction",
@@ -1049,8 +1080,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "06ab311db5d613af4e04345d6b26087d"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "5159af8b7e7bd31dc1ac373fe7122555"
         },
         "Intersecting Worlds: Ambassadors and Painters-Pera Museum": {
             "name": "Intersecting Worlds: Ambassadors and Painters",
@@ -1078,8 +1109,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "73f4673cc7b4c663774b0110d2d40c4e"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "a76b37e58060c7e699b893b56b054b33"
         },
         "Osman Hamdi Bey-Pera Museum": {
             "name": "Osman Hamdi Bey",
@@ -1107,8 +1138,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "25fda12d63a3dbe142d36d2a1ec501f9"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "76646acfcd6a7728a1b99e1c97537d9c"
         },
         "The Art of Weights and Measures-Pera Museum": {
             "name": "The Art of Weights and Measures",
@@ -1135,8 +1166,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "2d6403ea256e6a3bd39328169747cca6"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "5800461367fa7b2828a7db954e0f7ac3"
         },
         "Extraordinary Minas-Pera Museum": {
             "name": "Extraordinary Minas",
@@ -1164,8 +1195,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "d11575e0a8a45acf466d3ffbea5795c4"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "ffa8c5bdca4c6f261df80288e50add04"
         },
         "By the Water-Pera Museum": {
             "name": "By the Water",
@@ -1193,8 +1224,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "af722b05bcb583840cb7e769964d938f"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "d54a36b1ca14b52ca32b3367fcf90d26"
         },
         "Feelings in Common-Pera Museum": {
             "name": "Feelings in Common",
@@ -1221,8 +1252,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "48ed2bf5987b5429826f07706bf2bcbd"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "f9de10ebf535fa7e35de689836865ace"
         },
         "\u00c5sa Jungnelius-Pera Museum": {
             "name": "\u00c5sa Jungnelius",
@@ -1249,8 +1280,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "4a3f2d9ca43741ab0cae8af477ca3474"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "bb91047f73051215b479acf32ea08a90"
         },
         "SAM\u0130H R\u0130FAT \"Much Is to Be Done\"-Pera Museum": {
             "name": "SAM\u0130H R\u0130FAT \"Much Is to Be Done\"",
@@ -1280,8 +1311,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "e12a893b342164789c91ad53a520eb62"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "ac28099920dce4289e5a000a7ceafff7"
         },
         "MARCEL DZAMA Dancing with the Moon-Pera Museum": {
             "name": "MARCEL DZAMA Dancing with the Moon",
@@ -1308,8 +1339,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "2e80f9679a38d2880e24a5b83f4974b4"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "a6095f5d3bc12cc1fb3a5824aa79e77b"
         },
         "Calculations and Coincidences-Pera Museum": {
             "name": "Calculations and Coincidences",
@@ -1336,8 +1367,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "ef390cfa3cfb4fabaf12f61541b98810"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "e5c6bbde44a14a40879219c9d6188f1b"
         },
         "In Search of Vera Moln\u00e1r-Pera Museum": {
             "name": "In Search of Vera Moln\u00e1r",
@@ -1364,8 +1395,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:18",
-            "hash": "1b5b999a878be1b270652c6eabea8ccd"
+            "last_updated": "2026-12-01 02:40:35",
+            "hash": "3e9fde760e74b85685ef565355e5d9ac"
         }
     },
     "Arter": {
@@ -1394,8 +1425,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:28",
-            "hash": "4e85e648a6717169b2960ec2f1cb189f"
+            "last_updated": "2026-12-01 02:40:45",
+            "hash": "24c3fb83b7a98325b5b7ef3399ac99c2"
         },
         "Mehtap Baydu: Loving You Is So Hard!-Arter": {
             "name": "Mehtap Baydu: Loving You Is So Hard!",
@@ -1424,8 +1455,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:33",
-            "hash": "4d92ba894a4f5ad36e43f2b15f7ac7b5"
+            "last_updated": "2026-12-01 02:40:51",
+            "hash": "cb7d96c468541938fca23fc4a7f47ef3"
         },
         "Tayfun Erdo\u011fmu\u015f: Atlas 1/137.035999-Arter": {
             "name": "Tayfun Erdo\u011fmu\u015f: Atlas 1/137.035999",
@@ -1452,8 +1483,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:24",
-            "hash": "8b4afa92c3c039ea3db366364b959a0f"
+            "last_updated": "2026-12-01 02:40:42",
+            "hash": "00a090ca2e6692593db8586a8b68b8f8"
         },
         "The Sky Was Candy-Arter": {
             "name": "The Sky Was Candy",
@@ -1483,8 +1514,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:26",
-            "hash": "fdd26a41bd63cf446703c3c84745481b"
+            "last_updated": "2026-12-01 02:40:43",
+            "hash": "9b4610239b398edeccca538ed9f81297"
         },
         "Work in Progress-Arter": {
             "name": "Work in Progress",
@@ -1511,8 +1542,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:34",
-            "hash": "1fa01dcc99739eecb7a4f198380936b2"
+            "last_updated": "2026-12-01 02:40:53",
+            "hash": "9ca7b77a582f87f637159c80d8ca15bc"
         },
         "Hera B\u00fcy\u00fckta\u015fc\u0131yan: Phantom Quartet-Arter": {
             "name": "Hera B\u00fcy\u00fckta\u015fc\u0131yan: Phantom Quartet",
@@ -1539,8 +1570,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:35",
-            "hash": "923b944e3955b721314608e47f3210f2"
+            "last_updated": "2026-12-01 02:40:55",
+            "hash": "afbef56f6a7c699b639c173104dfd39a"
         },
         "Nilbar G\u00fcre\u015f: Velvet Stare-Arter": {
             "name": "Nilbar G\u00fcre\u015f: Velvet Stare",
@@ -1571,8 +1602,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:37",
-            "hash": "83b62c363bb1e0b93209b6986c08a577"
+            "last_updated": "2026-12-01 02:40:57",
+            "hash": "20eb108c17e7e06c6f0042c28ae9dabf"
         },
         "Hah!-Arter": {
             "name": "Hah!",
@@ -1599,8 +1630,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:39",
-            "hash": "0bb59fd8a7e41423289c6f05d7be8ff4"
+            "last_updated": "2026-12-01 02:41:00",
+            "hash": "8cec2a4fb2bddb4c5599d671e1238b83"
         },
         "I Need More Time-Arter": {
             "name": "I Need More Time",
@@ -1628,8 +1659,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:40",
-            "hash": "89065faef9e91939493efca940b27603"
+            "last_updated": "2026-12-01 02:41:01",
+            "hash": "3db99cad3e31a097193c0f2c99098224"
         },
         "Under Pressure Above Water-Arter": {
             "name": "Under Pressure Above Water",
@@ -1659,8 +1690,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:41",
-            "hash": "6c4e219dd84fbf8fcf8e1db9ddb7547b"
+            "last_updated": "2026-12-01 02:41:03",
+            "hash": "bec6c4997ca95fc5ee06e13047dd0e2b"
         },
         "Franz Erhard Walther: Attempt to be a Sculpture-Arter": {
             "name": "Franz Erhard Walther: Attempt to be a Sculpture",
@@ -1688,8 +1719,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:43",
-            "hash": "3b31a25625d96887dd569daf3bac5eaf"
+            "last_updated": "2026-12-01 02:41:04",
+            "hash": "3be76ad3e3bfa132f5ff886245544d3b"
         },
         "Kader Attia: Asesinos! Asesinos!-Arter": {
             "name": "Kader Attia: Asesinos! Asesinos!",
@@ -1716,8 +1747,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:45",
-            "hash": "561967597a1450fdebdc788ae070b4e0"
+            "last_updated": "2026-12-01 02:41:06",
+            "hash": "334cc24a51d7cedff77b29d591c5dbb0"
         },
         "Koray Ari\u015f: The Skin We Live In-Arter": {
             "name": "Koray Ari\u015f: The Skin We Live In",
@@ -1745,8 +1776,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:46",
-            "hash": "e0c125f0807c0c1b99fac95d59afbac6"
+            "last_updated": "2026-12-01 02:41:08",
+            "hash": "faeba09ac398072e417142b00f40e62f"
         },
         "Angelica Mesiti: Future Perfect Continuous-Arter": {
             "name": "Angelica Mesiti: Future Perfect Continuous",
@@ -1774,8 +1805,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:48",
-            "hash": "3ac20e2d41be78a8b91c6fd4df7a8b92"
+            "last_updated": "2026-12-01 02:41:10",
+            "hash": "1d9760ddc6bd681c3c2c1d3701ae83f0"
         },
         "Yasemin \u00d6zcan: Wet Floor-Arter": {
             "name": "Yasemin \u00d6zcan: Wet Floor",
@@ -1802,8 +1833,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:49",
-            "hash": "9d20ca3aa97c595cad79143a9e1b9dd9"
+            "last_updated": "2026-12-01 02:41:13",
+            "hash": "3fcbe8ccf32e9603fe3094cbaff3e9e7"
         },
         "Maaria Wirkkala: Landing Prohibited-Arter": {
             "name": "Maaria Wirkkala: Landing Prohibited",
@@ -1830,8 +1861,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:50",
-            "hash": "e88ef32edd0af4a338400a72a1c3fb80"
+            "last_updated": "2026-12-01 02:41:14",
+            "hash": "8f31496eeeeb467f5d4535313840a9c2"
         },
         "Suppose You Are Not-Arter": {
             "name": "Suppose You Are Not",
@@ -1858,8 +1889,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:52",
-            "hash": "9f7e397a3d4e1cf5dfc9c23422e71f42"
+            "last_updated": "2026-12-01 02:41:17",
+            "hash": "898ad07964302c0f65f97d3cde8bf081"
         },
         "Jackie Matisse: Kite Time-Arter": {
             "name": "Jackie Matisse: Kite Time",
@@ -1886,8 +1917,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:54",
-            "hash": "7c8732f636a744eb85212fd32301ad8e"
+            "last_updated": "2026-12-01 02:41:19",
+            "hash": "3fc6132f76eeb3025f8b991c0cf3b41b"
         },
         "\u015eakir G\u00f6k\u00e7eba\u011f: As It Seems-Arter": {
             "name": "\u015eakir G\u00f6k\u00e7eba\u011f: As It Seems",
@@ -1944,8 +1975,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:31",
-            "hash": "9837178641159f7e8f565981560003ba"
+            "last_updated": "2026-12-01 02:40:49",
+            "hash": "3d5bc7ace39f0f56294c1c8a92a507e7"
         }
     },
     "Galerist": {
@@ -2004,11 +2035,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:55",
+            "last_updated": "2026-12-01 02:41:20",
             "description_source": "page",
             "description_checked": "2026-11-17",
             "image_checked": "2026-11-17",
-            "hash": "74247c4dcf17444f0b04cf995e1de467"
+            "hash": "cfa490f2ae6fb941fccbabbe515cf576"
         },
         "FRIEZE ABU DHABI-Galerist": {
             "name": "FRIEZE ABU DHABI",
@@ -2047,11 +2078,11 @@
             "description": null,
             "tags": [
                 "exhibition",
-                "future",
+                "current",
                 "gallery",
                 "free"
             ],
-            "phase": "future",
+            "phase": "current",
             "dates": {
                 "start": "2026-12-01",
                 "end": "2026-12-26"
@@ -2067,9 +2098,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:55",
+            "last_updated": "2026-12-01 02:41:20",
             "description_checked": "2026-11-25",
-            "hash": "4a46c2800033bc1a40849e62c1328004"
+            "hash": "0db852bd6e413077a2637d2754abe1a6"
         }
     },
     "Pi Artworks Istanbul": {
@@ -2100,10 +2131,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:57",
+            "last_updated": "2026-12-01 02:41:22",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "93c9db8ce3f03e9aa30ae90a08f31a49"
+            "hash": "5c425c9700f93986e731051a292c673f"
         }
     },
     "Zilberman Istanbul": {
@@ -2164,10 +2195,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:54:58",
+            "last_updated": "2026-12-01 02:41:23",
             "description_source": "page",
             "description_checked": "2026-11-25",
-            "hash": "971587df60c2fc0287c4a432e20c6446"
+            "hash": "7fd8f6726aa089e32ebb1d930bc21bc0"
         }
     },
     "DEPO": {
@@ -2326,10 +2357,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:55:11",
+            "last_updated": "2026-12-01 02:41:33",
+            "description_source": "page",
             "description_checked": "2026-11-29",
-            "hash": "e74370b2418154dc14e5923d5dd83cfa",
-            "description_source": "page"
+            "hash": "d6c24a8e0227f17a86a98e67351c3a2f"
         },
         "Ardan \u00d6zmeno\u011flu: Make Me Up-Anna Laudel Istanbul": {
             "name": "Ardan \u00d6zmeno\u011flu: Make Me Up",
@@ -2357,10 +2388,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:55:11",
+            "last_updated": "2026-12-01 02:41:33",
+            "description_source": "page",
             "description_checked": "2026-11-29",
-            "hash": "1fb4c04f61dd79860b8221ae6fbbf2cb",
-            "description_source": "page"
+            "hash": "1a6e26210a97181588718f1af9d3f5e8"
         },
         "Jacques Tange: On Forgein Ground-Anna Laudel Istanbul": {
             "name": "Jacques Tange: On Forgein Ground",
@@ -2388,10 +2419,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:55:11",
+            "last_updated": "2026-12-01 02:41:33",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "d09660da17c67f234ee370d3cf148fe5"
+            "hash": "dcda26e146b22c5a2058039c7fe4a510"
         }
     },
     "Rahmi M. Ko\u00e7 Museum": {
@@ -2420,10 +2451,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:55:12",
+            "last_updated": "2026-12-01 02:41:34",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "46f9519183a623d74822ed7c2c3333f1"
+            "hash": "8945be19aa7cf9d6d7b7752927636aa8"
         }
     },
     "Borusan Contemporary": {
@@ -2452,9 +2483,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:55:13",
+            "last_updated": "2026-12-01 02:41:35",
             "description_checked": "2026-11-29",
-            "hash": "5da364b9eca5342a58c8076ba0d510b8"
+            "hash": "e1302e6e856d11569bccedf8d35b3d2b"
         },
         "Time Space Geometry-Borusan Contemporary": {
             "name": "Time Space Geometry",
@@ -2482,10 +2513,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-11-29 20:55:13",
+            "last_updated": "2026-12-01 02:41:35",
             "description_source": "page",
             "description_checked": "2026-11-15",
-            "hash": "a10ed1525fc17d940c432cc33379c374"
+            "hash": "16308ad8b42b696f72411544c9908cf8"
         }
     }
 }
