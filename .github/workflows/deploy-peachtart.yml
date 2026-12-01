@@ -50,8 +50,7 @@ jobs:
 
       - name: Deploy
         if: steps.token.outputs.present == 'true'
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        # --yes: on a runner nobody can answer npx's "install wrangler?" question
+        run: npx --yes wrangler@4 deploy
