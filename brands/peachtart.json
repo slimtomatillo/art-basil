@@ -26,6 +26,10 @@
     [
       "width: min(460px, 100%); height: auto",
       "width: min(430px, 100%); height: auto"
+    ],
+    [
+      "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n        </header>",
+      "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n            <p class=\"text-muted mb-0 mx-auto\" style=\"max-width: 32rem; font-size: 1.05rem;\">A free, community-built guide to art near you. Pick a city to see what's on now and coming up.</p>\n        </header>"
     ]
   ],
   "keep": [
