@@ -1,7 +1,7 @@
 {
   "_about": "Peach Tart copy of the site. Built from docs/ by build_brand.py; nothing in docs/ is changed. Replacements run in order and are plain text, not patterns.",
   "output": "dist/peachtart",
-  "noindex": true,
+  "noindex": false,
   "replace": [
     [
       "info.artbasil@gmail.com",
@@ -56,5 +56,6 @@
     "images/apple-touch-icon.png": "rebrand/assets/apple-touch-icon.png",
     "images/og-image.png": "rebrand/assets/og-image.png"
   },
-  "forbidden": "art ?basil|art ?basel"
+  "forbidden": "art ?basil|art ?basel",
+  "site_url": "https://peachtart.com"
 }

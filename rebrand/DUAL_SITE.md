@@ -1,11 +1,11 @@
 # Running Art Basil and Peach Tart at the same time
 
-Status: **live at peachtart.com** (hidden from search engines while `noindex` is on). Nothing here touches `docs/` or the Art Basil site.
+Status: **live at peachtart.com** (findable: `noindex` is off and the build writes `robots.txt` and `sitemap.xml`; set `"noindex": true` in `brands/peachtart.json` to hide it again). Nothing here touches `docs/` or the Art Basil site.
 
 ## How it works
 
 - `docs/` stays the one source for the site. `python build_brand.py peachtart` reads `brands/peachtart.json` and writes a re-branded copy to `dist/peachtart/` (ignored by git): new name, domain, storage keys, footer line, logo, favicon and share image.
-- The copy has a `noindex` tag and header so search engines skip it. Set `"noindex": false` in the brand file when you want it found.
+- While `"noindex": true`, the copy has a noindex tag and header so search engines skip it. With it `false` the copy is findable and gets a `robots.txt` and a `sitemap.xml` (built from `site_url`).
 - The build fails if "Art Basil", "Art Basel" or "artbasil" is left anywhere in the copy (the contact email is kept on purpose, see below).
 - `wrangler.jsonc` publishes `dist/peachtart/` as a Cloudflare Worker with static assets. `.github/workflows/deploy-peachtart.yml` builds and deploys after pushes to `main` that touch the site and after each daily scrape. It does nothing until the `CLOUDFLARE_API_TOKEN` secret exists.
 - Both sites read event data from the same place (`raw.githubusercontent.com/.../main/`), so they always agree.

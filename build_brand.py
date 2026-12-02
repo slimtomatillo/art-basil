@@ -61,7 +61,31 @@ def build(brand, src, dst, root=ROOT):
         shutil.copyfile(Path(root) / source, out)
     if brand.get('noindex'):
         (dst / '_headers').write_text('/*\n  X-Robots-Tag: noindex\n', encoding='utf-8')
+    elif brand.get('site_url'):
+        write_search_files(dst, brand['site_url'])
     return leftovers(brand, dst)
+
+
+def write_search_files(dst, site_url):
+    """robots.txt and sitemap.xml for a copy that should be found. Pages are listed at their clean
+    URLs (/sf/ for sf/index.html, /sf/venues for sf/venues.html); 404.html is left out."""
+    base = site_url.rstrip('/')
+    urls = []
+    for page in sorted(Path(dst).rglob('*.html')):
+        rel = page.relative_to(dst).as_posix()
+        if rel == '404.html':
+            continue
+        if rel == 'index.html':
+            urls.append(base + '/')
+        elif rel.endswith('/index.html'):
+            urls.append(base + '/' + rel[:-len('index.html')])
+        else:
+            urls.append(base + '/' + rel[:-len('.html')])
+    body = ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)
+    (Path(dst) / 'sitemap.xml').write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n',
+        encoding='utf-8')
+    (Path(dst) / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n', encoding='utf-8')
 
 
 def leftovers(brand, dst):
