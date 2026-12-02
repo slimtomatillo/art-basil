@@ -1,6 +1,6 @@
 # Peach Tart brand (DRAFT, not adopted)
 
-Draft rewrite of `BRAND.md` for the case where Art Basil becomes Peach Tart. Nothing here is live. The rename is undecided until the California Lawyers for the Arts consult comes back. Sections that don't change from `BRAND.md` (audience, values, "what we're not", the decision questions) are carried over unchanged at the bottom.
+Draft rewrite of `BRAND.md` for when Peach Tart becomes the main name. Peach Tart is live at peachtart.com alongside Art Basil (see `DUAL_SITE.md`), and this doc is not yet adopted over `BRAND.md`. Sections that don't change from `BRAND.md` (audience, values, "what we're not", the decision questions) are carried over unchanged at the bottom.
 
 ## In one line
 
@@ -14,7 +14,7 @@ Peach Tart is a free, community-built guide to art near you.
 
 ## The name: two stories to choose from
 
-Both leave out Art Basel completely. We don't need a rival to define ourselves, and the footer disclaimer about Art Basel can go.
+Both stand on their own, with no comparison to any other fair or event. The old footer line about another fair isn't needed.
 
 ### Story A: tart means art, sweet and local
 
@@ -28,7 +28,7 @@ Keeps the old spirit (free, loud, local, open) but tells it with food instead of
 
 > Some art comes with a guest list. Peach Tart is the potluck: free, friendly, and plenty for everyone.
 
-**Recommendation:** Story A for the About page and logo, with Story B's potluck line available as voice colour. A stands on its own with no comparison, which is safer for trademark and easier for a new visitor to get in one breath.
+**Recommendation:** Story A for the About page and logo, with Story B's potluck line available as voice colour. A stands on its own with no comparison, and is easy for a new visitor to get in one breath.
 
 ## How we sound (additions)
 

@@ -1,17 +1,19 @@
 # Rename checklist: Art Basil → Peach Tart
 
-Status: **plan only.** Do not start until the CLA lawyer consult is back and Alex says go. Counts come from a grep of the repo on 2026-12-01 (`docs/data/` excluded, since the name isn't in event data).
+Status: **Peach Tart is live at peachtart.com next to Art Basil** (see `DUAL_SITE.md`). This checklist is for fully switching over, meaning retiring the Art Basil name and domain. That has not started and waits for Alex's go. Counts come from a grep of the repo on 2026-12-01 (`docs/data/` excluded, since the name isn't in event data).
 
 Because merging to `main` deploys live, do all of it on one branch and merge once, the same day the domain switches.
 
 ## 0. Before anything
 
-- [ ] Lawyer consult done and name confirmed. (Knockout so far: no US "Peach Tart" mark found; `peachtart.com` bought 2026-12-01, `.art` free.)
-- [ ] Also check "Peach Tart" in classes 9, 35, 41, 42 and for common-law use (bakeries and restaurants are fine in class 43; apps, listings and events are the ones that matter). Ask the lawyer to cover this.
+- [x] Name picked; `peachtart.com` bought 2026-12-01 (`peachtart.art` is free).
+- [ ] Also check "Peach Tart" in classes 9, 35, 41, 42 and for common-law use (bakeries and restaurants are fine in class 43; apps, listings and events are the ones that matter).
 - [ ] Decide: buy `peachtart.art` too (cheap, blocks look-alikes).
 - [ ] Pick name story and logo (`BRAND-peach-tart.md`, `logo-sketches.html`).
 
 ## 1. Domain and hosting (the part that can break links)
+
+> Peach Tart is already served by a Cloudflare Worker at peachtart.com (see `DUAL_SITE.md`), so the GitHub Pages items below are superseded. Left to do here: redirect the old domain, tidy the analytics hosts, and use Search Console's change of address.
 
 GitHub Pages serves **one** custom domain per repo, so the old domain can't just point at the same site.
 
@@ -66,7 +68,6 @@ Final art is drawn: see `rebrand/assets/` (outlined lettering, no font needed).
 - [ ] Google Business or Search Console, Web3Forms dashboard, analytics dashboard property names.
 - [ ] Jira project/board names and the Atlassian site, if they use the old name (internal, low priority).
 - [ ] Anyone who links to the site (venues, press, directories): send a short note with the new URL.
-- [ ] CLA consult brief (Claude Doc) mentions the old name; no action unless the lawyer asks.
 
 ## 8. Launch day order
 
