@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-01: **853**. With their own picture: **833** (98%). Showing the venue's logo instead: **6**. No picture at all: **14**.
+Current and upcoming events on 2026-12-02: **852**. With their own picture: **833** (98%). Showing the venue's logo instead: **4**. No picture at all: **15**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -14,7 +14,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `mtl` | Art Mûr | 5 | 2 | 0 | 3 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
-| `sf` | Marin Society of Artists | 3 | 1 | 2 | 0 |
+| `la` | LACMA | 25 | 24 | 0 | 1 |
 | `mtl` | Chiguer Art contemporain | 1 | 0 | 0 | 1 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
@@ -48,10 +48,9 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
 - [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
 
-**Marin Society of Artists** (`sf`)
+**LACMA** (`la`)
 
-- [MSA All About Women 2026](https://www.marinsocietyofartists.org/all-about-women-2026): venue logo; page last checked 2026-11-18
-- [MSA Visionary Marin](https://www.marinsocietyofartists.org/visionarymarin): venue logo; page last checked 2026-11-18
+- [Laura Gilpin: A Western View](https://lacma.org/art/exhibition/laura-gilpin-western-view): blank; page last checked 2026-12-02
 
 **Chiguer Art contemporain** (`mtl`)
 
