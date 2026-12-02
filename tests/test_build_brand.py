@@ -42,12 +42,15 @@ class BuildBrandTest(unittest.TestCase):
         self.assertIn("Peach Tart is an independent guide and isn\\'t endorsed by any of the venues listed.", text)
         self.assertNotIn('Basel', text)
 
-    def test_contact_email_is_kept(self):
-        dst, hits = self.build({'a.js': "const E = 'info.artbasil@gmail.com'; // Art Basil"})
+    def test_contact_email_and_form_key_are_swapped(self):
+        dst, hits = self.build({'a.js': "const E = 'info.artbasil@gmail.com'; const K = '99b3fc37-d53f-44b8-a3ef-04ab91c3ed21'; // Art Basil",
+                                'c.html': '<a href="mailto:info.artbasil@gmail.com">Contact</a>'})
         self.assertEqual(hits, [])
         text = (dst / 'a.js').read_text()
-        self.assertIn('info.artbasil@gmail.com', text)
-        self.assertIn('// Peach Tart', text)
+        self.assertIn("'hello@peachtart.com'", text)
+        self.assertIn("'33e0dd86-db6f-43ee-ab18-2ec81dd3b556'", text)
+        self.assertNotIn('99b3fc37', text)
+        self.assertIn('mailto:hello@peachtart.com', (dst / 'c.html').read_text())
 
     def test_noindex_tag_and_header(self):
         dst, _ = self.build({'index.html': '<html><head><title>x</title></head></html>'})
