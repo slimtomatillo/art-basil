@@ -195,12 +195,19 @@ Refreshing everything daily would need about 11,400 a month. Instead:
 - **MoMA pages ZenRows refuses are fetched again with `js_render`** (WEBSITE-138). A plain `premium_proxy` fetch of a MoMA
   page sometimes answers 422 RESP001 ("try enabling javascript rendering"), moving from page to page; one event page
   (Ana Mendieta) was refused in four daily runs in a row, and probes with `js_render` got through every time. So a
-  host in `utils.PROXY_JS_RETRY_HOSTS` (MoMA only) that gets that answer is fetched once more with `js_render`, only
+  host in `utils.PROXY_JS_RETRY_HOSTS` (MoMA and Asia Society) that gets that answer is fetched once more with `js_render`, only
   for that page: 25 credits on top of the 10, on the pages that need it, so the normal fetch stays at 10. The count
   is `utils.PROXY_JS_RETRIES`; the descriptions pass adds 25 credits for each to the credits it logs ("N of them fetched
   again with js_render"), and it still opens at most 4 proxied pages a run. A second refusal is not retried again, and
   neither is any other answer (a 403, or a 402 out of credits). To use it for another host, add it to the set (it must
-  be on `PROXY_DOMAINS` without `js_render` already).
+  be on `PROXY_DOMAINS` without `js_render` already). **Asia Society Museum** (`asiasociety.org`, WEBSITE-144) is on the
+  list too: its Upcoming page answered 422 RESP001 in the daily run of 2026-12-02 and was dropped (existing data kept). Its
+  two pages are fetched by the scraper, not the descriptions pass, so a retry there is not added to the credits the
+  descriptions line reports: look for the warning `ZenRows refused <url> (422 RESP001); fetching it once more with
+  js_render (25 credits)` in the job log. It is on the 8-day refresh, so a retry costs about 25 credits a page, a few
+  dozen a month at most. If a retried page is refused again (the log then says `ZenRows refused ... (422)` with no
+  warning after it), the next thing to try is `proxy_country=us`, which fixed the same 422 for Marin Civic Center, Gagosian,
+  El Museo and Dia.
 - **David Zwirner** (`www.davidzwirner.com`, WEBSITE-131): the exhibitions page worked on a direct fetch until
   2026-11-17, then answered a 403 from CloudFront (919 bytes, no title) in the daily runs of 11-18 and 11-19 and from a
   laptop too. A Probe page run (2026-11-19) with `premium_proxy` alone returned 200, 205 KB, with the 12 cards the

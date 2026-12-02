@@ -1,7 +1,7 @@
 # Run with the project's Python: python -m unittest discover -s tests
 #
-# WEBSITE-138: a page on a host in utils.PROXY_JS_RETRY_HOSTS (MoMA) that ZenRows refuses with a 422 RESP001 is fetched once more
-# with js_render, and only then. No network.
+# WEBSITE-138: a page on a host in utils.PROXY_JS_RETRY_HOSTS (MoMA, and Asia Society Museum from WEBSITE-144) that ZenRows refuses
+# with a 422 RESP001 is fetched once more with js_render, and only then. No network.
 import os
 import sys
 import unittest
@@ -12,6 +12,7 @@ import requests
 import utils
 
 MOMA = 'https://www.moma.org/calendar/exhibitions/5964'
+ASIA_SOCIETY = ['https://asiasociety.org/new-york/exhibitions/current', 'https://asiasociety.org/new-york/exhibitions']
 REFUSED = '{"code":"RESP001","instance":"/v1","status":422,"title":"Could not get content. try enabling javascript rendering (RESP001)"}'
 PAGE = '<html><head><title>Ana Mendieta | MoMA</title></head><body><p>A retrospective.</p></body></html>'
 
@@ -71,6 +72,26 @@ class JsRetryTest(unittest.TestCase):
         self.assertEqual(len(options), 1)
         self.assertTrue(utils.PROXY_EXHAUSTED)
 
+    def test_asia_society_pages_are_fetched_again_with_js_render_after_a_422(self):
+        # WEBSITE-144: its Upcoming page answered 422 RESP001 in the daily run of 2026-12-02 and was dropped
+        for url in ASIA_SOCIETY:
+            utils.PROXY_JS_RETRIES = 0
+            soup, options = self.fetch(url, FakeResponse(422, REFUSED), FakeResponse(200, PAGE))
+            self.assertIsNotNone(soup, url)
+            self.assertEqual(options, [{'premium_proxy': 'true'}, {'premium_proxy': 'true', 'js_render': 'true'}], url)
+            self.assertEqual(utils.PROXY_JS_RETRIES, 1)
+
+    def test_an_asia_society_page_refused_twice_is_dropped_after_one_retry(self):
+        soup, options = self.fetch(ASIA_SOCIETY[1], FakeResponse(422, REFUSED), FakeResponse(422, REFUSED))
+        self.assertIsNone(soup)
+        self.assertEqual(len(options), 2)
+
+    def test_an_asia_society_page_that_comes_back_costs_no_retry(self):
+        soup, options = self.fetch(ASIA_SOCIETY[0], FakeResponse(200, PAGE))
+        self.assertIsNotNone(soup)
+        self.assertEqual(options, [{'premium_proxy': 'true'}])
+        self.assertEqual(utils.PROXY_JS_RETRIES, 0)
+
     def test_a_host_that_is_not_listed_is_not_retried(self):
         url = 'https://www.marincounty.gov/departments/cultural-services/art-exhibits/civic-center-art-gallery'
         soup, options = self.fetch(url, FakeResponse(422, REFUSED))
@@ -83,9 +104,13 @@ class JsRetryTest(unittest.TestCase):
         self.assertIsNone(soup)
         self.assertEqual(len(options), 1)                                           # gagosian.com is on js_render already
 
-    def test_moma_is_listed_and_its_plain_options_do_not_already_render(self):
-        self.assertIn('www.moma.org', utils.PROXY_JS_RETRY_HOSTS)
-        self.assertEqual(utils.PROXY_DOMAINS['www.moma.org'], {'premium_proxy': 'true'})
+    def test_moma_and_asia_society_are_listed_and_their_plain_options_do_not_already_render(self):
+        for host in ('www.moma.org', 'asiasociety.org'):
+            self.assertIn(host, utils.PROXY_JS_RETRY_HOSTS)
+            self.assertEqual(utils.PROXY_DOMAINS[host], {'premium_proxy': 'true'}, host)
+        # the scraper reads these pages, and they are proxied hosts
+        import scrapers.nyc.asia_society_museum as asia_society
+        self.assertTrue(all(url.startswith('https://asiasociety.org/') for url in asia_society.PAGES))
         self.assertLessEqual(utils.PROXY_JS_RETRY_HOSTS, set(utils.PROXY_DOMAINS))   # a retry host is a proxied host
 
 
