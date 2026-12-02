@@ -19,7 +19,7 @@ Visitors have a page, `whats-new.html`, listing what changed on the site. It is 
 - **Edit `docs/` as usual.** Never edit the Peach Tart copy by hand. The build swaps the name, domain, logo, email and form key.
 - **The build fails if the old name is left in the copy** ("Art Basil", "Art Basel", "artbasil"). If you add text, a link or an email that the replace rules do not cover, add a rule in `brands/peachtart.json`. Run `python build_brand.py peachtart` and `python -m unittest tests.test_build_brand` before opening a pull request that touches `docs/`.
 - **What's new entries show on both sites**, so write them to suit both names.
-- **Do not redirect, rename or retire Art Basil** until Alex says so. Art Basil is held as the live name while a Y Combinator application is pending (answer due 2026-12-11); the plan is to move to Peach Tart afterwards.
+- **Do not redirect, rename or retire Art Basil** until Alex says so. Both names stay live for now; moving fully to Peach Tart is a later decision that is Alex's to make.
 
 ## Merging to `main` deploys live
 
