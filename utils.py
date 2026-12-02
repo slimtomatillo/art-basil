@@ -217,6 +217,8 @@ PROXY_DOMAINS = {
     'www.davidzwirner.com': {'premium_proxy': 'true'},
     # Asia Society Museum (two pages), El Museo del Barrio and the Museum of the Moving Image: Cloudflare
     # challenges, fine in a browser, server-rendered. premium_proxy alone first (10 credits a page) - not live-tested.
+    # Asia Society's Upcoming page answered 422 RESP001 on 2026-12-02, so a page that gets that answer is fetched again
+    # with js_render (25 credits) through PROXY_JS_RETRY_HOSTS, and only that page pays the extra (WEBSITE-144).
     'asiasociety.org': {'premium_proxy': 'true'},
     # El Museo answered 422 RESP001 ("try enabling javascript rendering") on its first run (2026-11-15), so it has
     # js_render (25 credits, about 190 a month) and proxy_country=us.
@@ -263,8 +265,9 @@ PROXY_EXHAUSTED = False
 # Hosts whose pages ZenRows sometimes refuses with a 422 RESP001 ("try enabling javascript rendering") on a plain fetch and
 # serves with js_render (WEBSITE-138). A page that gets that answer is fetched once more with js_render, 25 credits instead of
 # 10, so the dearer fetch is paid only for the pages that need it. MoMA: 5964 (Ana Mendieta) was refused in four daily runs in
-# a row, and probes on 2026-11-18 got 200 with js_render on both pages that a plain fetch had refused.
-PROXY_JS_RETRY_HOSTS = frozenset({'www.moma.org'})
+# a row, and probes on 2026-11-18 got 200 with js_render on both pages that a plain fetch had refused. Asia Society Museum
+# (WEBSITE-144): its Upcoming page answered the same 422 in the daily run of 2026-12-02 and was dropped (existing data kept).
+PROXY_JS_RETRY_HOSTS = frozenset({'www.moma.org', 'asiasociety.org'})
 # How many pages were fetched a second time with js_render in this run (descriptions.py adds their credits to its report)
 PROXY_JS_RETRIES = 0
 
