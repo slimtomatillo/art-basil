@@ -114,7 +114,10 @@ class ListingTest(unittest.TestCase):
         self.assertEqual(stored[0]['links'][0], {'link': 'https://g.example/now-showing/', 'description': 'Event Page'})
 
     def test_dev_runs_store_nothing(self):
-        with mock.patch.object(_common, 'process_event') as process:
+        # "today" is fixed like the other tests here: the show below ends on 2026-12-01, so on the real date after that
+        # it counts as past and is not published at all (this test failed from 2026-12-02 for that reason)
+        with mock.patch.object(_common, 'process_event') as process, \
+                mock.patch.object(_common, 'region_today', return_value=TODAY):
             listing = _common.Listing('dev', 'tor', 'Gallery', soup(self.HTML), PAGE)
             listing.add('Now Showing', dt.date(2026, 10, 1), dt.date(2026, 12, 1))
             self.assertEqual(listing.publish(), 1)
