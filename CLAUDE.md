@@ -12,6 +12,15 @@ Visitors have a page, `whats-new.html`, listing what changed on the site. It is 
 - **Format and examples:** `OPERATIONS.md`, "What's new (the visitor page)". An entry is `{ "date": "YYYY-MM-DD", "title": "...", "text": "..." }`; add it near the top. A bad date, a missing title or text, or entries out of order fail `tests/whatsNew.test.js`.
 - Several related pull requests in one story make one entry. If you are not sure whether a change counts, ask the person you are working with.
 
+## There are two sites: Art Basil and Peach Tart
+
+`docs/` is the Art Basil site (artbasil.info). A re-branded copy, **Peach Tart** (peachtart.com), is built from it by `python build_brand.py peachtart` (rules in `brands/peachtart.json`, output in `dist/peachtart/`, which is not committed) and served by a Cloudflare Worker. Both are live, both read the same event data, and a merge to `main` that touches the site redeploys both. Details: `rebrand/DUAL_SITE.md`.
+
+- **Edit `docs/` as usual.** Never edit the Peach Tart copy by hand. The build swaps the name, domain, logo, email and form key.
+- **The build fails if the old name is left in the copy** ("Art Basil", "Art Basel", "artbasil"). If you add text, a link or an email that the replace rules do not cover, add a rule in `brands/peachtart.json`. Run `python build_brand.py peachtart` and `python -m unittest tests.test_build_brand` before opening a pull request that touches `docs/`.
+- **What's new entries show on both sites**, so write them to suit both names.
+- **Do not redirect, rename or retire Art Basil** until Alex says so. Both names stay live for now; moving fully to Peach Tart is a later decision that is Alex's to make.
+
 ## Merging to `main` deploys live
 
 The site is static on GitHub Pages and the daily scrape commits straight to `main`, so a merge is a release. Do not merge anything that looks unfinished to a visitor (an empty toggle, a half-built filter); hold it or hide it until it is whole.
