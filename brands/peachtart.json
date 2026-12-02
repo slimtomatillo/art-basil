@@ -4,6 +4,14 @@
   "noindex": true,
   "replace": [
     [
+      "info.artbasil@gmail.com",
+      "hello@peachtart.com"
+    ],
+    [
+      "99b3fc37-d53f-44b8-a3ef-04ab91c3ed21",
+      "33e0dd86-db6f-43ee-ab18-2ec81dd3b556"
+    ],
+    [
       "isn\\'t affiliated with Art Basel or endorsed",
       "isn\\'t endorsed"
     ],
@@ -32,9 +40,7 @@
       "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n            <p class=\"text-muted mb-0 mx-auto\" style=\"max-width: 32rem; font-size: 1.05rem;\">A free, community-built guide to art near you.</p>\n        </header>"
     ]
   ],
-  "keep": [
-    "info.artbasil@gmail.com"
-  ],
+  "keep": [],
   "also_rewrite": [
     "data/whats_new.json"
   ],

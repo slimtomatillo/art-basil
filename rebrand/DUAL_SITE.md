@@ -12,7 +12,7 @@ Status: **live at peachtart.com** (hidden from search engines while `noindex` is
 
 ## What is shared on purpose, for now
 
-- **Contact email and Web3Forms key:** the forms still go to `info.artbasil@gmail.com`. Form emails say "Peach Tart" in the subject. Change this in `brands/peachtart.json` ("keep") and `docs/web3forms.js` when there is a Peach Tart address and key.
+- **Contact email and Web3Forms key:** Peach Tart has its own: `hello@peachtart.com` (Cloudflare Email Routing, forwards to Alex's Gmail) and its own Web3Forms key, both set in `brands/peachtart.json`. Art Basil keeps `info.artbasil@gmail.com` and its key.
 - **Google Analytics:** same measurement ID, so both sites report into one property.
 - **GitHub repo name** stays `art-basil`.
 
