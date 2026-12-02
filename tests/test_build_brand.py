@@ -53,13 +53,30 @@ class BuildBrandTest(unittest.TestCase):
         self.assertIn('mailto:hello@peachtart.com', (dst / 'c.html').read_text())
 
     def test_noindex_tag_and_header(self):
-        dst, _ = self.build({'index.html': '<html><head><title>x</title></head></html>'})
+        dst, _ = self.build({'index.html': '<html><head><title>x</title></head></html>'}, dict(BRAND, noindex=True))
         self.assertIn('<meta name="robots" content="noindex">', (dst / 'index.html').read_text())
         self.assertIn('X-Robots-Tag: noindex', (dst / '_headers').read_text())
         off = dict(BRAND, noindex=False)
         dst2, _ = self.build({'index.html': '<html><head></head></html>'}, off)
         self.assertNotIn('noindex', (dst2 / 'index.html').read_text())
         self.assertFalse((dst2 / '_headers').exists())
+
+    def test_findable_copy_gets_robots_and_sitemap(self):
+        brand = dict(BRAND, noindex=False, site_url='https://peachtart.com')
+        dst, _ = self.build({'index.html': '<head></head>', 'sf/index.html': '<head></head>', 'sf/venues.html': '<head></head>', '404.html': '<head></head>'}, brand)
+        sitemap = (dst / 'sitemap.xml').read_text()
+        for u in ['https://peachtart.com/', 'https://peachtart.com/sf/', 'https://peachtart.com/sf/venues']:
+            self.assertIn(f'<loc>{u}</loc>', sitemap)
+        self.assertNotIn('404', sitemap)
+        robots = (dst / 'robots.txt').read_text()
+        self.assertIn('Sitemap: https://peachtart.com/sitemap.xml', robots)
+        self.assertNotIn('Disallow', robots)
+        self.assertFalse((dst / '_headers').exists())
+
+    def test_hidden_copy_has_no_sitemap(self):
+        brand = dict(BRAND, noindex=True, site_url='https://peachtart.com')
+        dst, _ = self.build({'index.html': '<head></head>'}, brand)
+        self.assertFalse((dst / 'sitemap.xml').exists())
 
     def test_data_and_vendor_left_alone_except_whats_new(self):
         dst, hits = self.build({
@@ -81,6 +98,14 @@ class BuildBrandTest(unittest.TestCase):
         dst, _ = self.build({'CNAME': 'artbasil.info', 'index.html': '<head></head>', 'images/logo.svg': '<svg>old</svg>'})
         self.assertFalse((dst / 'CNAME').exists())
         self.assertIn('peach', (dst / 'images/logo.svg').read_text().lower())
+
+    def test_google_analytics_is_off_on_the_copy(self):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
+        build_brand.build(BRAND, ROOT / 'docs', tmp / 'out')
+        js = (tmp / 'out' / 'analytics.js').read_text()
+        self.assertIn('const LIVE_HOSTS = [];', js)
+        self.assertNotIn('artbasil', js)
 
     def test_real_site_builds_clean(self):
         tmp = Path(tempfile.mkdtemp())

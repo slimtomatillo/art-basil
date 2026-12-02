@@ -1,7 +1,7 @@
 {
   "_about": "Peach Tart copy of the site. Built from docs/ by build_brand.py; nothing in docs/ is changed. Replacements run in order and are plain text, not patterns.",
   "output": "dist/peachtart",
-  "noindex": true,
+  "noindex": false,
   "replace": [
     [
       "info.artbasil@gmail.com",
@@ -38,6 +38,10 @@
     [
       "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n        </header>",
       "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n            <p class=\"text-muted mb-0 mx-auto\" style=\"max-width: 32rem; font-size: 1.05rem;\">A free, community-built guide to art near you.</p>\n        </header>"
+    ],
+    [
+      "const LIVE_HOSTS = ['peachtart.com', 'www.peachtart.com'];",
+      "const LIVE_HOSTS = [];   // Google Analytics is off on this copy, so it does not share the other site's numbers"
     ]
   ],
   "keep": [],
@@ -56,5 +60,6 @@
     "images/apple-touch-icon.png": "rebrand/assets/apple-touch-icon.png",
     "images/og-image.png": "rebrand/assets/og-image.png"
   },
-  "forbidden": "art ?basil|art ?basel"
+  "forbidden": "art ?basil|art ?basel",
+  "site_url": "https://peachtart.com"
 }
