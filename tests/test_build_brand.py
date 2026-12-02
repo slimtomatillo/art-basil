@@ -99,6 +99,14 @@ class BuildBrandTest(unittest.TestCase):
         self.assertFalse((dst / 'CNAME').exists())
         self.assertIn('peach', (dst / 'images/logo.svg').read_text().lower())
 
+    def test_google_analytics_is_off_on_the_copy(self):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
+        build_brand.build(BRAND, ROOT / 'docs', tmp / 'out')
+        js = (tmp / 'out' / 'analytics.js').read_text()
+        self.assertIn('const LIVE_HOSTS = [];', js)
+        self.assertNotIn('artbasil', js)
+
     def test_real_site_builds_clean(self):
         tmp = Path(tempfile.mkdtemp())
         self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))

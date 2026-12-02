@@ -38,6 +38,10 @@
     [
       "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n        </header>",
       "min(430px, 100%); height: auto; vertical-align: middle;\">\n            </h1>\n            <p class=\"text-muted mb-0 mx-auto\" style=\"max-width: 32rem; font-size: 1.05rem;\">A free, community-built guide to art near you.</p>\n        </header>"
+    ],
+    [
+      "const LIVE_HOSTS = ['peachtart.com', 'www.peachtart.com'];",
+      "const LIVE_HOSTS = [];   // Google Analytics is off on this copy, so it does not share the other site's numbers"
     ]
   ],
   "keep": [],
