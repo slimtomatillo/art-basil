@@ -107,6 +107,15 @@ class BuildBrandTest(unittest.TestCase):
         self.assertIn('const LIVE_HOSTS = [];', js)
         self.assertNotIn('artbasil', js)
 
+    def test_old_repo_address_is_not_in_the_copy(self):
+        dst, left = self.build({'index.html': "<head><script>const basePath = x ? '../' : 'https://raw.githubusercontent.com/slimtomatillo/art-basil/main/';</script></head>"})
+        self.assertEqual(left, [])
+        self.assertNotIn('art-basil', (dst / 'index.html').read_text())
+
+    def test_hyphenated_old_name_is_reported(self):
+        _, left = self.build({'page.html': 'see github.com/someone/art-basil'})
+        self.assertEqual(len(left), 1)
+
     def test_real_site_builds_clean(self):
         tmp = Path(tempfile.mkdtemp())
         self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
