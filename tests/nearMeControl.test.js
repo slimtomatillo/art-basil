@@ -147,7 +147,7 @@ test('sharing a location shows each venue’s distance and puts the nearest firs
     assert.deepStrictEqual(ctx.shown.order, ['row1', 'row3', 'row0', 'row2']);   // near, near, far, then the one without
     assert.strictEqual(ctx.control.label.textContent, 'Nearest first');
     assert.strictEqual(main(ctx).attributes['aria-pressed'], 'true');
-    assert.match(text(ctx), /nearest first.*straight-line, so approximate/);
+    assert.match(text(ctx), /Nearest first\. Distances are approximate\./);
 });
 
 test('kilometres outside the US regions', async () => {
@@ -226,7 +226,7 @@ test('venue data that will not load is reported and can be retried', async () =>
     main(ctx).click();
     await settle();
     assert.strictEqual(attempts, 2);
-    assert.match(text(ctx), /nearest first/);
+    assert.match(text(ctx), /Nearest first/);
 });
 
 test('a visitor far from the region is told how far, and nothing is shown or reordered', async () => {
