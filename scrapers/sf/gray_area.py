@@ -5,12 +5,15 @@ a small label ("Gallery Spotlight", "Exhibition"), the title, and the dates in a
 ("November 1, 2026 – January 10, 2027"), linking to the show's own page. The same page lists every
 past show, which are dropped as past. "Machine Vitrine" pieces (a small display case in the lobby)
 carry no dates and link to one shared page, so they cannot be placed and are skipped. The show's
-page has a long description; its first paragraph is used.
+page has a long description; its first paragraph is used. grayarea.org refuses pictures requested
+from another site (403 hotlink protection), so they are served through the image proxy
+(`images.resized_image_url`), which also shrinks them.
 """
 import logging
 import re
 
 from date_parsing import parse_date_text
+from images import resized_image_url
 from processing import region_today
 from scrapers.tor._common import publish
 from utils import fetch_and_parse
@@ -71,6 +74,6 @@ def scrape_gray_area(env='prod', region='sf'):
         picture = re.search(r'url\(([^)]+)\)', item.select_one('.image')['style']) if item.select_one('.image[style]') else None
         found += publish(env, region, VENUE, title, start_date, end_date, link['href'],
                          tag='gallery', description=_description(link['href']), seen=seen,
-                         image=picture.group(1) if picture else None)
+                         image=resized_image_url(picture.group(1)) if picture else None)
     if not found:
         logging.warning("Gray Area: no current or upcoming exhibition listed; existing data kept.")
