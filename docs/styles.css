@@ -1961,9 +1961,14 @@ body {
 
 /* "Oregon, USA" under the region's title (regionPlace.js fills it). It keeps its height while
    empty so the header does not jump when the text arrives. */
+/* The title's own bottom margin (Bootstrap's mb-3) is removed so the place sits right under it. */
+.region-page .header-region .region-title {
+    margin-bottom: 0.15rem !important;
+}
+
 .region-page .region-place-line {
     min-height: 1.5em;
-    margin: -0.25rem 0 0.75rem;
+    margin: 0 0 0.75rem;
     color: #495057;
     font-size: 0.95rem;
 }
