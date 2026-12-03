@@ -4,6 +4,18 @@
   "noindex": false,
   "replace": [
     [
+      "font-family: 'Bagel Fat One', 'Arial Rounded MT Bold', system-ui, sans-serif;\n    font-weight: 400;",
+      "font-family: 'Fredoka', 'Arial Rounded MT Bold', system-ui, sans-serif;\n    font-weight: 600;"
+    ],
+    [
+      "font-family: 'Bagel Fat One', 'Arial Rounded MT Bold', system-ui, sans-serif;",
+      "font-family: 'Fredoka', 'Arial Rounded MT Bold', system-ui, sans-serif;\n    font-weight: 600;"
+    ],
+    [
+      "family=Bagel+Fat+One&family=Inter",
+      "family=Fredoka:wght@600&family=Inter"
+    ],
+    [
       "'https://raw.githubusercontent.com/slimtomatillo/art-basil/main/'",
       "'/'"
     ],
