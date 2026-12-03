@@ -4771,7 +4771,8 @@
                 "photography",
                 "painting",
                 "sculpture",
-                "film-video"
+                "film-video",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -7151,7 +7152,8 @@
                 "exhibition",
                 "past",
                 "museum",
-                "installation"
+                "installation",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -9171,7 +9173,8 @@
                 "past",
                 "gallery",
                 "photography",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -14567,7 +14570,8 @@
                 "exhibition",
                 "current",
                 "museum",
-                "photography"
+                "photography",
+                "new-media"
             ],
             "phase": "current",
             "dates": {
@@ -23051,7 +23055,8 @@
                 "exhibition",
                 "past",
                 "museum",
-                "film-video"
+                "film-video",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -26991,7 +26996,8 @@
                 "past",
                 "museum",
                 "installation",
-                "film-video"
+                "film-video",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -27050,7 +27056,8 @@
                 "museum",
                 "photography",
                 "painting",
-                "sculpture"
+                "sculpture",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -29372,7 +29379,8 @@
                 "exhibition",
                 "past",
                 "museum",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -29610,7 +29618,8 @@
                 "exhibition",
                 "past",
                 "museum",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -31601,7 +31610,8 @@
                 "exhibition",
                 "past",
                 "museum",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -31750,7 +31760,8 @@
                 "photography",
                 "painting",
                 "sculpture",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -32497,7 +32508,8 @@
                 "photography",
                 "sculpture",
                 "printmaking",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -32919,7 +32931,8 @@
                 "past",
                 "museum",
                 "sculpture",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -33333,7 +33346,8 @@
                 "photography",
                 "painting",
                 "sculpture",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -33513,7 +33527,8 @@
                 "photography",
                 "painting",
                 "sculpture",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -43139,7 +43154,8 @@
                 "future",
                 "gallery",
                 "sculpture",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "future",
             "dates": {
@@ -44894,7 +44910,8 @@
                 "gallery",
                 "painting",
                 "free",
-                "past"
+                "past",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -45647,7 +45664,8 @@
                 "future",
                 "museum",
                 "sculpture",
-                "free"
+                "free",
+                "new-media"
             ],
             "phase": "future",
             "dates": {
@@ -45953,6 +45971,38 @@
             ],
             "last_updated": "2026-12-03 15:30:10",
             "hash": "7b3c81281c9e8b93c29553e10770430b"
+        }
+    },
+    "Gray Area": {
+        "Ira Greenberg: Protobyte Phylogeny-Gray Area": {
+            "name": "Ira Greenberg: Protobyte Phylogeny",
+            "venue": "Gray Area",
+            "description": "Ira Greenberg\u2019s Protobytes are artificial life forms grown from code and mathematics. He began them in 2003 as two-dimensional drawing routines in ActionScript. Today each body grows from a genome of 61 numbers, which set everything from its superformula cross-sections to coordinate warps after D\u2019Arcy Thompson, the biologist whose On Growth and Form showed that the shapes of related species could be drawn as deformations of a single grid. Greenberg wrote the code by hand for decades. The engine\u2026",
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "new-media",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-01",
+                "end": "2027-01-10"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://grayarea.org/event/protobyte-phylogeny-ira-greenberg/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://grayarea.org/wp-content/uploads/2026/10/\u00a9Barak-Shrama-edited-lowres-19-scaled.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-03 20:18:37",
+            "hash": "86828963e399cec3ef308910971db379"
         }
     }
 }

@@ -45,7 +45,8 @@ PROPOSED = {
     'fashion': (r"\bfashion|\bcouture|\bgarments?\b|\bcostumes?\b", 1),
     'design': (r"\bdesign(s|er|ers|ed|ing)?\b", 3, r"\bdesign(s|er|ers)?\b"),
     'architecture': (r"\barchitect(s|ure|ural)?\b", 2),
-    'new-media': (r"\bnew media|\bdigital (art|media|works?)\b|\binteractive\b|\bvirtual reality|\baugmented reality|\bgenerative\b|\bnet\.? ?art|\bvideo games?\b|\bsound art", 1),
+    # Not a bare "interactive" (it tags a Rube Goldberg show); Gray Area and other tech-and-art venues are the target.
+    'new-media': (r"\bnew media|\bdigital (art|media|works?)\b|\binteractive (art|installations?|works?|artworks?|experiences?|sculptures?|simulations?)\b|\bvirtual reality|\baugmented reality|\bgenerative (art|design|systems?|works?)\b|\balgorithmic art|\bcreative cod(ing|ers?)\b|\bartificial (intelligence|life)\b|\bmachine learning|\bnet\.? ?art|\bvideo games?\b|\bsound art", 1),
     # --- theme
     'indigenous': (r"\bindigenous|\bnative american|\bnative californian|\bnative (art|artists|peoples|nations)\b|\bfirst nations|\binuit\b|\bpacific islanders?\b", 1),
     # Identity tags fire only on explicit identity language in the venue's own
@@ -61,7 +62,7 @@ PROPOSED = {
 APPROVED_TAGS = {
     # medium
     'photography', 'painting', 'sculpture', 'drawing', 'printmaking', 'ceramics',
-    'textiles', 'installation', 'film-video', 'fashion', 'architecture',
+    'textiles', 'installation', 'film-video', 'fashion', 'architecture', 'new-media',
     # theme
     'indigenous', 'asian-american', 'latinx', 'black-art', 'queer',
 }

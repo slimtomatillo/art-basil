@@ -16,7 +16,7 @@
     // clicking its chip; it just isn't offered in the panel.
     const TAG_GROUPS = [
         { id: 'medium', label: 'Medium', tags: [
-            'architecture', 'ceramics', 'drawing', 'fashion', 'film-video', 'installation',
+            'architecture', 'ceramics', 'drawing', 'fashion', 'film-video', 'installation', 'new-media',
             'painting', 'photography', 'printmaking', 'sculpture', 'textiles'] },
         { id: 'theme', label: 'Theme', tags: [
             'asian-american', 'black-art', 'immigrant', 'indigenous', 'latinx', 'queer',
