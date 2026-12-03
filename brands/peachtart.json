@@ -4,6 +4,10 @@
   "noindex": false,
   "replace": [
     [
+      "'https://raw.githubusercontent.com/slimtomatillo/art-basil/main/'",
+      "'/'"
+    ],
+    [
       "info.artbasil@gmail.com",
       "hello@peachtart.com"
     ],
@@ -60,6 +64,6 @@
     "images/apple-touch-icon.png": "rebrand/assets/apple-touch-icon.png",
     "images/og-image.png": "rebrand/assets/og-image.png"
   },
-  "forbidden": "art ?basil|art ?basel",
+  "forbidden": "art[ -]?basil|art ?basel|slimtomatillo",
   "site_url": "https://peachtart.com"
 }
