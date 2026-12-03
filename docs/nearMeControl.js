@@ -16,8 +16,7 @@ const NEAR_ME_MESSAGES = {
     unavailable: 'Couldn’t work out where you are. Try again in a moment.',
     timeout: 'Finding your location took too long. Try again.',
     data: 'Couldn’t load the venue locations. Try again.',
-    on: nearestFirst => `Showing how far each show is from where you are${nearestFirst ? ', nearest first' : ''}. ` +
-        'Distances are straight-line, so approximate.',
+    on: nearestFirst => (nearestFirst ? 'Nearest first. ' : '') + 'Distances are approximate.',
     far: distance => `You’re about ${distance} from the venues listed here, so distances aren’t shown.`,
     // Shown in the bubble behind the info icon next to the button
     privacy: 'Your location stays in this browser. It isn’t saved or sent anywhere.',
