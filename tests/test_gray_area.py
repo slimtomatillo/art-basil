@@ -70,6 +70,58 @@ class GrayAreaTest(unittest.TestCase):
         self.assertTrue(run()[0]['description'].startswith('Ira Greenberg’s Protobytes'))
 
 
+VITRINE = ('<section><h2>Machine Vitrine</h2></section>'
+           '<section><h2 class="heading">Now Showing:</h2></section>'
+           '<section class="body-text"><div><h5>&nbsp;</h5><p><img src="https://x/r.png" alt=""></p></div>'
+           '<div><h5><h3 id="requiem-aeternum"><em>Requiem Aternum</em></h3></h5>'
+           '<p><strong><a href="https://t">Tori Sommerhof</a></strong><br/>2026<br/>Video collage<br/>Runtime: 15:43</p>'
+           '<p><strong>Do old symbols of the past haunt us?</strong></p><p>A looping collage of print catalogues.</p></div></section>'
+           '<section><h2 class="heading">Previously On View:</h2></section>'
+           '<section class="body-text"><div><h3 id="five-wells">Five Wells</h3><p>Nicholas Delap</p></div></section>')
+
+
+def run_vitrine(stored_db=None):
+    stored, saved = [], []
+    db = stored_db if stored_db is not None else {}
+    with mock.patch.object(gray_area, 'fetch_and_parse', side_effect=lambda url, *a, **k: BeautifulSoup(VITRINE, 'html.parser')), \
+            mock.patch.object(gray_area, 'process_event', side_effect=lambda d, r: stored.append(d)), \
+            mock.patch.object(gray_area, 'load_db', return_value=db), \
+            mock.patch.object(gray_area, 'save_db', side_effect=lambda d, r: saved.append(d)):
+        gray_area.scrape_machine_vitrine(env='prod')
+    return stored, saved
+
+
+class MachineVitrineTest(unittest.TestCase):
+    def test_the_piece_now_showing_is_an_ongoing_show_with_no_dates(self):
+        (e,), _ = run_vitrine()
+        self.assertEqual(e['name'], 'Tori Sommerhof: Requiem Aternum')
+        self.assertEqual((e['phase'], e['ongoing'], e['dates']), ('current', True, {'start': None, 'end': None}))
+        self.assertEqual(e['links'][0]['link'], gray_area.VITRINE_URL + '#requiem-aeternum')
+        self.assertIn({'link': resized_image_url('https://x/r.png'), 'description': 'Image'}, e['links'])
+        self.assertTrue(e['description'].startswith("Part of Machine Vitrine"))
+        self.assertIn('looping collage', e['description'])
+
+    def test_previously_on_view_is_not_published(self):
+        stored, _ = run_vitrine()
+        self.assertEqual(len(stored), 1)
+
+    def test_an_earlier_piece_still_current_is_marked_past(self):
+        old = {'phase': 'current', 'ongoing': True, 'tags': ['exhibition', 'current'],
+               'links': [{'link': gray_area.VITRINE_URL + '#five-wells', 'description': 'Event Page'}]}
+        show = {'phase': 'current', 'ongoing': False, 'tags': ['current'],
+                'links': [{'link': 'https://grayarea.org/event/x/', 'description': 'Event Page'}]}
+        _, saved = run_vitrine({gray_area.VENUE: {'a': old, 'b': show}})
+        self.assertEqual((old['phase'], old['ongoing'], old['tags']), ('past', False, ['exhibition', 'past']))
+        self.assertEqual(show['phase'], 'current')
+        self.assertEqual(len(saved), 1)
+
+    def test_a_page_without_a_now_showing_piece_changes_nothing(self):
+        with mock.patch.object(gray_area, 'fetch_and_parse', return_value=BeautifulSoup('<h2>Machine Vitrine</h2>', 'html.parser')), \
+                mock.patch.object(gray_area, 'process_event') as process:
+            gray_area.scrape_machine_vitrine(env='prod')
+        process.assert_not_called()
+
+
 class NewMediaTagTest(unittest.TestCase):
     def tags(self, name, description=''):
         return tagging.content_tags({'name': name, 'description': description, 'venue': 'Some Gallery'})
