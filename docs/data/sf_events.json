@@ -46001,8 +46001,38 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-03 20:36:47",
-            "hash": "81fef01d6c878790eb5ff62694e74f31"
+            "last_updated": "2026-12-03 20:39:17",
+            "hash": "93c6e25ade59e8d43213e03b490073a9"
+        },
+        "Tori Sommerhof: Requiem Aternum-Gray Area": {
+            "name": "Tori Sommerhof: Requiem Aternum",
+            "venue": "Gray Area",
+            "description": "Part of Machine Vitrine, Gray Area's ongoing screening program on the lobby's 100-inch vertical monitor. Do old symbols of the past haunt our subconscious minds? This looping collage reflects on the everyday consumption and disposability of visual iconography. The piece utilizes hundreds of retro pages of print graphics catalogues as well as other collage materials that evoke a historical and spiritual understanding of visual data. Presented as a constant scroll, the piece reflects our current\u2026",
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "new-media",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": null
+            },
+            "ongoing": true,
+            "links": [
+                {
+                    "link": "https://grayarea.org/initiative/machine-vitrine/#requiem-aeternum",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://images.weserv.nl/?url=grayarea.org%2Fwp-content%2Fuploads%2F2026%2F09%2FRequiemAternum_torisommerhoffinal_4k-0001.png&w=640&we&output=jpg&q=80",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-03 20:39:19",
+            "hash": "ba0abcb22626dc33cf0d0688bc697a13"
         }
     }
 }
