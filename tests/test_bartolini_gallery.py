@@ -16,7 +16,8 @@ import main
 from scrapers.sf import bartolini_gallery as gallery
 from scrapers.tor import _common
 
-TODAY = dt.date(2026, 12, 3)
+TODAY = dt.date(2026, 12, 3)           # not a day the county page is looked at
+CHECK_DAY = dt.date(2026, 12, 10)       # one that is (the date number divides by 8)
 EVENT_URL = 'https://marinarts.org/event/industrial-art-magic-recent-work-from-the-marin-model-shop-alumni/'
 OPENING_URL = 'https://marinarts.org/event/opening-day-of-industrial-art-magic-recent-work-from-the-marin-model-shop-alumni/'
 PICTURE = 'https://marinarts.org/wp-content/uploads/sites/marinarts.org/images/2026/11/event-featured-Industrial.jpg'
@@ -50,8 +51,17 @@ DESCRIPTION = ("Exhibition Dates:\r\n* November 19, 2026 — January 29, 2027\r\
                "unforgettable worlds to life on screen.\r\n\r\nThe exhibit includes works by a dozen artists.")
 
 
-def run(venue_html, pages=None):
-    """Run the scraper over a venue page and {event url: event page html}; returns (stored events, urls fetched)."""
+COUNTY_PAGE = '''<main><article><h2 class="usa-paragraph__title"><span> Industrial Art &amp; Magic: Recent Work from the Marin Model Shop Alumni, November 19 \u2013 January 29 </span></h2>
+<div class="marin-prose"><div><p>For decades, the artists and craftspeople of Industrial Light &amp; Magic brought worlds to life.</p>
+<p>The exhibit includes works by a dozen artists.</p></div></div>
+<img src="https://assets.marincounty.gov/marincounty-prod/public/2026-10/Jeff%20Mann.jpg?VersionId=abc">
+<h2 class="usa-paragraph__title"><span>Gallery Location and Hours</span></h2><div class="marin-prose"><p>20 Avenue of the Flags</p></div>
+<h2>Related</h2></article></main>'''
+COUNTY_NO_SHOW = '<main><article><h2 class="usa-paragraph__title"><span>Gallery Location and Hours</span></h2><div class="marin-prose"><p>20 Avenue of the Flags</p></div></article></main>'
+
+
+def run(venue_html, pages=None, today=TODAY):
+    """Run the scraper over a venue page and {page url: page html}; returns (stored events, urls fetched)."""
     stored, fetched = [], []
 
     def fake_fetch(url, headers=None):
@@ -60,8 +70,8 @@ def run(venue_html, pages=None):
         return BeautifulSoup(html, 'html.parser') if html else None
 
     with mock.patch.object(gallery, 'fetch_and_parse', side_effect=fake_fetch), \
-            mock.patch.object(gallery, 'region_today', return_value=TODAY), \
-            mock.patch.object(_common, 'region_today', return_value=TODAY), \
+            mock.patch.object(gallery, 'region_today', return_value=today), \
+            mock.patch.object(_common, 'region_today', return_value=today), \
             mock.patch.object(_common, 'process_event', side_effect=lambda d, r: stored.append(d)):
         gallery.scrape_bartolini_gallery(env='prod')
     return stored, fetched
@@ -110,6 +120,45 @@ class Bartolini(unittest.TestCase):
     def test_unreachable_page_or_a_page_without_lists_stores_nothing(self):
         self.assertEqual(run(None)[0], [])
         self.assertEqual(run('<html><body><p>Moved</p></body></html>')[0], [])
+
+
+class CountyPageSecondLook(unittest.TestCase):
+    """When MarinArts.org has nothing, the county's own page (25 credits through the proxy) is read, on one day in eight."""
+    EMPTY = venue_page()
+
+    def test_a_show_on_marinarts_means_the_county_page_is_not_fetched(self):
+        stored, fetched = run(venue_page(upcoming=[SHOW]), {EVENT_URL: event_page(DESCRIPTION)}, today=CHECK_DAY)
+        self.assertEqual(len(stored), 1)
+        self.assertNotIn(gallery.COUNTY_URL, fetched)
+
+    def test_nothing_on_marinarts_on_a_check_day_reads_the_county_page(self):
+        stored, fetched = run(self.EMPTY, {gallery.COUNTY_URL: COUNTY_PAGE}, today=CHECK_DAY)
+        self.assertIn(gallery.COUNTY_URL, fetched)
+        self.assertEqual(len(stored), 1)             # only the heading with dates is an exhibition
+        show = stored[0]
+        self.assertEqual(show['name'], 'Industrial Art & Magic: Recent Work from the Marin Model Shop Alumni')
+        self.assertEqual(show['venue'], 'Bartolini Gallery')
+        self.assertEqual(show['dates'], {'start': dt.date(2026, 11, 19), 'end': dt.date(2027, 1, 29)})   # the year is worked out
+        self.assertTrue(show['description'].startswith('For decades'))
+        self.assertEqual(show['links'][0], {'link': gallery.COUNTY_URL, 'description': 'Event Page'})
+        self.assertEqual([l['link'] for l in show['links'] if l['description'] == 'Image'],
+                         ['https://assets.marincounty.gov/marincounty-prod/public/2026-10/Jeff%20Mann.jpg?VersionId=abc'])
+
+    def test_other_days_do_not_spend_credits_on_it(self):
+        for day in range(1, 8):
+            today = CHECK_DAY + dt.timedelta(days=day)
+            _, fetched = run(self.EMPTY, {gallery.COUNTY_URL: COUNTY_PAGE}, today=today)
+            self.assertNotIn(gallery.COUNTY_URL, fetched)
+        self.assertEqual(gallery.COUNTY_CHECK_EVERY_DAYS, 8)
+
+    def test_marinarts_being_unreachable_or_changed_also_leads_to_the_county_page(self):
+        for venue_html in (None, '<html><body><p>Moved</p></body></html>'):
+            stored, fetched = run(venue_html, {gallery.COUNTY_URL: COUNTY_PAGE}, today=CHECK_DAY)
+            self.assertEqual(len(stored), 1)
+
+    def test_a_county_page_with_no_exhibit_or_that_cannot_be_fetched_stores_nothing(self):
+        self.assertEqual(run(self.EMPTY, {gallery.COUNTY_URL: COUNTY_NO_SHOW}, today=CHECK_DAY)[0], [])
+        self.assertEqual(run(self.EMPTY, {}, today=CHECK_DAY)[0], [])
 
 
 class RegistrationTest(unittest.TestCase):

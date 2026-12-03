@@ -180,7 +180,10 @@ Refreshing everything daily would need about 11,400 a month. Instead:
   `proxy_country=us` (25 credits a fetch; Probe page run 2026-12-03) and prints its dates without a year. MarinArts.org's venue page
   (`marinarts.org/venue/bartolini-gallery/`) lists the gallery's upcoming and past events with full dates and loads
   directly; the event page has a description and picture as structured data. Openings and one-day events are listed
-  beside the exhibitions and are skipped. MarinArts.org gives the address as 10 Avenue of the Flags; the county's
+  beside the exhibitions and are skipped. **If MarinArts.org gives nothing** (it can't be fetched, its page has changed, or it lists no
+  current or upcoming show), the county page is read as a second look, through the proxy (25 credits), on one day in eight
+  (`COUNTY_CHECK_EVERY_DAYS`, chosen by the date so no record is kept), so a gallery between shows costs about 95 credits a
+  month, not 750. The log says which source was used. MarinArts.org gives the address as 10 Avenue of the Flags; the county's
   20 Avenue of the Flags is used. If the venue page changes, the log says "no events found on the MarinArts.org venue page".
 - **Two JSON feeds are proxied only when they fail: Galerie Wishbone's pictures and SLATE contemporary's
   shows list** (`ARTCLOUD_PROXY` in `utils.py`, `utils.fetch_json_via_proxy`; used by

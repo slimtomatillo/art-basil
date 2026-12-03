@@ -201,11 +201,14 @@ class SlowVenueTest(unittest.TestCase):
         import inspect
         import re
         venues, _ = main.get_venue_scrapers()
+        # Not on the list because they gate the proxy themselves: Bartolini Gallery reads MarinArts.org (free) every day and
+        # the county page (25 credits) only when that has nothing, on one day in eight (its own test checks the gate)
+        own_gate = {'Bartolini Gallery'}
         missing = []
         for venue, scraper in venues.items():
             src = ''.join(inspect.getsource(inspect.getmodule(s)) for s in (scraper if isinstance(scraper, list) else [scraper]))
             hosts = [h for h in utils.PROXY_DOMAINS if re.search(r'//' + re.escape(h) + r'[/\'"]', src)]
-            if hosts and venue not in main.PROXIED_VENUES:
+            if hosts and venue not in main.PROXIED_VENUES and venue not in own_gate:
                 missing.append((venue, hosts))
         self.assertEqual(missing, [])
 
