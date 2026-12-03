@@ -116,6 +116,17 @@ class BuildBrandTest(unittest.TestCase):
         _, left = self.build({'page.html': 'see github.com/someone/art-basil'})
         self.assertEqual(len(left), 1)
 
+    def test_copy_uses_fredoka_where_the_old_site_uses_bagel_fat_one(self):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
+        build_brand.build(BRAND, ROOT / 'docs', tmp / 'out')
+        css = (tmp / 'out' / 'styles.css').read_text()
+        self.assertNotIn('Bagel', css)
+        self.assertIn("'Fredoka'", css)
+        self.assertNotIn('Bagel', (tmp / 'out' / 'index.html').read_text())
+        self.assertIn('family=Fredoka', (tmp / 'out' / 'index.html').read_text())
+        self.assertIn('Bagel Fat One', (ROOT / 'docs' / 'styles.css').read_text())   # the original site is untouched
+
     def test_real_site_builds_clean(self):
         tmp = Path(tempfile.mkdtemp())
         self.addCleanup(lambda: __import__('shutil').rmtree(tmp, ignore_errors=True))
