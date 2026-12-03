@@ -405,6 +405,7 @@ body {
         grid-template-columns: minmax(0, 1fr) auto;
         grid-template-areas:
             "logo    title"
+            "logo    place"
             "search  sub"
             "filters actions";
         column-gap: 1.5rem;
@@ -428,6 +429,14 @@ body {
     .header-region .region-title {
         grid-area: title;
         justify-self: end;
+    }
+
+    /* "California, USA" under the title. It needs its own grid area: without one the grid
+       puts it in an extra row under the filters, away from the title. */
+    .region-page .header-region .region-place-line {
+        grid-area: place;
+        justify-self: end;
+        margin: 0;
     }
 
     .header-region .lead {
