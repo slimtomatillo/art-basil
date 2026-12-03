@@ -1075,7 +1075,8 @@
                 "past",
                 "museum",
                 "sculpture",
-                "printmaking"
+                "printmaking",
+                "new-media"
             ],
             "phase": "past",
             "dates": {
@@ -6370,7 +6371,8 @@
                 "museum",
                 "free",
                 "film-video",
-                "latinx"
+                "latinx",
+                "new-media"
             ],
             "phase": "current",
             "dates": {
