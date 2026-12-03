@@ -27,7 +27,7 @@ from scrapers.sf import de_young, sfmoma, cjm, bampfa, sf_women_artists, asian_a
     headlands_center_for_the_arts, shooting_gallery, el_cerrito_city_hall_gallery, civic_center_art_gallery, \
     oakland_photo_workshop, gearbox_gallery, fm_oakland, johansson_projects, gray_loft_gallery, \
     dictee_art_exhibition, di_rosa, macla, mills_college_art_museum, sfac_galleries, root_division, \
-    chinese_culture_center, chandler_gallery, gray_area
+    chinese_culture_center, chandler_gallery, gray_area, bartolini_gallery
 from scrapers.la import lacma, the_broad, getty, norton_simon, hammer, moca, huntington, \
     skirball_cultural_center, usc_fisher_museum_of_art, fowler_museum_at_ucla, vincent_price_art_museum, armory_center_for_the_arts, japanese_american_national_museum, eighteenth_street_arts_center, usc_pacific_asia_museum, wende_museum, craft_contemporary, \
     california_african_american_museum, molaa, ica_la, \
@@ -172,6 +172,7 @@ def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=
             "Chinese Culture Center of San Francisco": chinese_culture_center.scrape_chinese_culture_center,
             "Mills College Art Museum": mills_college_art_museum.scrape_mills_college_art_museum,
             "Marin Civic Center": civic_center_art_gallery.scrape_civic_center_art_gallery,
+            "Bartolini Gallery": bartolini_gallery.scrape_bartolini_gallery,
             "Oakland Photo Workshop": oakland_photo_workshop.scrape_oakland_photo_workshop,
             "GearBox Gallery": gearbox_gallery.scrape_gearbox_gallery,
             "FM Oakland": fm_oakland.scrape_fm_oakland,
