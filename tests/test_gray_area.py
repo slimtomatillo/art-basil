@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 import tagging
+from images import resized_image_url
 from scrapers.sf import gray_area
 from scrapers.tor import _common
 
@@ -63,7 +64,7 @@ class GrayAreaTest(unittest.TestCase):
         e = events[0]
         self.assertEqual((e['venue'], e['phase']), ('Gray Area', 'current'))
         self.assertEqual(e['dates'], {'start': dt.date(2026, 11, 1), 'end': dt.date(2027, 1, 10)})
-        self.assertIn({'link': 'https://x/p.jpg', 'description': 'Image'}, e['links'])
+        self.assertIn({'link': resized_image_url('https://x/p.jpg'), 'description': 'Image'}, e['links'])
 
     def test_description_skips_the_hours_blurb(self):
         self.assertTrue(run()[0]['description'].startswith('Ira Greenberg’s Protobytes'))
