@@ -1925,7 +1925,7 @@ body {
     z-index: 20;
 }
 
-/* A soft blob of the region's colour behind the title */
+/* A highlighter stroke in the region's colour across the lower half of the title */
 .region-page .region-title {
     position: relative;
     font-family: 'Bagel Fat One', 'Arial Rounded MT Bold', system-ui, sans-serif;
@@ -1938,16 +1938,12 @@ body {
     content: '';
     position: absolute;
     z-index: -1;
-    /* Everything here is in em, so the bubble keeps the same padding and the
-       same corner roundness around any region name and scales smoothly with the
-       title as the window changes. (Percentage radii made it a flat ellipse
-       for long names and a round blob for short ones.) The sides overhang by
-       0.4em, which stays inside the page margin even on a phone, so no
-       breakpoint is needed. */
-    inset: -0.5em -0.4em -0.4em -0.4em;
-    background: color-mix(in srgb, var(--region-c) 14%, transparent);
-    border-radius: 1.7em 1.2em 1.6em 1.3em / 1em 0.9em 1em 0.95em;
-    transform: rotate(var(--region-t));
+    /* In em, so the stroke keeps the same overhang and thickness at any title size.
+       The sides overhang by 0.2em, which stays inside the page margin even on a phone. */
+    inset: 55% -0.2em -0.05em -0.2em;
+    background: color-mix(in srgb, var(--region-c) 28%, transparent);
+    border-radius: 0.3em 0.15em 0.35em 0.1em;
+    transform: rotate(var(--region-t, -1deg));
 }
 
 .region-page .header-region .lead {
