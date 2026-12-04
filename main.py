@@ -31,7 +31,7 @@ from scrapers.sf import de_young, sfmoma, cjm, bampfa, sf_women_artists, asian_a
 from scrapers.la import lacma, the_broad, getty, norton_simon, hammer, moca, huntington, \
     skirball_cultural_center, usc_fisher_museum_of_art, fowler_museum_at_ucla, vincent_price_art_museum, armory_center_for_the_arts, japanese_american_national_museum, eighteenth_street_arts_center, usc_pacific_asia_museum, wende_museum, craft_contemporary, \
     california_african_american_museum, molaa, ica_la, \
-    regen_projects, david_kordansky_gallery, night_gallery, roberts_projects, nazarian_curcio, francois_ghebaly, charlie_james_gallery, anat_ebgi_gallery, commonwealth_and_council, gagosian_beverly_hills, spruth_magers_los_angeles, kohn_gallery, jeffrey_deitch
+    regen_projects, david_kordansky_gallery, night_gallery, roberts_projects, nazarian_curcio, francois_ghebaly, charlie_james_gallery, anat_ebgi_gallery, commonwealth_and_council, gagosian_beverly_hills, spruth_magers_los_angeles, kohn_gallery, jeffrey_deitch, academy_museum, autry_museum, long_beach_museum_of_art, dataland
 from scrapers.mtl import mbam, mccord_stewart, phi_foundation, belgo_galleries, oboro, skol, circa, blouin_division, \
     galerie_uqam, arsenal_art_contemporain, ellen_art_gallery, cca, galerie_simon_blais, \
     fonderie_darling, art_mur, la_guilde
@@ -216,6 +216,10 @@ def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=
             "18th Street Arts Center": eighteenth_street_arts_center.scrape_eighteenth_street_arts_center,
             "USC Pacific Asia Museum": usc_pacific_asia_museum.scrape_usc_pacific_asia_museum,
             "Wende Museum": wende_museum.scrape_wende_museum,
+            "Academy Museum of Motion Pictures": academy_museum.scrape_academy_museum,
+            "Autry Museum of the American West": autry_museum.scrape_autry_museum,
+            "Long Beach Museum of Art": long_beach_museum_of_art.scrape_long_beach_museum_of_art,
+            "Dataland": dataland.scrape_dataland,
             "Craft Contemporary": craft_contemporary.scrape_craft_contemporary,
             "California African American Museum": california_african_american_museum.scrape_california_african_american_museum,
             "Museum of Latin American Art": molaa.scrape_molaa,

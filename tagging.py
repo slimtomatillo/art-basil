@@ -48,7 +48,7 @@ PROPOSED = {
     # Not a bare "interactive" (it tags a Rube Goldberg show); Gray Area and other tech-and-art venues are the target.
     'new-media': (r"\bnew media|\bdigital (art|media|works?)\b|\binteractive (art|installations?|works?|artworks?|experiences?|sculptures?|simulations?)\b|\bvirtual reality|\baugmented reality|\bgenerative (art|design|systems?|works?)\b|\balgorithmic art|\bcreative cod(ing|ers?)\b|\bartificial (intelligence|life)\b|\bmachine learning|\bnet\.? ?art|\bvideo games?\b|\bsound art", 1),
     # --- theme
-    'indigenous': (r"\bindigenous|\bnative american|\bnative californian|\bnative (art|artists|peoples|nations)\b|\bfirst nations|\binuit\b|\bpacific islanders?\b", 1),
+    'indigenous': (r"\bindigenous|\bnative american|\bnative californian|\bnative (art|artists|peoples|nations|resilience|communit(y|ies)|cultures?|voices?|sovereignty|histor(y|ies)|heritage|women)\b|\bfirst nations|\binuit\b|\bpacific islanders?\b", 1),
     # Identity tags fire only on explicit identity language in the venue's own
     # text, never on place names or an artist's origin (see the review notes).
     'asian-american': (r"\basian[- ]american|\baapi\b|\basian diaspora|\bpacific islander", 1),

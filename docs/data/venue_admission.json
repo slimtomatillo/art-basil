@@ -236,6 +236,30 @@
             "source": "https://pacificasiamuseum.usc.edu/visit/",
             "checked": "2026-11-06",
             "note": "Paid; free second Sundays."
+        },
+        "Academy Museum of Motion Pictures": {
+            "admission": "paid",
+            "source": "https://www.academymuseum.org/visit",
+            "checked": "2026-12-04",
+            "note": "Adults $25, seniors $19, students $15; 17 and under always free; reduced price after 4:30pm."
+        },
+        "Autry Museum of the American West": {
+            "admission": "paid",
+            "source": "https://theautry.org/visit",
+            "checked": "2026-12-04",
+            "note": "Adults $20, seniors and students $15, youth $9; free on the first Wednesday of the month; parking is free."
+        },
+        "Long Beach Museum of Art": {
+            "admission": "paid",
+            "source": "https://www.lbma.org/visit/lbma-ocean",
+            "checked": "2026-12-04",
+            "note": "General $15, reduced $10; members and children 12 and under free."
+        },
+        "Dataland": {
+            "admission": "paid",
+            "source": "https://dataland.art/about/plan-your-visit",
+            "checked": "2026-12-04",
+            "note": "Timed tickets from about $49; for-profit museum."
         }
     },
     "mtl": {
