@@ -57,6 +57,7 @@ class Spec:
     links: str = 'a[href*="/exhibitions/"]'
     spaces: list = field(default_factory=list)        # [(label, address, regex that finds the space in a card)] for several spaces
     tag: str = 'gallery'
+    extra_tags: tuple = ()                           # subject tags every show of the gallery gets (bitforms: new-media)
     keep: Optional[Callable] = None                  # keep(lines) -> bool: a card that is not a New York show of this gallery
     require_city: bool = False                       # the gallery's cards name their city: a card must say "New York"
     drop: str = ''                                   # lines before the dates that are labels, not part of the name (a regex)
@@ -189,7 +190,8 @@ def scrape(spec, env='prod', region=REGION):
                 continue
             name, start, end = card
             found += publish(env, region, spec.venue, name, start, end, link, tag=spec.tag, seen=seen,
-                             image=card_picture(element, url), locations=spaces_of(spec, lines))
+                             image=card_picture(element, url), locations=spaces_of(spec, lines),
+                             extra_tags=spec.extra_tags)
     if fetched and not found:
         logging.warning(f"{spec.venue}: no current or upcoming exhibition found; existing data kept.")
     return found
@@ -299,6 +301,25 @@ _add(Spec('Matthew Marks Gallery', ['https://matthewmarks.com/exhibitions/curren
           spaces=[_ny('522 West 22nd Street', '522 W 22nd St, New York, NY 10011', r'\b522\b'),
                   _ny('523 West 24th Street', '523 W 24th St, New York, NY 10011', r'\b523\b'),
                   _ny('526 West 22nd Street', '526 W 22nd St, New York, NY 10011', r'\b526\b')]))
+
+# Added from the New York pass on WEBSITE-153 (WEBSITE-158)
+def _almine_rech_name(before):
+    """Almine Rech's card is the city, the artist, then a title that can run long ("Something Old, Something New...")."""
+    lines = [line for line in before if line and line.lower() not in ('new york', 'new york, ny')]
+    return join_name(lines[:2])
+
+
+_add(Spec('Almine Rech', ['https://www.alminerech.com/exhibitions/'], require_city=True, name=_almine_rech_name,
+          spaces=[_ny('Tribeca', '361 Broadway, New York, NY 10013'),
+                  _ny('Upper East Side', '39 E 78th St, New York, NY 10075')]))
+_add(Spec('Tibor de Nagy Gallery', ['https://www.tibordenagy.com/exhibitions'],
+          keep=lambda lines: 'Art Basel Miami Beach' not in lines,
+          spaces=[_ny('11 Rivington Street', '11 Rivington St, New York, NY 10002')]))
+_add(Spec('Marc Straus Gallery', ['https://marcstraus.com/exhibitions'],
+          spaces=[_ny('Lower East Side', '299 Grand St, New York, NY 10002'),
+                  _ny('Tribeca', '57 Walker St, New York, NY 10013')]))
+_add(Spec('bitforms gallery', ['https://www.bitforms.art/exhibitions'], links='a.exhibition-title-block', extra_tags=('new-media',),
+          spaces=[_ny('131 Allen Street', '131 Allen St, New York, NY 10002')]))
 
 
 def addresses(venue):

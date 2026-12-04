@@ -1134,6 +1134,16 @@
                 "lng": -74.002766
             }
         ],
+        "Almine Rech": [
+            {
+                "lat": 40.717482,
+                "lng": -74.003954
+            },
+            {
+                "lat": 40.775614,
+                "lng": -73.962308
+            }
+        ],
         "American Folk Art Museum": [
             {
                 "lat": 40.77323,
@@ -1172,16 +1182,22 @@
                 "lng": -73.964291
             }
         ],
-        "BRIC": [
+        "bitforms gallery": [
             {
-                "lat": 40.686798,
-                "lng": -73.975863
+                "lat": 40.720126,
+                "lng": -73.990347
             }
         ],
         "Bortolami": [
             {
                 "lat": 40.719196,
                 "lng": -74.00397
+            }
+        ],
+        "BRIC": [
+            {
+                "lat": 40.686798,
+                "lng": -73.975863
             }
         ],
         "Brooklyn Museum": [
@@ -1278,6 +1294,12 @@
                 "lng": -73.947535
             }
         ],
+        "Grey Art Museum": [
+            {
+                "lat": 40.727816,
+                "lng": -73.991543
+            }
+        ],
         "Guggenheim Museum": [
             {
                 "lat": 40.782993,
@@ -1326,6 +1348,12 @@
                 "lng": -74.003844
             }
         ],
+        "Leslie-Lohman Museum of Art": [
+            {
+                "lat": 40.721768,
+                "lng": -74.003032
+            }
+        ],
         "Lisson Gallery": [
             {
                 "lat": 40.748517,
@@ -1336,6 +1364,16 @@
             {
                 "lat": 40.749112,
                 "lng": -74.005079
+            }
+        ],
+        "Marc Straus Gallery": [
+            {
+                "lat": 40.717374,
+                "lng": -73.991957
+            },
+            {
+                "lat": 40.718748,
+                "lng": -74.003307
             }
         ],
         "Marian Goodman Gallery": [
@@ -1528,6 +1566,13 @@
                 "lng": -73.989152
             }
         ],
+        "Socrates Sculpture Park": [
+            {
+                "lat": 40.76876,
+                "lng": -73.93703,
+                "manual": true
+            }
+        ],
         "The Bronx Museum of the Arts": [
             {
                 "lat": 40.831091,
@@ -1576,6 +1621,12 @@
             {
                 "lat": 40.808418,
                 "lng": -73.947616
+            }
+        ],
+        "Tibor de Nagy Gallery": [
+            {
+                "lat": 40.721204,
+                "lng": -73.992727
             }
         ],
         "White Columns": [

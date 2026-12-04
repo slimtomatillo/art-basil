@@ -8048,5 +8048,588 @@
             "last_updated": "2026-12-02 11:13:20",
             "hash": "97bfe835f0667d42349df474b36e62e6"
         }
+    },
+    "Leslie-Lohman Museum of Art": {
+        "Soft Spaces: Sean Desiree and Shikeith-Leslie-Lohman Museum of Art": {
+            "name": "Soft Spaces: Sean Desiree and Shikeith",
+            "venue": "Leslie-Lohman Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "queer",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-18",
+                "end": "2027-01-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.leslielohman.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.leslielohman.org/web/app/templates/uploads/http%3A//34.217.207.249/templates/uploads/2-LLMoA-Soft-Spaces-Nov-18-2026-72dpi-WebUse.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:26",
+            "hash": "7119d7248c92b99acab6bf62dbd16ee2"
+        },
+        "PROPS from Barakei: Eikoh Hosoe and Jason Wee-Leslie-Lohman Museum of Art": {
+            "name": "PROPS from Barakei: Eikoh Hosoe and Jason Wee",
+            "venue": "Leslie-Lohman Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "queer",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-06",
+                "end": "2027-03-14"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.leslielohman.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.leslielohman.org/web/app/templates/uploads/http%3A//34.217.207.249/templates/uploads/Hosoe-2015.569.5.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:26",
+            "hash": "823cf3c0e6038313b8c632487efa54e9"
+        },
+        "Shu Lea Cheang: LOVER LOVE-Leslie-Lohman Museum of Art": {
+            "name": "Shu Lea Cheang: LOVER LOVE",
+            "venue": "Leslie-Lohman Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "queer",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-04-03",
+                "end": "2027-01-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.leslielohman.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.leslielohman.org/web/app/templates/uploads/http%3A//34.217.207.249/templates/uploads/Burning_Angel_2-0-00-45-13.jpeg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:26",
+            "hash": "5c6e53f2596f7991b478bdf4a8ae76bb"
+        },
+        "Hortensia Mi Kafchin: Through Different Eyes-Leslie-Lohman Museum of Art": {
+            "name": "Hortensia Mi Kafchin: Through Different Eyes",
+            "venue": "Leslie-Lohman Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "queer",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-02-20",
+                "end": "2027-01-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.leslielohman.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.leslielohman.org/web/app/templates/uploads/http%3A//34.217.207.249/templates/uploads/hortensia.png",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:26",
+            "hash": "53451fc7d2ce1c945d62530db56fd5c1"
+        }
+    },
+    "Grey Art Museum": {
+        "Alison Knowles: A Retrospective (1960\u20132022)-Grey Art Museum": {
+            "name": "Alison Knowles: A Retrospective (1960\u20132022)",
+            "venue": "Grey Art Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-09-09",
+                "end": "2027-01-30"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://greyartmuseum.nyu.edu/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://greyartmuseum.nyu.edu/client-uploads/transforms/Exhibitions/Alison-Knowles/Installation/_goldenRatio/15_Grey_Knowles_byMikhailMishin_2026-09-21-210738_vpuz_2026-09-21-210956_wdbh.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:26",
+            "hash": "1f8abe5d2e4bfbecd9d573a54ac13065"
+        },
+        "Making Music: Helen Frankenthaler Prints from the New York University Art Collection-Grey Art Museum": {
+            "name": "Making Music: Helen Frankenthaler Prints from the New York University Art Collection",
+            "venue": "Grey Art Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "printmaking",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-09-09",
+                "end": "2027-07-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://greyartmuseum.nyu.edu/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://greyartmuseum.nyu.edu/client-uploads/transforms/Exhibitions/Entrance-Hall-exhibitions/Frankenthaler-AY-26-27/Installation/_goldenRatio/Grey-Helen-Frankenthaler-4_webres.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:26",
+            "hash": "d6329604f942b1e4123e2f808a1e8c96"
+        },
+        "Modernisms Now: Contemporary Responses to Iranian, Turkish, and Indian Art from NYU\u2019s Abby Weed Grey Collection-Grey Art Museum": {
+            "name": "Modernisms Now: Contemporary Responses to Iranian, Turkish, and Indian Art from NYU\u2019s Abby Weed Grey Collection",
+            "venue": "Grey Art Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "museum",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-02-26",
+                "end": "2027-07-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://greyartmuseum.nyu.edu/exhibitions/upcoming",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://greyartmuseum.nyu.edu/client-uploads/transforms/Exhibitions/Modernisms-Now/_goldenRatio/02_mhmt_studio_jeffreysturges_webres.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:27",
+            "hash": "e40fc231cee09ce4c47e43b6cc209dd2"
+        }
+    },
+    "Socrates Sculpture Park": {
+        "Homecoming: Chakaia Booker-Socrates Sculpture Park": {
+            "name": "Homecoming: Chakaia Booker",
+            "venue": "Socrates Sculpture Park",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-05-11",
+                "end": "2027-04-30"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.socratessculpturepark.org/exhibitions/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.socratessculpturepark.org/wp-content/uploads/2026/08/63676_ca_attribute_values_value_blob_53413_original-1280x854.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:27",
+            "hash": "6320309fe15e6c5b41653fd07eecf7e4"
+        },
+        "Artists Choose Artists: The Socrates Annual Fellowship Anniversary-Socrates Sculpture Park": {
+            "name": "Artists Choose Artists: The Socrates Annual Fellowship Anniversary",
+            "venue": "Socrates Sculpture Park",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-06-01",
+                "end": "2028-04-09"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.socratessculpturepark.org/exhibitions/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.socratessculpturepark.org/wp-content/uploads/2026/09/45265_ca_attribute_values_value_blob_56888_original.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:27",
+            "hash": "1bcc8b528db3ffac6522404ca20df837"
+        },
+        "Homecoming: Sanford Biggers-Socrates Sculpture Park": {
+            "name": "Homecoming: Sanford Biggers",
+            "venue": "Socrates Sculpture Park",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-07-27",
+                "end": "2027-06-27"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.socratessculpturepark.org/exhibitions/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.socratessculpturepark.org/wp-content/uploads/2026/09/97262_ca_attribute_values_value_blob_56892_original.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:27",
+            "hash": "5bc9fda80ad74c63ed35965706177d9a"
+        }
+    },
+    "Almine Rech": {
+        "James Turrell: Something Old, Something New, Something Borrowed, Something Blue-Almine Rech": {
+            "name": "James Turrell: Something Old, Something New, Something Borrowed, Something Blue",
+            "venue": "Almine Rech",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-12",
+                "end": "2027-03-06"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.alminerech.com/exhibitions/12743-james-turrell-something-old-something-new-something-borrowed-something-blue",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://d1bc1xn3hygkq4.cloudfront.net/rimage/pivot_photo_placeholder/image/27607/8fb1fdbf9770a4df51060a2379c4b35d",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:28",
+            "hash": "e84a24890449f316d4c3145400a6d48e"
+        }
+    },
+    "Tibor de Nagy Gallery": {
+        "Susan Jane Walp-Tibor de Nagy Gallery": {
+            "name": "Susan Jane Walp",
+            "venue": "Tibor de Nagy Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-24",
+                "end": "2026-12-05"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.tibordenagy.com/exhibitions/susan-jane-walp7",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_680,h_500,c_limit/exhibit-e/56fbcb51cfaf34be168b4568/8f523633e33caa9463f5feb7bf831d0e.jpeg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:29",
+            "hash": "9d8ea8d6f13bfde6340e6b070ffdbae3"
+        }
+    },
+    "Marc Straus Gallery": {
+        "Gisela McDaniel: (Ti)p of the Spear-Marc Straus Gallery": {
+            "name": "Gisela McDaniel: (Ti)p of the Spear",
+            "venue": "Marc Straus Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-06",
+                "end": "2026-12-22"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://marcstraus.com/exhibitions/185-gisela-mcdaniel-ti-p-of-the-spear/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2068/usr/images/exhibitions/main_image_override/185/gisella-web.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:30",
+            "locations": [
+                "Lower East Side"
+            ],
+            "hash": "20625cb372a6ec3a52dfefbc2105d762"
+        },
+        "Josh Cloud: Hewn in Blue-Marc Straus Gallery": {
+            "name": "Josh Cloud: Hewn in Blue",
+            "venue": "Marc Straus Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-06",
+                "end": "2026-12-22"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://marcstraus.com/exhibitions/187-josh-cloud-hewn-in-blue/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2068/usr/images/exhibitions/main_image_override/187/josh.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:30",
+            "locations": [
+                "Lower East Side"
+            ],
+            "hash": "285888ca6ac5f292ff589e6c34d6b81c"
+        },
+        "Roy Lichtenstein and Jasper Johns: Early Prints-Marc Straus Gallery": {
+            "name": "Roy Lichtenstein and Jasper Johns: Early Prints",
+            "venue": "Marc Straus Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "printmaking",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-12",
+                "end": "2026-12-22"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://marcstraus.com/exhibitions/188-roy-lichtenstein-and-jasper-johns-early-prints/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2068/usr/images/exhibitions/main_image_override/188/web.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:30",
+            "locations": [
+                "Tribeca"
+            ],
+            "hash": "ee1e526c3377c9c9c92e66f52d400fbc"
+        },
+        "Frances Barth-Marc Straus Gallery": {
+            "name": "Frances Barth",
+            "venue": "Marc Straus Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "gallery",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-01-15",
+                "end": "2027-02-27"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://marcstraus.com/exhibitions/190-frances-barth/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2068/usr/images/exhibitions/main_image_override/190/fbar0202026.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:30",
+            "locations": [
+                "Lower East Side"
+            ],
+            "hash": "f7c205c487fe45d6a00646cd4342eee3"
+        },
+        "Davis Henry-Marc Straus Gallery": {
+            "name": "Davis Henry",
+            "venue": "Marc Straus Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "gallery",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-01-15",
+                "end": "2027-02-27"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://marcstraus.com/exhibitions/191-davis-henry/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2068/usr/images/exhibitions/main_image_override/191/dhen0032026.png",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:30",
+            "locations": [
+                "Lower East Side"
+            ],
+            "hash": "f8cf84bf0bb423f7c5443611fdee536d"
+        },
+        "Antonio Sant\u00edn-Marc Straus Gallery": {
+            "name": "Antonio Sant\u00edn",
+            "venue": "Marc Straus Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "gallery",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-03-12",
+                "end": null
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://marcstraus.com/exhibitions/189-antonio-santin/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2068/usr/images/exhibitions/main_image_override/189/ando-meda-asan.052.2026-1_under15mb.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:30",
+            "locations": [
+                "Tribeca"
+            ],
+            "hash": "49938e83123f80019babc9cb9895c707"
+        }
+    },
+    "bitforms gallery": {
+        "LaJun\u00e9 McMillian: To See for Oneself-bitforms gallery": {
+            "name": "LaJun\u00e9 McMillian: To See for Oneself",
+            "venue": "bitforms gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "new-media",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-29",
+                "end": "2027-01-09"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.bitforms.art/exhibition/to-see-for-oneself",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 20:58:41",
+            "hash": "27d7d0978fbcf4786b45ef3d09e7895f"
+        }
     }
 }
