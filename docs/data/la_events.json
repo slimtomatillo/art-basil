@@ -8773,5 +8773,677 @@
             ],
             "hash": "b9a80e33d922bd611d5abb59b0aa75c8"
         }
+    },
+    "Academy Museum of Motion Pictures": {
+        "The Horror Show-Academy Museum of Motion Pictures": {
+            "name": "The Horror Show",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-09-26",
+                "end": "2027-07-25"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F2KMkHzP3BvlWpsR4xaTUR5%2F6d7a01ad1ce903965a112b172367646e%2FHorrorShow_exhibition_desktop.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "b62bf940c97b4b2e1e88d4653eee95e4"
+        },
+        "Marilyn Monroe: Hollywood Icon-Academy Museum of Motion Pictures": {
+            "name": "Marilyn Monroe: Hollywood Icon",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-05-31",
+                "end": "2027-02-28"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F4XFPkKG29tx3sSZhg2O2vo%2F58320bdcebc067644b60537a06ed9c47%2FAcademy_Museum_Marilyn-Monroe-0135.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "07cc3232383d14e04750967b1f78aa32"
+        },
+        "Studio Ghibli\u2019s PONYO-Academy Museum of Motion Pictures": {
+            "name": "Studio Ghibli\u2019s PONYO",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-02-14",
+                "end": "2027-03-21"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F2IgcngZYtGUOj1gYHGKQuQ%2Fa5318652d7037ae63bc6b0a559948f44%2FPonyo_exhibitions.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "359f7d334a20b3cbb48caa8c302b1848"
+        },
+        "Screenwriting: Takes on LA Noir-Academy Museum of Motion Pictures": {
+            "name": "Screenwriting: Takes on LA Noir",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2025-12-13",
+                "end": "2027-10-24"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F4y3zNebke9YFgzFDvNIvLt%2F081fd385203dd2e19f0f387f7348c7e2%2FScreenwriting_Image1.JPG&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "ceb0d7f758769a9520aad43d19f8fe78"
+        },
+        "Sound-Academy Museum of Motion Pictures": {
+            "name": "Sound",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2021-09-30",
+                "end": "2027-10-24"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F7L5yolamk5ZwC1aPpg4Nl6%2Fd22a2199e67876a6c73f2a1a080a6105%2FFlipped_Sound_exhibition_image.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "fb89e05c7dfde15c3c59f746b982fa7d"
+        },
+        "19 Branches of the Academy-Academy Museum of Motion Pictures": {
+            "name": "19 Branches of the Academy",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-02-27",
+                "end": "2027-10-24"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F2nfe0eNUqwPRAoABlaAYXp%2F183246eb0cd17e81f3eff133d240599e%2FTransformers_Branches.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "449fc49070dc7a7afd803f1776edde8a"
+        },
+        "Zombies!-Academy Museum of Motion Pictures": {
+            "name": "Zombies!",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-09-26",
+                "end": "2027-07-25"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F11GaF2TojHQOVlJpQr4zi2%2F8900291571b6eaa9d343bf39fe58410d%2FZombies_exhibition_desktop.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "1ff233a5cfb912aea1514c1506ac3109"
+        },
+        "Glow: A Cinematic Moodscape-Academy Museum of Motion Pictures": {
+            "name": "Glow: A Cinematic Moodscape",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "film-video"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-08-29",
+                "end": "2027-07-18"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F37tA2VKXm5rqJwwA0j6uAR%2Fc65ce6ed991ece1031b6656a9af5880e%2FGlow_Desktop.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "08c0d4f9b912eb1511d53086e50dc1bc"
+        },
+        "Director\u2019s Inspiration: Bong Joon Ho-Academy Museum of Motion Pictures": {
+            "name": "Director\u2019s Inspiration: Bong Joon Ho",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2025-03-23",
+                "end": "2027-10-24"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F6NnrAuZ56K3rmgb6etskD8%2Fe70839dde0649c87b927435d5ef6d055%2F_Bong_Joon_1_copy.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "2a7f3c3877ba0c870ac68db69e11eab9"
+        },
+        "We Are There: The Power of Documentary-Academy Museum of Motion Pictures": {
+            "name": "We Are There: The Power of Documentary",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "film-video"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-08",
+                "end": "2027-01-17"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F37wBfAslmv2MPXITzOANYO%2Fd441ccf8a6931b3596b0086023ccabfe%2FFacesPlaces_We_Are_There.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "2f1310949dee9a807b87d746dbb5998d"
+        },
+        "The Godfather: Photo Experience-Academy Museum of Motion Pictures": {
+            "name": "The Godfather: Photo Experience",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2023-09-01",
+                "end": "2027-04-04"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2FH8wiDEus1VcAK6uoYaczj%2Fab10562a7507346132017e2cad4b1f19%2FGodfatherPhotoOp-318_edit.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "98b6f0d1abede2c33f78f8b4fa003f09"
+        },
+        "Academy Awards History-Academy Museum of Motion Pictures": {
+            "name": "Academy Awards History",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2021-09-30",
+                "end": "2027-03-21"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2FMKCFPBIxdKVxOvyOjokUu%2F4927fa893e5378877773ad00ead75e27%2FAMMP_AcademyAwardHistory_DesktopBanner_031826_JBM_R1.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "78b4c7958c41d399499739ca95a0baa9"
+        },
+        "Image-Academy Museum of Motion Pictures": {
+            "name": "Image",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2021-09-30",
+                "end": "2027-10-24"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F5pOhCDwV1l0YD4dZrVWpv8%2F80d3a364b881ac3836e46bfff8e8db3e%2FAMMP_Website_Exhibition_SOC-Image_1920x1440.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "071f92965a4f18b0a17f812ba7e843cd"
+        },
+        "Identity-Academy Museum of Motion Pictures": {
+            "name": "Identity",
+            "venue": "Academy Museum of Motion Pictures",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2025-03-23",
+                "end": "2027-02-21"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.academymuseum.org/exhibitions/current",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.academymuseum.org/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fm3qyzuwrf176%2F6Qq0ro9IsyYuwYCmpvXkwP%2F3fc828658c377459d571f290fc26ec83%2FAMMP_RubySlipperReturn_Homepage_120825_JBM_R1.jpg&w=1920&q=70",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:17",
+            "hash": "250f55d516a700810d9aa587fe6de8ac"
+        }
+    },
+    "Autry Museum of the American West": {
+        "Promised Lands: California's Unratified Treaties and Native Resilience-Autry Museum of the American West": {
+            "name": "Promised Lands: California's Unratified Treaties and Native Resilience",
+            "venue": "Autry Museum of the American West",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-09-26",
+                "end": "2028-07-30"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://theautry.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://theautry.org/sites/default/files/styles/golden_small/public/2025-04/Untitled%20design%20%289%29.png?h=afebe79b&itok=NL2QhfLz",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "beab85ced08991b06f37084975b6204a"
+        },
+        "Life, Liberty, and Los Angeles-Autry Museum of the American West": {
+            "name": "Life, Liberty, and Los Angeles",
+            "venue": "Autry Museum of the American West",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-05-30",
+                "end": "2027-01-31"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://theautry.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://theautry.org/sites/default/files/styles/golden_small/public/2026-03/Life%20Liberty%20and%20Los%20Angeles%20poster_1920copy.png?h=036f3151&itok=-hvF0mi9",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "15fffbc1f6f3e46b23a37f919727f3f2"
+        },
+        "Creative Continuities: Family, Pride, and Community in Native Art-Autry Museum of the American West": {
+            "name": "Creative Continuities: Family, Pride, and Community in Native Art",
+            "venue": "Autry Museum of the American West",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "indigenous"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2025-11-15",
+                "end": "2027-06-27"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://theautry.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://theautry.org/sites/default/files/styles/golden_small/public/2025-09/BILLBOARD%20BANNER_CC%20copy%202.jpg?h=a8e6cdd8&itok=vpbYJQsb",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "5ab2dca7e419ec33fdcb4be445f2c033"
+        }
+    },
+    "Long Beach Museum of Art": {
+        "Mario Ayala and Alfonso Gonzalez Jr.-Long Beach Museum of Art": {
+            "name": "Mario Ayala and Alfonso Gonzalez Jr.",
+            "venue": "Long Beach Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-16",
+                "end": "2027-02-28"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://lbma.org/client-uploads/transform/Exhibitions/Mario-Ayala-Alfonso-Gonzalez-Jr.-MA_AGJ/_goldenRatioTest/MA-AGJ_800x800.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "2d9e3a671cc14c23b89a39d21ee64826"
+        },
+        "DABSMYLA presents Garden Party-Long Beach Museum of Art": {
+            "name": "DABSMYLA presents Garden Party",
+            "venue": "Long Beach Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-14",
+                "end": "2027-03-28"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://lbma.org/client-uploads/transform/_squareTest/image.png",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "6d863bcff0d0b479c6855219bd777f3b"
+        },
+        "Beyond the Page: LBUSD Middle School Exhibition-Long Beach Museum of Art": {
+            "name": "Beyond the Page: LBUSD Middle School Exhibition",
+            "venue": "Long Beach Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-15",
+                "end": "2027-02-28"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://lbma.org/client-uploads/transform/Exhibitions/Beyond-the-Page-LBUSD-exhibition/_squareTest/Beyond-the-page-2026-cover.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "04b129113db59a0a7662e8ed96fa3766"
+        },
+        "Quinn-Long Beach Museum of Art": {
+            "name": "Quinn",
+            "venue": "Long Beach Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "museum"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-03-26",
+                "end": "2027-09-05"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions/upcoming",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://lbma.org/client-uploads/transform/Test-and-Placeholder-Images/_goldenRatioTest/exhibition_soon_OCEAN_square.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "edab449b0eefcf685a95f1ebc70d88aa"
+        },
+        "Wes Lang-Long Beach Museum of Art": {
+            "name": "Wes Lang",
+            "venue": "Long Beach Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "museum"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-10-02",
+                "end": "2028-01-31"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions/upcoming",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "dcec4e97f2f23c1db54502155d31e160"
+        },
+        "Deanna Templeton-Long Beach Museum of Art": {
+            "name": "Deanna Templeton",
+            "venue": "Long Beach Museum of Art",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "museum"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-10-02",
+                "end": "2028-01-31"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions/upcoming",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "67fbb77d80cdec047dd2a279205ad250"
+        }
+    },
+    "Dataland": {
+        "connectome data.link data.token large nature model latent forest machine dreams rainforest ruwe pinu Machine Dreams: Rainforest-Dataland": {
+            "name": "connectome data.link data.token large nature model latent forest machine dreams rainforest ruwe pinu Machine Dreams: Rainforest",
+            "venue": "Dataland",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "new-media"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": "2027-01-31"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://dataland.art/exhibitions/machine-dreams-rainforest",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 20:46:18",
+            "hash": "761901dff24f519fb94dbecda90b5e64"
+        }
     }
 }
