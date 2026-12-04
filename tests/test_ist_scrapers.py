@@ -122,6 +122,8 @@ class ArtOnIstanbulTest(unittest.TestCase):
                          'Ecem Köse: ID.exe / the human patch')
         self.assertEqual(art_on_istanbul._title(item('MORTEN ANDERSEN "POP-UP"', 'Morten Andersen')),
                          'Morten Andersen "Pop-Up"')
+        self.assertEqual(art_on_istanbul._title(item('MORTEN ANDERSEN "POP-UP EXHIBITON"', 'Morten Andersen')),
+                         'Morten Andersen "Pop-Up Exhibition"')
 
 
 if __name__ == '__main__':
