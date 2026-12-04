@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-03: **851**. With their own picture: **832** (98%). Showing the venue's logo instead: **4**. No picture at all: **15**.
+Current and upcoming events on 2026-12-04: **889**. With their own picture: **868** (98%). Showing the venue's logo instead: **4**. No picture at all: **17**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -14,7 +14,8 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `mtl` | Art Mûr | 5 | 2 | 0 | 3 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
-| `la` | LACMA | 25 | 24 | 0 | 1 |
+| `la` | Long Beach Museum of Art | 6 | 4 | 0 | 2 |
+| `la` | Dataland | 1 | 0 | 0 | 1 |
 | `mtl` | Chiguer Art contemporain | 1 | 0 | 0 | 1 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
@@ -25,10 +26,10 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Jessica Silverman Gallery** (`sf`)
 
-- [Clare Rojas: Have a Seat](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-11-28
 - [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-11-22
 - [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-11-22
 - [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-03
+- [Clare Rojas: Seeing is Believing](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-12-04
 
 **Art Mûr** (`mtl`)
 
@@ -48,9 +49,14 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
 - [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
 
-**LACMA** (`la`)
+**Long Beach Museum of Art** (`la`)
 
-- [Laura Gilpin: A Western View](https://lacma.org/art/exhibition/laura-gilpin-western-view): blank; page last checked 2026-12-02
+- [Wes Lang](https://www.lbma.org/exhibitions/upcoming): blank; page last checked 2026-12-04
+- [Deanna Templeton](https://www.lbma.org/exhibitions/upcoming): blank; page last checked 2026-12-04
+
+**Dataland** (`la`)
+
+- [connectome data.link data.token large nature model latent forest machine dreams rainforest ruwe pinu Machine Dreams: Rainforest](https://dataland.art/exhibitions/machine-dreams-rainforest): blank; page last checked 2026-12-04
 
 **Chiguer Art contemporain** (`mtl`)
 

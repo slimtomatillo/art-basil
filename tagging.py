@@ -42,6 +42,9 @@ PROPOSED = {
     'textiles': (r"\btextiles?\b|\bquilt|\bweaving|\bweavers?\b|\bfiber art|\btapestr|\bembroider|\bknit|\bcrochet", 1),
     'installation': (r"\binstallations?\b", 2),
     'film-video': (r"\bfilms?\b|\bvideos?\b|\bmoving[- ]image|\bcinema|\bfilmmakers?\b|\bdocumentar", 2),
+    # Illustration, comics and cartoons (WEBSITE-157). Passing mentions are common ("illustrated catalogue"), so the
+    # description needs two hits; a hit in the title is enough ("Humorous Illustration", "70 Years of Archie Comics").
+    'illustration': (r"\billustrat(ion|ions|or|ors)\b|\bcomics\b|\bcomic (books?|strips?|art)\b|\bgraphic (novels?|stories)\b|\bpicture books?\b|\bcartoon(s|ists?)\b|\bmanga\b", 2, r"\billustrat(ion|ions|or|ors)\b|\bcomics\b|\bcomic (books?|strips?|art)\b|\bgraphic (novels?|stories)\b|\bpicture books?\b|\bcartoon(s|ists?)\b|\bmanga\b"),
     'fashion': (r"\bfashion|\bcouture|\bgarments?\b|\bcostumes?\b", 1),
     'design': (r"\bdesign(s|er|ers|ed|ing)?\b", 3, r"\bdesign(s|er|ers)?\b"),
     'architecture': (r"\barchitect(s|ure|ural)?\b", 2),
@@ -62,7 +65,7 @@ PROPOSED = {
 APPROVED_TAGS = {
     # medium
     'photography', 'painting', 'sculpture', 'drawing', 'printmaking', 'ceramics',
-    'textiles', 'installation', 'film-video', 'fashion', 'architecture', 'new-media',
+    'textiles', 'installation', 'film-video', 'fashion', 'architecture', 'new-media', 'illustration',
     # theme
     'indigenous', 'asian-american', 'latinx', 'black-art', 'queer',
 }

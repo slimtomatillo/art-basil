@@ -260,6 +260,12 @@
             "source": "https://dataland.art/about/plan-your-visit",
             "checked": "2026-12-04",
             "note": "Timed tickets from about $49; for-profit museum."
+        },
+        "Lucas Museum of Narrative Art": {
+            "admission": "paid",
+            "source": "https://lucasmuseum.org/plan-your-visit",
+            "checked": "2026-12-04",
+            "note": "Adults $25, seniors (65+) $21; children 17 and under, members and LM37 passholders free, all with a timed ticket booked in advance."
         }
     },
     "mtl": {
