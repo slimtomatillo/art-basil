@@ -538,6 +538,24 @@
             "source": "https://diaart.org/visit",
             "checked": "2026-11-15",
             "note": "Not checked (the site is behind a bot check). Check the price and any free hours."
+        },
+        "Leslie-Lohman Museum of Art": {
+            "admission": "free",
+            "source": "https://www.leslielohman.org/visit",
+            "checked": "2026-12-04",
+            "note": "Suggested donation of $10 (counts as free); members free."
+        },
+        "Grey Art Museum": {
+            "admission": "free",
+            "source": "https://greyartmuseum.nyu.edu/visit",
+            "checked": "2026-12-04",
+            "note": "Free admission for all; $5 donation suggested."
+        },
+        "Socrates Sculpture Park": {
+            "admission": "unverified",
+            "source": "https://www.socratessculpturepark.org/visit/",
+            "checked": "2026-12-04",
+            "note": "Outdoor park open daily 9am to sunset; its site states no price, so not tagged free until confirmed."
         }
     },
     "pdx": {

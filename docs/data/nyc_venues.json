@@ -2,6 +2,16 @@
     "303 Gallery": "555 W 21st St, New York, NY 10011",
     "ACA Galleries": "173 10th Ave, New York, NY 10011",
     "Alexander Gray Associates": "384 Broadway, New York, NY 10013",
+    "Almine Rech": [
+        {
+            "label": "Tribeca",
+            "address": "361 Broadway, New York, NY 10013"
+        },
+        {
+            "label": "Upper East Side",
+            "address": "39 E 78th St, New York, NY 10075"
+        }
+    ],
     "American Folk Art Museum": "2 Lincoln Sq, New York, NY 10023",
     "Andrew Kreps Gallery": [
         {
@@ -25,8 +35,9 @@
     ],
     "Artists Space": "11 Cortlandt Alley, New York, NY 10013",
     "Asia Society Museum": "725 Park Ave, New York, NY 10021",
-    "BRIC": "647 Fulton St, Brooklyn, NY 11217",
+    "bitforms gallery": "131 Allen St, New York, NY 10002",
     "Bortolami": "39 Walker St, New York, NY 10013",
+    "BRIC": "647 Fulton St, Brooklyn, NY 11217",
     "Brooklyn Museum": "200 Eastern Pkwy, Brooklyn, NY 11238",
     "Center for Book Arts": "28 W 27th St, New York, NY 10001",
     "Cooper Hewitt": "2 E 91st St, New York, NY 10128",
@@ -91,6 +102,7 @@
             "address": "229 Lenox Ave, New York, NY 10027"
         }
     ],
+    "Grey Art Museum": "18 Cooper Sq, New York, NY 10003",
     "Guggenheim Museum": "1071 5th Ave, New York, NY 10128",
     "Hauser & Wirth": [
         {
@@ -119,8 +131,19 @@
     ],
     "Jane Lombard Gallery": "58 White St, New York, NY 10013",
     "Lehmann Maupin": "501 W 24th St, New York, NY 10011",
+    "Leslie-Lohman Museum of Art": "26 Wooster St, New York, NY 10013",
     "Lisson Gallery": "504 W 24th St, New York, NY 10011",
     "Luhring Augustine": "531 W 24th St, New York, NY 10011",
+    "Marc Straus Gallery": [
+        {
+            "label": "Lower East Side",
+            "address": "299 Grand St, New York, NY 10002"
+        },
+        {
+            "label": "Tribeca",
+            "address": "57 Walker St, New York, NY 10013"
+        }
+    ],
     "Marian Goodman Gallery": "385 Broadway, New York, NY 10013",
     "Matthew Marks Gallery": [
         {
@@ -219,6 +242,7 @@
         }
     ],
     "Smack Mellon": "92 Plymouth St, Brooklyn, NY 11201",
+    "Socrates Sculpture Park": "32-01 Vernon Blvd, Long Island City, NY 11106",
     "The Bronx Museum of the Arts": "1040 Grand Concourse, Bronx, NY 10456",
     "The Drawing Center": "35 Wooster St, New York, NY 10013",
     "The Frick Collection": "1 E 70th St, New York, NY 10021",
@@ -227,6 +251,7 @@
     "The Metropolitan Museum of Art": "1000 Fifth Ave, New York, NY 10028",
     "The Noguchi Museum": "9-01 33rd Rd, Long Island City, NY 11106",
     "The Studio Museum in Harlem": "144 W 125th St, New York, NY 10027",
+    "Tibor de Nagy Gallery": "11 Rivington St, New York, NY 10002",
     "White Columns": "91 Horatio St, New York, NY 10014",
     "Whitney Museum of American Art": "99 Gansevoort St, New York, NY 10014",
     "Yossi Milo Gallery": "245 10th Ave, New York, NY 10001"

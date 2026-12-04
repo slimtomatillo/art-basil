@@ -44,6 +44,7 @@ from scrapers.nyc import whitney, guggenheim, studio_museum_in_harlem, frick_col
 from scrapers.nyc import cooper_hewitt, jewish_museum, museum_of_the_city_of_new_york, neue_galerie_new_york, noguchi_museum, drawing_center, \
     museum_of_arts_and_design, international_center_of_photography, bronx_museum_of_the_arts, american_folk_art_museum
 from scrapers.nyc import pioneer_works, bric, white_columns, smack_mellon, the_kitchen, center_for_book_arts
+from scrapers.nyc import leslie_lohman_museum, grey_art_museum, socrates_sculpture_park
 from scrapers.nyc import galleries as nyc_galleries
 from scrapers.pdx import (adams_and_ollman, chefas_projects, galleries as pdx_galleries, lewis_clark_hoffman_gallery, nationale,
                           oregon_contemporary, psu_littman_white, reed_cooley_gallery)
@@ -303,6 +304,9 @@ def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=
             "Pioneer Works": pioneer_works.scrape_pioneer_works,
             "BRIC": bric.scrape_bric,
             "White Columns": white_columns.scrape_white_columns,
+            "Leslie-Lohman Museum of Art": leslie_lohman_museum.scrape_leslie_lohman_museum,
+            "Grey Art Museum": grey_art_museum.scrape_grey_art_museum,
+            "Socrates Sculpture Park": socrates_sculpture_park.scrape_socrates_sculpture_park,
             "Smack Mellon": smack_mellon.scrape_smack_mellon,
             "The Kitchen": the_kitchen.scrape_the_kitchen,
             "Center for Book Arts": center_for_book_arts.scrape_center_for_book_arts,
