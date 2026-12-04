@@ -39,7 +39,7 @@ from scrapers.tor import moca_toronto, power_plant, aga_khan, ago, gardiner_muse
     textile_museum_of_canada, bata_shoe_museum, koffler_arts, mercer_union, gallery_tpw, gallery_44, \
     interaccess, paul_petro_contemporary_art, nicholas_metivier_gallery, olga_korper_gallery, cooper_cole, \
     doris_mccarthy_gallery, onsite_gallery, stephen_bulger_gallery, goldfarb_gallery, propeller_art_gallery, \
-    art_museum_uoft, image_centre, daniel_faria_gallery
+    art_museum_uoft, image_centre, daniel_faria_gallery, royal_ontario_museum, trinity_square_video, xpace, a_space_gallery
 from scrapers.nyc import whitney, guggenheim, studio_museum_in_harlem, frick_collection, david_zwirner, pace_gallery, night_gallery_new_york
 from scrapers.nyc import cooper_hewitt, jewish_museum, museum_of_the_city_of_new_york, neue_galerie_new_york, noguchi_museum, drawing_center, \
     museum_of_arts_and_design, international_center_of_photography, bronx_museum_of_the_arts, american_folk_art_museum
@@ -283,6 +283,10 @@ def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=
             "Propeller Art Gallery": propeller_art_gallery.scrape_propeller_art_gallery,
             "Art Museum at the University of Toronto": art_museum_uoft.scrape_art_museum_uoft,
             "The Image Centre": image_centre.scrape_image_centre,
+            "Royal Ontario Museum": royal_ontario_museum.scrape_royal_ontario_museum,
+            "Trinity Square Video": trinity_square_video.scrape_trinity_square_video,
+            "XPACE Cultural Centre": xpace.scrape_xpace,
+            "A Space Gallery": a_space_gallery.scrape_a_space_gallery,
         },
         'nyc': {
             "Whitney Museum of American Art": whitney.scrape_whitney,

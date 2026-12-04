@@ -336,6 +336,12 @@
             "source": "https://textilemuseum.ca/",
             "checked": "2026-11-06",
             "note": "CA$15."
+        },
+        "Royal Ontario Museum": {
+            "admission": "paid",
+            "source": "https://www.rom.on.ca/visit/visitor-information",
+            "checked": "2026-12-04",
+            "note": "Paid general admission; the price depends on the day and how far ahead you book (Plan Ahead Pricing). Free for members; Third Tuesday Nights Free."
         }
     },
     "ist": {
