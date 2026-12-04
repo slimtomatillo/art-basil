@@ -132,6 +132,12 @@
             "source": "https://madroneartbar.com/",
             "checked": "2026-11-06",
             "note": "A bar: some nights have a cover charge and a drink is expected. Decided 2026-11-09 not to tag bars free; handle bars case by case."
+        },
+        "SFO Museum": {
+            "admission": "free",
+            "source": "https://www.sfomuseum.org/node/21861",
+            "checked": "2026-12-04",
+            "note": "Always free. Galleries before security can be visited by anyone; those after security need a boarding pass or a free visitor pass from the airport."
         }
     },
     "la": {
