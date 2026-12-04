@@ -45,6 +45,17 @@ class IndigenousRuleTest(unittest.TestCase):
     def test_native_on_its_own_does_not(self):
         self.assertNotIn('indigenous', self.tags('A Native New Yorker', 'Paintings of the native flora of the city'))
 
+    def test_illustration_comics_and_cartoons(self):
+        self.assertIn('illustration', self.tags('Humorous Illustration'))
+        self.assertIn('illustration', self.tags('70 Years of Archie Comics'))
+        self.assertIn('illustration', self.tags('Art of Manga'))
+        self.assertIn('illustration', self.tags('Sendak on Sendak', 'His illustrations for picture books, and the illustrator at work'))
+
+    def test_illustration_needs_more_than_a_passing_mention_in_the_description(self):
+        self.assertNotIn('illustration', self.tags('Danse Macabre', 'Prints, with one illustrated book among them'))
+        self.assertNotIn('illustration', self.tags('Rome', 'A comic opera in three acts, and a Comic Sans poster'))
+        self.assertNotIn('illustration', self.tags('Rooms', 'Paintings of interiors, a comic tone and a graphic design'))
+
 
 class RecordedAdmissionTest(unittest.TestCase):
     def setUp(self):
