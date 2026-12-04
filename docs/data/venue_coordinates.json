@@ -1113,6 +1113,30 @@
                 "lat": 43.662834,
                 "lng": -79.395169
             }
+        ],
+        "Royal Ontario Museum": [
+            {
+                "lat": 43.667656,
+                "lng": -79.394699
+            }
+        ],
+        "Trinity Square Video": [
+            {
+                "lat": 43.647818,
+                "lng": -79.395243
+            }
+        ],
+        "XPACE Cultural Centre": [
+            {
+                "lat": 43.650602,
+                "lng": -79.439651
+            }
+        ],
+        "A Space Gallery": [
+            {
+                "lat": 43.647818,
+                "lng": -79.395243
+            }
         ]
     },
     "nyc": {

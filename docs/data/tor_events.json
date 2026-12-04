@@ -3979,5 +3979,351 @@
             "image_checked": "2026-11-21",
             "hash": "50e7d154603e96e547c12531dcc3dae1"
         }
+    },
+    "Royal Ontario Museum": {
+        "Psychedelics: Art. Culture. Science.-Royal Ontario Museum": {
+            "name": "Psychedelics: Art. Culture. Science.",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": "2027-01-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/2026-03/ROM2026_19641_3.jpg.webp?h=fb6269eb&itok=lPA87BAx",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "863bdbc0a81ef5078c5c95bf2fad8f17"
+        },
+        "Wildlife Photographer of the Year 2026-Royal Ontario Museum": {
+            "name": "Wildlife Photographer of the Year 2026",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "photography"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": "2027-02-28"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/2026-09/%C2%A9%20Federico%20Veronesi%20Wildlife%20Photographer%20of%20the%20Year%20%28Image%2017%29.jpg.webp?h=e5aec6c8&itok=4OfvsZV5",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "1e5d2758670c8163ad2d37579a79d278"
+        },
+        "Crawford Lake: Layers in Time-Royal Ontario Museum": {
+            "name": "Crawford Lake: Layers in Time",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": "2027-03-29"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/crawford_lake_01.jpg.webp?h=d1cb525d&itok=K9KiJRHM",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "7084be370b1dde35e89abd03630770eb"
+        },
+        "Critical Minerals: Critical Choices-Royal Ontario Museum": {
+            "name": "Critical Minerals: Critical Choices",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": "2027-01-03"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/2025-09/ROM2025_19507_9_cobalt_1406x790web.jpg.webp?h=b7c8f671&itok=Wvq2NeLZ",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "1d7762260ab5e9c6a637076df39e3bdf"
+        },
+        "Chinese Zodiac Case: Year of the Horse-Royal Ontario Museum": {
+            "name": "Chinese Zodiac Case: Year of the Horse",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "museum"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": null,
+                "end": "2027-01-31"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/2025-01/CHN2021-007.1_6%20Set%20of%20Zodiac%20Animals.jpg.webp?h=7f71917e&itok=JnDmkF1K",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "9252a76c0212afb72823b04d696e6713"
+        },
+        "Raptors: Fierce & Feathered Dinosaurs-Royal Ontario Museum": {
+            "name": "Raptors: Fierce & Feathered Dinosaurs",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "museum"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2026-12-19",
+                "end": null
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/5_4_xl_1x_514x412/public/2026-11/RAP_graphic_for%20Web.png.webp?h=d1cb525d&itok=ocmbwnfn",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "3a332912b36a8858a5a7d1c1b41b5c6e"
+        },
+        "This Land: The Group of Seven and Their Contemporaries-Royal Ontario Museum": {
+            "name": "This Land: The Group of Seven and Their Contemporaries",
+            "venue": "Royal Ontario Museum",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "museum"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-01-24",
+                "end": null
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.rom.on.ca/sites/default/files/styles/5_4_xl_1x_514x412/public/2026-09/1968.7.9_PJ_WEB.jpg.webp?h=508e35db&itok=GRygBLUm",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "146dde9a72f144f0d663013113119733"
+        }
+    },
+    "Trinity Square Video": {
+        "\u656c\u7956 Paying Respects by Jessica Wu-Trinity Square Video": {
+            "name": "\u656c\u7956 Paying Respects by Jessica Wu",
+            "venue": "Trinity Square Video",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-14",
+                "end": "2027-01-16"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://trinitysquarevideo.com/trinity-square-video-exhibitions/",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:50",
+            "hash": "4a5c65ba9d076f95c5d244709030be1f"
+        }
+    },
+    "XPACE Cultural Centre": {
+        "Eileen Gray on the Beach: Jamie Lipson-XPACE Cultural Centre": {
+            "name": "Eileen Gray on the Beach: Jamie Lipson",
+            "venue": "XPACE Cultural Centre",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-31",
+                "end": "2026-12-12"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://xpace.info/whats-on/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://xpace.info/wp-content/uploads/2026/10/IMG_3961.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:51",
+            "hash": "aa09e5b6d5c095a7e3f90e181f4be3a8"
+        },
+        "CURRENTS: A Reflection On The Electric Gallery curated by Liana Mortin-XPACE Cultural Centre": {
+            "name": "CURRENTS: A Reflection On The Electric Gallery curated by Liana Mortin",
+            "venue": "XPACE Cultural Centre",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-31",
+                "end": "2026-12-12"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://xpace.info/whats-on/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://xpace.info/wp-content/uploads/2026/10/currents-poster_1080x1350pxweb.png",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:51",
+            "hash": "4e6be9f944f0deaf17a978943f788279"
+        },
+        "Slow and Unreal Research Lab (SURL): Nehir Ay-XPACE Cultural Centre": {
+            "name": "Slow and Unreal Research Lab (SURL): Nehir Ay",
+            "venue": "XPACE Cultural Centre",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-10-31",
+                "end": "2026-12-12"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://xpace.info/whats-on/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://xpace.info/wp-content/uploads/2026/10/xpace-poster6-scaled.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:51",
+            "hash": "75fab064e8d3ce4367f187999472e899"
+        }
+    },
+    "A Space Gallery": {
+        "ARK/I\u2019VE: Mani Mazinani-A Space Gallery": {
+            "name": "ARK/I\u2019VE: Mani Mazinani",
+            "venue": "A Space Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-27",
+                "end": "2027-02-02"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://aspacegallery.org/current-programming/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://aspacegallery.org/wp-content/uploads/2026/11/Mani_Mazinani_ASpace2026.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:11:51",
+            "hash": "650dbd5b1064b81e74806cf153e0a24f"
+        }
     }
 }

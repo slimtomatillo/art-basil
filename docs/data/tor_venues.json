@@ -25,5 +25,9 @@
     "Art Museum at the University of Toronto": [
         {"label": "Hart House", "address": "7 Hart House Circle, Toronto, ON M5S 3H3"},
         {"label": "King's College Circle", "address": "15 King's College Circle, Toronto, ON M5S 3H7"}
-    ]
+    ],
+    "Royal Ontario Museum": "100 Queen's Park, Toronto, ON M5S 2C6",
+    "Trinity Square Video": "401 Richmond St W Suite 121, Toronto, ON M5V 3A8",
+    "XPACE Cultural Centre": "303 Lansdowne Ave, Toronto, ON M6K 2W5",
+    "A Space Gallery": "401 Richmond St W Suite 110, Toronto, ON M5V 3A8"
 }
