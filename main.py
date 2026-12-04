@@ -52,7 +52,7 @@ from scrapers.nyc import asia_society_museum, el_museo_del_barrio, museum_of_the
 from scrapers.nyc import new_museum, gladstone_gallery, moma_ps1
 from scrapers.nyc import jack_shainman_gallery, museum_of_chinese_in_america, sikkema_malloy_jenkins
 from scrapers.nyc import dia_art_foundation
-from scrapers.ist import istanbul_modern, sakip_sabanci, salt, pera_museum, arter, galerist, pi_artworks, zilberman_gallery, depo_istanbul, elgiz_museum, anna_laudel, rahmi_koc_museum, borusan_contemporary
+from scrapers.ist import istanbul_modern, sakip_sabanci, salt, pera_museum, arter, galerist, pi_artworks, zilberman_gallery, depo_istanbul, elgiz_museum, anna_laudel, rahmi_koc_museum, borusan_contemporary, art_on_istanbul
 
 # Scrapers whose sites are fetched through the paid ZenRows proxy (see
 # utils.PROXY_DOMAINS), mapped to the venue names they write data under (some
@@ -345,6 +345,7 @@ def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=
             "Anna Laudel Istanbul": anna_laudel.scrape_anna_laudel,
             "Rahmi M. Koç Museum": rahmi_koc_museum.scrape_rahmi_koc_museum,
             "Borusan Contemporary": borusan_contemporary.scrape_borusan_contemporary,
+            "Art On Istanbul": art_on_istanbul.scrape_art_on_istanbul,
         }
     }
     

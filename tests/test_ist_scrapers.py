@@ -8,7 +8,7 @@ from unittest import mock
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
-from scrapers.ist import _artlogic_listing, anna_laudel, depo_istanbul, elgiz_museum, pi_artworks, rahmi_koc_museum
+from scrapers.ist import _artlogic_listing, anna_laudel, art_on_istanbul, depo_istanbul, elgiz_museum, pi_artworks, rahmi_koc_museum
 from scrapers.tor import _common
 
 TODAY = dt.date(2026, 11, 4)
@@ -95,6 +95,24 @@ class ArtlogicListingTest(unittest.TestCase):
         events = {e['name']: e for e in stored}
         self.assertEqual(sorted(events), ['Albano Hernández', 'Rû Bi Rû'])
         self.assertEqual(events['Rû Bi Rû']['dates'], {'start': dt.date(2026, 11, 13), 'end': dt.date(2026, 11, 28)})
+
+
+class ArtOnIstanbulTest(unittest.TestCase):
+    @staticmethod
+    def item(name, who, dates):
+        return (f'<li><a href="/exhibitions/1/"><div class="content"><h2>{name}</h2><span class="description">{who}</span>'
+                f'<span class="date">{dates}</span></div></a></li>')
+
+    def test_a_solo_show_is_named_with_its_artist_and_a_group_show_keeps_its_title(self):
+        page = '<ul>' + self.item('PALIMPSEST', 'Ümit Turgay Durgun', '7 Nov - 12 Dec 2026') \
+            + self.item('Summer Selection', 'Ecem Köse, Eli Bensusan, Fran Aniorte', '14 - 28 Dec 2026') + '</ul>'
+        stored = []
+        with mock.patch.object(art_on_istanbul, 'fetch_and_parse', lambda url: BeautifulSoup(page, 'html.parser')), \
+                mock.patch.object(art_on_istanbul, 'region_today', lambda region: TODAY), \
+                mock.patch.object(_common, 'region_today', lambda region: TODAY), \
+                mock.patch.object(_common, 'process_event', lambda details, region: stored.append(details)):
+            art_on_istanbul.scrape_art_on_istanbul(env='prod')
+        self.assertEqual(sorted(e['name'] for e in stored), ['Summer Selection', 'Ümit Turgay Durgun: PALIMPSEST'])
 
 
 if __name__ == '__main__':

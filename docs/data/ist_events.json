@@ -2520,5 +2520,57 @@
             "description_checked": "2026-11-15",
             "hash": "aa506914f9195acf901ca3ae6b4623b8"
         }
+    },
+    "Art On Istanbul": {
+        "Gurur Birsin: NOTHING LEFT UNBROKEN-Art On Istanbul": {
+            "name": "Gurur Birsin: NOTHING LEFT UNBROKEN",
+            "venue": "Art On Istanbul",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-04",
+                "end": "2026-12-12"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.artonistanbul.com/exhibitions/119-nothing-left-unbroken-gurur-birsin/overview/",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 18:11:16",
+            "hash": "d6692303a9b1ca04017bcb1a763a3bbb"
+        },
+        "\u00dcmit Turgay Durgun: PALIMPSEST-Art On Istanbul": {
+            "name": "\u00dcmit Turgay Durgun: PALIMPSEST",
+            "venue": "Art On Istanbul",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-07",
+                "end": "2026-12-12"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.artonistanbul.com/exhibitions/120-palimpsest-umit-turgay-durgun/overview/",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 18:11:16",
+            "hash": "a3a4cc598f97b7c6d8309c2cf7717445"
+        }
     }
 }
