@@ -46143,5 +46143,412 @@
             "last_updated": "2026-12-04 21:03:15",
             "hash": "0b8a4d428b2421bf696fb778876cedba"
         }
+    },
+    "SFO Museum": {
+        "Fashioning Modernism: Meisen Kimono-SFO Museum": {
+            "name": "Fashioning Modernism: Meisen Kimono",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Harvey Milk Terminal 1, Departures Level 2, Gallery 1D.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "fashion",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-19",
+                "end": "2027-09-26"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/fashioning-modernism-meisen-kimono",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-11/exhbt-grid-meisen-kimono-sfom.jpg?itok=-TFleQWe",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:11",
+            "hash": "eb9441eeb97104c132d97fa306a1f3b7"
+        },
+        "One Step Beyond: Fortune-Telling and the Paranormal-SFO Museum": {
+            "name": "One Step Beyond: Fortune-Telling and the Paranormal",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Terminal 2, Departures Level 2, Gallery 2A.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-09-05",
+                "end": "2027-08-22"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/one-step-beyond",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-09/teaser-one-step-beyond-exhbt-sfom.jpg?itok=brGQxtxS",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:11",
+            "hash": "d79b10a3ede070fa39b628a1b286944c"
+        },
+        "Heroes of the City: Early Firefighters of the San Francisco Fire Department-SFO Museum": {
+            "name": "Heroes of the City: Early Firefighters of the San Francisco Fire Department",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Harvey Milk Terminal 1, Departures Level 2, Gallery 1E.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-06-24",
+                "end": "2027-05-23"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/heroes-of-the-city-sffd",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-06/teaser-heroes-of-the-city.jpg?itok=L-rCji-z",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:11",
+            "hash": "5e03cc0b637e7f8c04bf5089725a92df"
+        },
+        "Lowrider Bikes: Familia y Cultura-SFO Museum": {
+            "name": "Lowrider Bikes: Familia y Cultura",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Dianne Feinstein International Terminal, Departures Level 3, Galleries 4B and 4C.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-04-18",
+                "end": "2027-07-11"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/lowrider-bikes-familia-y-cultura",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-04/teaser-lowrider-bikes.jpg?itok=sb8-zAC_",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:11",
+            "hash": "c059de1dbeb01c410298325762b78561"
+        },
+        "Indoor Eden: Victorian Jardini\u00e8res-SFO Museum": {
+            "name": "Indoor Eden: Victorian Jardini\u00e8res",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Dianne Feinstein International Terminal, Departures \u2013 Level 3, Gallery 4D.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-02-21",
+                "end": "2028-01-09"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/indoor-eden-victorian-jardinieres",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-02/teaser-indoor-eden.jpg?itok=DLjd3GpI",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:11",
+            "hash": "d1c046779ef3621966032ef0a6edfdb9"
+        },
+        "Jim Marshall: Two Sides of the Same Coin-SFO Museum": {
+            "name": "Jim Marshall: Two Sides of the Same Coin",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Terminal 2, Departures Level 2, Gallery 2E.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-07-27",
+                "end": "2027-03-14"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/jim-marshall-two-sides-same-coin",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-07/teaser-jim-marshall-sfom.jpg?itok=ROeWdIzQ",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:12",
+            "hash": "4d5ee601b2734afd2970ff2be76489c9"
+        },
+        "Charlotte Dumas: Retrieved-SFO Museum": {
+            "name": "Charlotte Dumas: Retrieved",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Harvey Milk Terminal 1, Departures Level 2, Gallery 1G.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-07-31",
+                "end": "2027-03-07"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/charlotte-dumas-retrieved",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-07/teaser-charlotte-dumas.jpg?itok=AFWCL_Sx",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:12",
+            "hash": "6e91d5337b362e7a762cf99276b11877"
+        },
+        "Preston Singletary: Raven Visits SFO-SFO Museum": {
+            "name": "Preston Singletary: Raven Visits SFO",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Dianne Feinstein International Terminal, Departures Level 3, Gallery 4A.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2025-06-21",
+                "end": "2028-01-30"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/preston-singletary-raven-visits-sfo",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2025-06/teaser-preston-singletary-feather.jpg?itok=o3SYFUHk",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:12",
+            "hash": "3871dbe2ea9ca07031f3c5b7011503fb"
+        },
+        "Eric Ruby: Kamper Sweet Kamper-SFO Museum": {
+            "name": "Eric Ruby: Kamper Sweet Kamper",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Terminal 3, Departures Level 2, Gallery 3A.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-05-23",
+                "end": "2026-12-06"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/eric-ruby-kamper-sweet-kamper",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-05/teaser-eric-ruby-kamper-sfom.jpg?itok=vjjRx8Yk",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:12",
+            "hash": "a7f14681b5cc83a732b1463a2c0be5de"
+        },
+        "Slow Burn: Undergraduate Photography at California College of the Arts-SFO Museum": {
+            "name": "Slow Burn: Undergraduate Photography at California College of the Arts",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Harvey Milk Terminal 1, Departures Level 2, Gallery 1H.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "photography",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-04-22",
+                "end": "2027-04-25"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/slow-burn-undergraduate-photography-california-college-arts",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-04/teaser-cca-slow-burn-sfom.jpg?itok=Zl6yOdYQ",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:12",
+            "hash": "1185ede003b8041cc504323f706f00c6"
+        },
+        "Shared Impressions: Printmaking from Laney College-SFO Museum": {
+            "name": "Shared Impressions: Printmaking from Laney College",
+            "venue": "SFO Museum",
+            "description": "At San Francisco International Airport: Harvey Milk Terminal 1, Departures Level 2, Gallery 1A.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "printmaking",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-04-22",
+                "end": "2027-04-25"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.sfomuseum.org/exhibitions/shared-impressions-printmaking-laney-college",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.sfomuseum.org/sites/default/files/styles/list_item/public/2026-04/teaser-laney-college-sfom.jpg?itok=Wq3jdC1D",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:12",
+            "hash": "8f01dae32085b68fd759e5db9f9131e1"
+        }
+    },
+    "SOMArts": {
+        "In the Shadows of the West-SOMArts": {
+            "name": "In the Shadows of the West",
+            "venue": "SOMArts",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "future",
+                "gallery",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-01-23",
+                "end": "2027-03-26"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://somarts.org/exhibitions/",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://somarts.org/wp-content/uploads/2026/11/Charles-H.-Lee_Staredown-e1794329705503.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:13",
+            "hash": "e47088456300ca18ca320cc086cc3aa4"
+        }
+    },
+    "Catharine Clark Gallery": {
+        "Stacey Steers: The Stars Watch from Long Ago-Catharine Clark Gallery": {
+            "name": "Stacey Steers: The Stars Watch from Long Ago",
+            "venue": "Catharine Clark Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-14",
+                "end": "2027-01-02"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.cclarkgallery.com/exhibitions/79-stacey-steers-the-stars-watch-from-long-ago-north-gallery/overview/",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:15",
+            "hash": "a7be65e7aeb0ad3d877e6cf09f4c031d"
+        },
+        "Julie Heffernan: Nature Morte-Catharine Clark Gallery": {
+            "name": "Julie Heffernan: Nature Morte",
+            "venue": "Catharine Clark Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-14",
+                "end": "2027-01-02"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.cclarkgallery.com/exhibitions/80-julie-heffernan-nature-morte-south-gallery/overview/",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-04 21:23:15",
+            "hash": "bfb62308724209b196f74eedf5572316"
+        }
     }
 }
