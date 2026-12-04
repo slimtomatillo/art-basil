@@ -2522,8 +2522,8 @@
         }
     },
     "Art On Istanbul": {
-        "Gurur Birsin: NOTHING LEFT UNBROKEN-Art On Istanbul": {
-            "name": "Gurur Birsin: NOTHING LEFT UNBROKEN",
+        "Gurur Birsin: Nothing Left Unbroken-Art On Istanbul": {
+            "name": "Gurur Birsin: Nothing Left Unbroken",
             "venue": "Art On Istanbul",
             "description": null,
             "tags": [
@@ -2544,11 +2544,11 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-12-04 18:11:16",
-            "hash": "d6692303a9b1ca04017bcb1a763a3bbb"
+            "last_updated": "2026-12-04 20:27:05",
+            "hash": "20507072e434e4ce28e85abee565e87d"
         },
-        "\u00dcmit Turgay Durgun: PALIMPSEST-Art On Istanbul": {
-            "name": "\u00dcmit Turgay Durgun: PALIMPSEST",
+        "\u00dcmit Turgay Durgun: Palimpsest-Art On Istanbul": {
+            "name": "\u00dcmit Turgay Durgun: Palimpsest",
             "venue": "Art On Istanbul",
             "description": null,
             "tags": [
@@ -2569,8 +2569,8 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-12-04 18:11:16",
-            "hash": "a3a4cc598f97b7c6d8309c2cf7717445"
+            "last_updated": "2026-12-04 20:27:05",
+            "hash": "3178303ee8ebbad04960a3b82fd6af41"
         }
     }
 }

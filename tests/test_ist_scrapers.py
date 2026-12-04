@@ -112,7 +112,16 @@ class ArtOnIstanbulTest(unittest.TestCase):
                 mock.patch.object(_common, 'region_today', lambda region: TODAY), \
                 mock.patch.object(_common, 'process_event', lambda details, region: stored.append(details)):
             art_on_istanbul.scrape_art_on_istanbul(env='prod')
-        self.assertEqual(sorted(e['name'] for e in stored), ['Summer Selection', 'Ümit Turgay Durgun: PALIMPSEST'])
+        self.assertEqual(sorted(e['name'] for e in stored), ['Summer Selection', 'Ümit Turgay Durgun: Palimpsest'])
+
+    def test_capitals_become_title_case_but_mixed_case_and_a_repeated_artist_are_left_alone(self):
+        item = lambda name, who: {'name': name, 'description': who}
+        self.assertEqual(art_on_istanbul._title(item('WINTER SELECTION', 'Group Exhibition')), 'Winter Selection')
+        self.assertEqual(art_on_istanbul._title(item('İSTANBUL DON\'T', 'Ece Köse')), "Ece Köse: İstanbul Don't")
+        self.assertEqual(art_on_istanbul._title(item('ID.exe / the human patch', 'Ecem Köse')),
+                         'Ecem Köse: ID.exe / the human patch')
+        self.assertEqual(art_on_istanbul._title(item('MORTEN ANDERSEN "POP-UP"', 'Morten Andersen')),
+                         'Morten Andersen "Pop-Up"')
 
 
 if __name__ == '__main__':
