@@ -7,6 +7,8 @@ import re
 
 EXHIBITIONS_URL = 'https://www.artonistanbul.com/exhibitions/'
 VENUE = 'Art On Istanbul'
+# Typos in the gallery's own titles, put right as they are read (the gallery prints "EXHIBITON" once)
+TYPOS = {'Exhibiton': 'Exhibition'}
 
 
 def _fold(text):
@@ -28,6 +30,8 @@ def _title(item):
     A solo show reads "Artist: Title"; a group show keeps its title, since its line is a long list of names;
     so does a show whose title already names the artist."""
     name, who = _case(item['name']), (item['description'] or '').strip()
+    for wrong, right in TYPOS.items():
+        name = name.replace(wrong, right)
     if who and ',' not in who and ' - ' not in who and 'group' not in who.lower() and len(who) <= 50 \
             and _fold(who) not in _fold(name):
         return f"{who}: {name}"
