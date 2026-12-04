@@ -31,6 +31,21 @@ class FreeGalleryTest(unittest.TestCase):
         self.assertEqual(tags.count('free'), 1)
 
 
+class IndigenousRuleTest(unittest.TestCase):
+    def tags(self, name, description=''):
+        event = {'name': name, 'description': description, 'venue': 'Somewhere', 'tags': ['exhibition', 'museum']}
+        tagging.add_content_tags(event)
+        return event['tags']
+
+    def test_native_resilience_communities_and_history_count(self):
+        self.assertIn('indigenous', self.tags("Promised Lands: California's Unratified Treaties and Native Resilience"))
+        self.assertIn('indigenous', self.tags('Good Fire', 'How Native communities have used controlled fire'))
+        self.assertIn('indigenous', self.tags('Storyteller', 'reflecting his Wiyot identity, Native history and culture'))
+
+    def test_native_on_its_own_does_not(self):
+        self.assertNotIn('indigenous', self.tags('A Native New Yorker', 'Paintings of the native flora of the city'))
+
+
 class RecordedAdmissionTest(unittest.TestCase):
     def setUp(self):
         self.saved = tagging._free_venues
