@@ -30,6 +30,8 @@ class RoyalOntarioMuseumTest(unittest.TestCase):
         events = run(royal_ontario_museum, 'scrape_royal_ontario_museum', [
             'Current Exhibitions', 'Featured exhibition', 'Psychedelics', 'Art. Culture. Science.', 'Until January 03, 2027',
             'Exhibition', 'Wildlife Photographer of the Year 2026', 'Until February 28, 2027',
+            'Exhibition', 'Crawford Lake', 'Layers in Time', 'Until March 29, 2027',
+            'Exhibition', 'Raptors', 'Fierce & Feathered Dinosaurs', 'Opens December 19, 2026',
             'Installation', 'Cloudscape', 'Installation', 'Bethlehem Bride',
             'Upcoming Exhibitions', 'Exhibition', 'This Land', 'The Group of Seven and Their Contemporaries',
             'Opens January 24, 2027', 'Exhibition', 'Indian Ocean', 'Monsoon Worlds', 'Opens April 2027',

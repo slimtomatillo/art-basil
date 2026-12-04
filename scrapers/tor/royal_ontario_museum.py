@@ -10,6 +10,10 @@ VENUE = 'Royal Ontario Museum'
 # Each show is a label ("Exhibition" or "Installation"), its title, a subtitle, then "Until January 03, 2027" or
 # "Opens December 19, 2026". The permanent installations (Cloudscape, Bethlehem Bride) have no date and are skipped,
 # and so is "Opens April 2027" (no day). The page lists the upcoming shows twice.
+# The ROM is also a natural-history and science museum; its cards carry no category, so shows about these are left
+# out by their title (a new science show with other wording will still come through).
+_NATURAL_HISTORY = re.compile(r'dinosaur|fossil|\bminerals?\b|crawford lake|\bbats?\b|\binsects?\b|\braptors?\b|\bgems?\b|'
+                              r'\bmeteorite|\bevolution\b|\bbirds?\b|\bmammals?\b', re.IGNORECASE)
 _LABELS = ('Exhibition', 'Featured exhibition', 'Installation', 'Online exhibition')
 _UNTIL_RE = re.compile(r'^Until\s+([A-Z][a-z]+ \d{1,2}, \d{4})$')
 _OPENS_RE = re.compile(r'^Opens\s+([A-Z][a-z]+ \d{1,2}, \d{4})$')
@@ -44,6 +48,8 @@ def scrape_royal_ontario_museum(env='prod', region='tor'):
             start, end = parse_date_text(opens.group(1), today)[0], None
         else:
             start, end = None, parse_date_text(until.group(1), today)[0]
-        listing.add(': '.join(title[:2]), start, end, tag='museum', seen=seen)
+        name = ': '.join(title[:2])
+        if not _NATURAL_HISTORY.search(name):
+            listing.add(name, start, end, tag='museum', seen=seen)
     if not listing.publish():
         logging.warning("Royal Ontario Museum: no exhibitions found; existing data kept.")

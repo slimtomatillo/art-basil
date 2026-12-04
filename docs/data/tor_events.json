@@ -4038,62 +4038,6 @@
             "last_updated": "2026-12-04 21:11:50",
             "hash": "1e5d2758670c8163ad2d37579a79d278"
         },
-        "Crawford Lake: Layers in Time-Royal Ontario Museum": {
-            "name": "Crawford Lake: Layers in Time",
-            "venue": "Royal Ontario Museum",
-            "description": null,
-            "tags": [
-                "exhibition",
-                "current",
-                "museum"
-            ],
-            "phase": "current",
-            "dates": {
-                "start": null,
-                "end": "2027-03-29"
-            },
-            "ongoing": false,
-            "links": [
-                {
-                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
-                    "description": "Event Page"
-                },
-                {
-                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/crawford_lake_01.jpg.webp?h=d1cb525d&itok=K9KiJRHM",
-                    "description": "Image"
-                }
-            ],
-            "last_updated": "2026-12-04 21:11:50",
-            "hash": "7084be370b1dde35e89abd03630770eb"
-        },
-        "Critical Minerals: Critical Choices-Royal Ontario Museum": {
-            "name": "Critical Minerals: Critical Choices",
-            "venue": "Royal Ontario Museum",
-            "description": null,
-            "tags": [
-                "exhibition",
-                "current",
-                "museum"
-            ],
-            "phase": "current",
-            "dates": {
-                "start": null,
-                "end": "2027-01-03"
-            },
-            "ongoing": false,
-            "links": [
-                {
-                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
-                    "description": "Event Page"
-                },
-                {
-                    "link": "https://www.rom.on.ca/sites/default/files/styles/16_9_l_1x/public/2025-09/ROM2025_19507_9_cobalt_1406x790web.jpg.webp?h=b7c8f671&itok=Wvq2NeLZ",
-                    "description": "Image"
-                }
-            ],
-            "last_updated": "2026-12-04 21:11:50",
-            "hash": "1d7762260ab5e9c6a637076df39e3bdf"
-        },
         "Chinese Zodiac Case: Year of the Horse-Royal Ontario Museum": {
             "name": "Chinese Zodiac Case: Year of the Horse",
             "venue": "Royal Ontario Museum",
@@ -4121,34 +4065,6 @@
             ],
             "last_updated": "2026-12-04 21:11:50",
             "hash": "9252a76c0212afb72823b04d696e6713"
-        },
-        "Raptors: Fierce & Feathered Dinosaurs-Royal Ontario Museum": {
-            "name": "Raptors: Fierce & Feathered Dinosaurs",
-            "venue": "Royal Ontario Museum",
-            "description": null,
-            "tags": [
-                "exhibition",
-                "future",
-                "museum"
-            ],
-            "phase": "future",
-            "dates": {
-                "start": "2026-12-19",
-                "end": null
-            },
-            "ongoing": false,
-            "links": [
-                {
-                    "link": "https://www.rom.on.ca/whats-on/exhibitions",
-                    "description": "Event Page"
-                },
-                {
-                    "link": "https://www.rom.on.ca/sites/default/files/styles/5_4_xl_1x_514x412/public/2026-11/RAP_graphic_for%20Web.png.webp?h=d1cb525d&itok=ocmbwnfn",
-                    "description": "Image"
-                }
-            ],
-            "last_updated": "2026-12-04 21:11:50",
-            "hash": "3a332912b36a8858a5a7d1c1b41b5c6e"
         },
         "This Land: The Group of Seven and Their Contemporaries-Royal Ontario Museum": {
             "name": "This Land: The Group of Seven and Their Contemporaries",
