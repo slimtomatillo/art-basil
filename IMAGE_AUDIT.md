@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-04: **889**. With their own picture: **868** (98%). Showing the venue's logo instead: **4**. No picture at all: **17**.
+Current and upcoming events on 2026-12-05: **943**. With their own picture: **921** (98%). Showing the venue's logo instead: **4**. No picture at all: **18**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -15,6 +15,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `la` | Long Beach Museum of Art | 6 | 4 | 0 | 2 |
+| `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
 | `mtl` | Chiguer Art contemporain | 1 | 0 | 0 | 1 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
@@ -54,6 +55,10 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [Wes Lang](https://www.lbma.org/exhibitions/upcoming): blank; page last checked 2026-12-04
 - [Deanna Templeton](https://www.lbma.org/exhibitions/upcoming): blank; page last checked 2026-12-04
 
+**Elgiz Museum of Contemporary Art** (`ist`)
+
+- [Agah Uğur Koleksiyonu’ndan Bir Seçkiyi İzleyiciyle Buluşturan “Akıl Kârı Değil” Elgiz Müzesi’nde Ziyarete Açıldı](https://www.elgizmuseum.org/tr_TR/sergiler/temporary-exhibitions): blank; page last checked 2026-12-05
+
 **Dataland** (`la`)
 
 - [connectome data.link data.token large nature model latent forest machine dreams rainforest ruwe pinu Machine Dreams: Rainforest](https://dataland.art/exhibitions/machine-dreams-rainforest): blank; page last checked 2026-12-04
@@ -76,4 +81,4 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Cooper Cole** (`tor`)
 
-- [Kern Samuel: Geodesy](https://coopercolegallery.com/exhibitions/): blank; page last checked 2026-11-21
+- [Kern Samuel: Geodesy](https://coopercolegallery.com/exhibitions/): blank; page last checked 2026-12-05
