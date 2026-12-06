@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-05: **943**. With their own picture: **921** (98%). Showing the venue's logo instead: **4**. No picture at all: **18**.
+Current and upcoming events on 2026-12-06: **959**. With their own picture: **936** (98%). Showing the venue's logo instead: **5**. No picture at all: **18**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -18,6 +18,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
 | `mtl` | Chiguer Art contemporain | 1 | 0 | 0 | 1 |
+| `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
 | `pdx` | Portland Art Museum | 40 | 39 | 0 | 1 |
@@ -27,8 +28,8 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Jessica Silverman Gallery** (`sf`)
 
-- [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-11-22
-- [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-11-22
+- [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-12-06
+- [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-12-06
 - [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-03
 - [Clare Rojas: Seeing is Believing](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-12-04
 
@@ -66,6 +67,10 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Chiguer Art contemporain** (`mtl`)
 
 - [Sarah Maloney: Pastimes](https://chiguerartcontemporain.com/expositions/pastimes/): blank; page last checked 2026-11-28
+
+**Espace DÈS_** (`mtl`)
+
+- [Bettina Hoffmann: Au point de disparaître](https://espacedes.art): venue logo; page last checked 2026-12-06
 
 **Dia Chelsea** (`nyc`)
 
