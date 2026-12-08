@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-06: **959**. With their own picture: **936** (98%). Showing the venue's logo instead: **5**. No picture at all: **18**.
+Current and upcoming events on 2026-12-08: **945**. With their own picture: **922** (98%). Showing the venue's logo instead: **5**. No picture at all: **18**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
