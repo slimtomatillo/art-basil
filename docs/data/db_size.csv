@@ -785,3 +785,4 @@ timestamp,num_venues,num_events,scrape_time_s,regions
 2026-12-05 20:55:31.725924,273,2709,1027.0,"sf,la,mtl,tor,ist,nyc,pdx"
 2026-12-06 20:58:17.937031,273,2720,1128.1,"sf,la,mtl,tor,ist,nyc,pdx"
 2026-12-08 02:27:56.530448,273,2725,818.4,"sf,la,mtl,tor,ist,nyc,pdx"
+2026-12-08 23:54:15.440039,273,2731,1020.7,"sf,la,mtl,tor,ist,nyc,pdx"
