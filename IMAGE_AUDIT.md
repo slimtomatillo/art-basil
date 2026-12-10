@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-08: **943**. With their own picture: **920** (98%). Showing the venue's logo instead: **5**. No picture at all: **18**.
+Current and upcoming events on 2026-12-10: **956**. With their own picture: **929** (97%). Showing the venue's logo instead: **8**. No picture at all: **19**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -14,6 +14,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `mtl` | Art Mûr | 5 | 2 | 0 | 3 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
+| `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
 | `la` | Long Beach Museum of Art | 6 | 4 | 0 | 2 |
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
@@ -21,6 +22,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
+| `pdx` | PDX Contemporary Art | 2 | 1 | 0 | 1 |
 | `pdx` | Portland Art Museum | 40 | 39 | 0 | 1 |
 | `tor` | Cooper Cole | 2 | 1 | 0 | 1 |
 
@@ -51,6 +53,12 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
 - [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
 
+**Marin Society of Artists** (`sf`)
+
+- [MSA See Us on C Street](https://www.marinsocietyofartists.org/seeusoncstreet): venue logo; page last checked 2026-12-10
+- [MSA "SEE US ON C STREET"](https://www.marinsocietyofartists.org/seeusoncstreet): venue logo; page last checked 2026-12-10
+- [MSA "VISIONARY MARIN"](https://www.marinsocietyofartists.org/visionarymarin): venue logo; page last checked 2026-12-10
+
 **Long Beach Museum of Art** (`la`)
 
 - [Wes Lang](https://www.lbma.org/exhibitions/upcoming): blank; page last checked 2026-12-04
@@ -78,7 +86,11 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Nationale** (`pdx`)
 
-- [William Matheson: Under the Firmament](https://www.nationale.us/two-shows): blank; page last checked 2026-11-25
+- [William Matheson: Under the Firmament](https://www.nationale.us/two-shows): blank; page last checked 2026-12-10
+
+**PDX Contemporary Art** (`pdx`)
+
+- [small timber](https://www.pdxcontemporaryart.com/small-timber): blank; page last checked 2026-12-10
 
 **Portland Art Museum** (`pdx`)
 
