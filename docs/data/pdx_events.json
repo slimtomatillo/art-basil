@@ -2721,5 +2721,86 @@
             "last_updated": "2026-12-10 03:29:00",
             "hash": "c2d9649fcbbbf87e0b2f55fa44abd31e"
         }
+    },
+    "Waterstone Gallery": {
+        "Be My Guest-Waterstone Gallery": {
+            "name": "Be My Guest",
+            "venue": "Waterstone Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-12-02",
+                "end": "2027-01-31"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.waterstonegallery.com/exhibitions",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-10 19:27:45",
+            "hash": "386bf5015c0946a763f7053a2f9b4903"
+        }
+    },
+    "Laura Vincent Gallery": {
+        "Winter group exhibition-Laura Vincent Gallery": {
+            "name": "Winter group exhibition",
+            "venue": "Laura Vincent Gallery",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-12-03",
+                "end": "2027-01-20"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://lvdesignandgallery.com/exhibitions/",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-10 19:27:48",
+            "hash": "20333bd20f2f5db24437bda486563cf2"
+        }
+    },
+    "Gallery 114": {
+        "Present Perfect-Gallery 114": {
+            "name": "Present Perfect",
+            "venue": "Gallery 114",
+            "description": null,
+            "tags": [
+                "exhibition",
+                "current",
+                "gallery",
+                "free"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-12-03",
+                "end": "2027-01-02"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.gallery114.com/current-exhibition",
+                    "description": "Event Page"
+                }
+            ],
+            "last_updated": "2026-12-10 19:27:49",
+            "hash": "fb56c1a3af59358880940552ab682594"
+        }
     }
 }
