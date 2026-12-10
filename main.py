@@ -47,7 +47,7 @@ from scrapers.nyc import cooper_hewitt, jewish_museum, museum_of_the_city_of_new
 from scrapers.nyc import pioneer_works, bric, white_columns, smack_mellon, the_kitchen, center_for_book_arts
 from scrapers.nyc import leslie_lohman_museum, grey_art_museum, socrates_sculpture_park
 from scrapers.nyc import galleries as nyc_galleries
-from scrapers.pdx import (adams_and_ollman, chefas_projects, galleries as pdx_galleries, lewis_clark_hoffman_gallery, nationale,
+from scrapers.pdx import (adams_and_ollman, chefas_projects, galleries as pdx_galleries, lewis_clark_hoffman_gallery, nationale, pearl_galleries,
                           oregon_contemporary, psu_littman_white, reed_cooley_gallery)
 from scrapers.nyc import metropolitan_museum_of_art, museum_of_modern_art, brooklyn_museum, gagosian, hauser_and_wirth
 from scrapers.nyc import asia_society_museum, el_museo_del_barrio, museum_of_the_moving_image, queens_museum
@@ -346,6 +346,9 @@ def get_venue_scrapers(selected_regions=None, selected_venues=None, skip_venues=
             "Littman and White Galleries": psu_littman_white.scrape_psu_littman_white,
             "Hoffman Gallery": lewis_clark_hoffman_gallery.scrape_hoffman_gallery,
             "Nationale": nationale.scrape_nationale,
+            "Waterstone Gallery": pearl_galleries.scrape_waterstone_gallery,
+            "Laura Vincent Gallery": pearl_galleries.scrape_laura_vincent_gallery,
+            "Gallery 114": pearl_galleries.scrape_gallery_114,
             "Chefas Projects": chefas_projects.scrape_chefas_projects,
         },
         'ist': {

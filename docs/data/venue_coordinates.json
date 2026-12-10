@@ -1745,10 +1745,22 @@
                 "lng": -122.677758
             }
         ],
+        "Gallery 114": [
+            {
+                "lat": 45.526227,
+                "lng": -122.682511
+            }
+        ],
         "Hoffman Gallery": [
             {
                 "lat": 45.45232,
                 "lng": -122.670103
+            }
+        ],
+        "Laura Vincent Gallery": [
+            {
+                "lat": 45.52431,
+                "lng": -122.679764
             }
         ],
         "Littman and White Galleries": [
@@ -1795,6 +1807,12 @@
             {
                 "lat": 45.528713,
                 "lng": -122.694831
+            }
+        ],
+        "Waterstone Gallery": [
+            {
+                "lat": 45.524211,
+                "lng": -122.680016
             }
         ]
     }
