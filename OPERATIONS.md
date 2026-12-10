@@ -145,8 +145,8 @@ Refreshing everything daily would need about 11,400 a month. Instead:
   hours old, which is **every 4 days** (about 7.6 refreshes a month). The other
   daily runs skip it. The registry is `PROXIED_VENUES` in `main.py`; a new
   proxied scraper must be added there or it will run daily.
-- **Eight venues with slowly changing shows refresh every 8 days instead** (Gagosian, Dia Chelsea, El Museo del
-  Barrio, Asia Society Museum, SFAC Galleries, Marin Civic Center, Armory Center for the Arts, and David Zwirner, which
+- **Eleven venues with slowly changing shows refresh every 8 days instead** (Gagosian, Dia Chelsea, El Museo del
+  Barrio, Asia Society Museum, SFAC Galleries, the Oakland Museum of California, the Royal Ontario Museum, The Drawing Center, Marin Civic Center, Armory Center for the Arts, and David Zwirner, which
   is only 10 credits a page but whose shows run for weeks): `utils.PROXY_SLOW_VENUES`,
   worth about 700 credits a month (found 2026-11-15 from the ZenRows Activity log, which is the place to see real
   per-site use). The stale-data check allows them 11 days, not 7 (`scraper_health.stale_after_days`). Add a venue to
@@ -164,6 +164,12 @@ Refreshing everything daily would need about 11,400 a month. Instead:
   could reach about 4,000 of the 5,000. After that, only newly listed shows (a handful a month). It runs after the
   regular scrape, so the regular refreshes get their credits first, and it stops at the first `402`. To switch it
   off, set `PROXY_PAGES_PER_RUN = 0` in `descriptions.py`.
+- **Oakland Museum of California, Royal Ontario Museum and The Drawing Center** went on the proxy on 2026-12-10, after
+  403s (the first two) and 429s in the daily runs. The Oakland Museum and the ROM need `js_render` (`premium_proxy` alone
+  got 422 in Probe page runs); The Drawing Center needs only `premium_proxy`. Per 8-day refresh: ROM 25 credits (one
+  page), The Drawing Center about 90 (the listing and 8 show pages), the Oakland Museum 25 for the listing plus 25 for
+  each show page it reads. It reads a show page only for a show that is new, has no dates, or ends within 14 days
+  (`stored_details` in `scrapers/sf/omca.py`); the first refresh reads most of them, about 300 credits.
 - **Marin Civic Center and Armory Center for the Arts need `js_render`** (25 credits a request,
   about 190 a month each): with `premium_proxy` alone ZenRows answered 422 in CI (Armory worked
   once, then began answering 422 on 2026-11-08). Confirmed in CI on 2026-11-09: Armory fetches with

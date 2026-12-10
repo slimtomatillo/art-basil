@@ -1,6 +1,6 @@
-from utils import fetch_and_parse
+from utils import fetch_and_parse, load_db
 from processing import process_event
-from config import MONTH_TO_NUM_DICT
+from config import MONTH_TO_NUM_DICT, DB_FILES
 import datetime as dt
 from datetime import timezone
 import logging
@@ -65,6 +65,32 @@ def convert_date_to_dt(date_text):
 
     # Create the date object
     return dt.date(year, month, day)
+
+# A stored show this close to its end date has its page read again, in case the run was extended
+_RECHECK_DAYS = 14
+
+
+def stored_details(db, today):
+    """{show page link: (start, end, ongoing)} for the stored shows whose pages need not be read again.
+
+    Each page is a paid proxy fetch (utils.PROXY_DOMAINS), so a page is read only for a show that is new, has no
+    dates yet, or ends within _RECHECK_DAYS days."""
+    known = {}
+    for event in db.get('Oakland Museum of California', {}).values():
+        dates = event.get('dates') or {}
+        try:
+            start, end = (dt.date.fromisoformat(dates[k]) if dates.get(k) not in (None, 'null') else None
+                          for k in ('start', 'end'))
+        except ValueError:
+            continue
+        ongoing = event.get('ongoing') is True
+        if not (ongoing or end) or (end and (end - today).days <= _RECHECK_DAYS):
+            continue
+        for link in event.get('links', []):
+            if link.get('description') == 'Event Page':
+                known[link.get('link')] = (start, end, ongoing)
+    return known
+
 
 def scrape_oak_museum_of_ca_exhibitions(env='prod', region='sf'):
     """Scrape and process events from the Oakland Museum of California (OMCA)."""
@@ -136,6 +162,7 @@ def scrape_oak_museum_of_ca_exhibitions(env='prod', region='sf'):
         return
 
     exhibition_elements = soup.find_all('div', class_='post-tile post-tile_type-on-view')
+    known = stored_details(load_db(DB_FILES[region]), dt.date.today())
 
     for elem in exhibition_elements:
         # Reset so a tile that fails before its link is read doesn't log the
@@ -165,7 +192,7 @@ def scrape_oak_museum_of_ca_exhibitions(env='prod', region='sf'):
             event_link = event_link_tag['href'] if event_link_tag else None
             
             # Extract dates
-            start_date, end_date, ongoing = fetch_event_details(event_link)
+            start_date, end_date, ongoing = known.get(event_link) or fetch_event_details(event_link)
 
             # Extract image link
             image_tag = elem.find('img', src=True)

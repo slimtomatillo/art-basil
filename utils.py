@@ -229,6 +229,12 @@ PROXY_DOMAINS = {
     # The first daily run got only 6 KB (the shell, before its show cards had loaded) where the probe got 67 KB, so
     # wait=5000 holds the page for 5 seconds (probe: 69 KB, same 25 credits).
     'diaart.org': {'premium_proxy': 'true', 'js_render': 'true', 'proxy_country': 'us', 'wait': '5000'},
+    # Oakland Museum of California and the Royal Ontario Museum (403) and The Drawing Center (429) began refusing the
+    # daily runs in early December 2026. Probe page runs on 2026-12-10: premium_proxy alone got 422 for the first two,
+    # which need js_render (25 credits), and 200 for The Drawing Center (10 credits).
+    'museumca.org': {'premium_proxy': 'true', 'js_render': 'true'},
+    'www.rom.on.ca': {'premium_proxy': 'true', 'js_render': 'true'},
+    'drawingcenter.org': {'premium_proxy': 'true'},
 }
 # Sites whose server doesn't send its intermediate certificate: browsers fetch it themselves, Python
 # fails with "unable to get local issuer certificate". The intermediates (public CA certificates) are
@@ -292,7 +298,7 @@ PROXY_SLOW_REFRESH_DAYS = 8
 PROXY_SLOW_VENUES = frozenset({
     "Gagosian", "Dia Chelsea", "El Museo del Barrio", "Asia Society Museum",
     "SFAC Galleries", "Marin Civic Center", "Armory Center for the Arts", "David Zwirner",
-    "Gagosian Beverly Hills",
+    "Gagosian Beverly Hills", "Oakland Museum of California", "Royal Ontario Museum", "The Drawing Center",
 })
 
 def proxy_refresh_days(venue):
