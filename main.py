@@ -95,6 +95,10 @@ PROXIED_VENUES = {
     "Dia Chelsea": ["Dia Chelsea"],
     # David Zwirner (WEBSITE-131): one page, 10 credits, every 8 days (utils.PROXY_SLOW_VENUES)
     "David Zwirner": ["David Zwirner"],
+    # Blocked since early December 2026; every 8 days (utils.PROXY_SLOW_VENUES)
+    "Oakland Museum of California": ["Oakland Museum of California"],
+    "Royal Ontario Museum": ["Royal Ontario Museum"],
+    "The Drawing Center": ["The Drawing Center"],
 }
 # "Every 4 days" with 12 hours of slack, so run-to-run start-time jitter can't push a
 # venue to every 5th day. A venue is due once its newest event is this old; a failed
