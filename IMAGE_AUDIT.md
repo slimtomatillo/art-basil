@@ -4,24 +4,24 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-11: **979**. With their own picture: **950** (97%). Showing the venue's logo instead: **8**. No picture at all: **21**.
+Current and upcoming events on 2026-12-12: **979**. With their own picture: **950** (97%). Showing the venue's logo instead: **8**. No picture at all: **21**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
 | Region | Venue | Events | Own picture | Logo | None |
 |---|---|---:|---:|---:|---:|
 | `sf` | Jessica Silverman Gallery | 6 | 2 | 4 | 0 |
-| `mtl` | Art Mûr | 5 | 2 | 0 | 3 |
+| `mtl` | Art Mûr | 4 | 1 | 0 | 3 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
-| `la` | Long Beach Museum of Art | 6 | 4 | 0 | 2 |
+| `la` | Long Beach Museum of Art | 7 | 5 | 0 | 2 |
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
-| `mtl` | Chiguer Art contemporain | 1 | 0 | 0 | 1 |
 | `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
+| `pdx` | Oregon Contemporary | 3 | 2 | 0 | 1 |
 | `pdx` | PDX Contemporary Art | 2 | 1 | 0 | 1 |
 | `pdx` | Portland Art Museum | 40 | 39 | 0 | 1 |
 | `pdx` | Waterstone Gallery | 1 | 0 | 0 | 1 |
@@ -74,10 +74,6 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 - [connectome data.link data.token large nature model latent forest machine dreams rainforest ruwe pinu Machine Dreams: Rainforest](https://dataland.art/exhibitions/machine-dreams-rainforest): blank; page last checked 2026-12-04
 
-**Chiguer Art contemporain** (`mtl`)
-
-- [Sarah Maloney: Pastimes](https://chiguerartcontemporain.com/expositions/pastimes/): blank; page last checked 2026-11-28
-
 **Espace DÈS_** (`mtl`)
 
 - [Bettina Hoffmann: Au point de disparaître](https://espacedes.art): venue logo; page last checked 2026-12-06
@@ -89,6 +85,10 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Nationale** (`pdx`)
 
 - [William Matheson: Under the Firmament](https://www.nationale.us/two-shows): blank; page last checked 2026-12-10
+
+**Oregon Contemporary** (`pdx`)
+
+- [A Person Ssspeaking](https://www.oregoncontemporary.org/on-view-and-upcoming): blank; page last checked 2026-12-12
 
 **PDX Contemporary Art** (`pdx`)
 
@@ -104,7 +104,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Helvella Art** (`sf`)
 
-- [Big Cat Smol Cat](https://www.helvella.art/event-details/big-cat-smol-cat-3): blank; page last checked 2026-12-11
+- [Big Cat Smol Cat](https://www.helvella.art/event-details/big-cat-smol-cat-3): blank; page last checked 2026-12-12
 
 **Cooper Cole** (`tor`)
 
