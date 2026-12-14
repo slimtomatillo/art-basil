@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-13: **979**. With their own picture: **950** (97%). Showing the venue's logo instead: **8**. No picture at all: **21**.
+Current and upcoming events on 2026-12-14: **974**. With their own picture: **946** (97%). Showing the venue's logo instead: **8**. No picture at all: **20**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -25,7 +25,6 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `pdx` | PDX Contemporary Art | 2 | 1 | 0 | 1 |
 | `pdx` | Portland Art Museum | 40 | 39 | 0 | 1 |
 | `pdx` | Waterstone Gallery | 1 | 0 | 0 | 1 |
-| `sf` | Helvella Art | 1 | 0 | 0 | 1 |
 | `tor` | Cooper Cole | 2 | 1 | 0 | 1 |
 
 ### Events without a picture of their own
@@ -101,10 +100,6 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Waterstone Gallery** (`pdx`)
 
 - [Be My Guest](https://www.waterstonegallery.com/exhibitions): blank; page last checked 2026-12-11
-
-**Helvella Art** (`sf`)
-
-- [Big Cat Smol Cat](https://www.helvella.art/event-details/big-cat-smol-cat-3): blank; page last checked 2026-12-13
 
 **Cooper Cole** (`tor`)
 
