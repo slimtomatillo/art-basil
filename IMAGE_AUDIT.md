@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-14: **974**. With their own picture: **946** (97%). Showing the venue's logo instead: **8**. No picture at all: **20**.
+Current and upcoming events on 2026-12-15: **963**. With their own picture: **935** (97%). Showing the venue's logo instead: **8**. No picture at all: **20**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -23,7 +23,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `pdx` | Nationale | 2 | 1 | 0 | 1 |
 | `pdx` | Oregon Contemporary | 3 | 2 | 0 | 1 |
 | `pdx` | PDX Contemporary Art | 2 | 1 | 0 | 1 |
-| `pdx` | Portland Art Museum | 40 | 39 | 0 | 1 |
+| `pdx` | Portland Art Museum | 41 | 40 | 0 | 1 |
 | `pdx` | Waterstone Gallery | 1 | 0 | 0 | 1 |
 | `tor` | Cooper Cole | 2 | 1 | 0 | 1 |
 
@@ -50,9 +50,9 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Adams and Ollman** (`pdx`)
 
-- [Peter Gallo](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
-- [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
-- [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-01
+- [Peter Gallo](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
+- [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
+- [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
 
 **Marin Society of Artists** (`sf`)
 
