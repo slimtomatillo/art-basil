@@ -4,14 +4,14 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-16: **963**. With their own picture: **935** (97%). Showing the venue's logo instead: **8**. No picture at all: **20**.
+Current and upcoming events on 2026-12-17: **971**. With their own picture: **941** (97%). Showing the venue's logo instead: **8**. No picture at all: **22**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
 | Region | Venue | Events | Own picture | Logo | None |
 |---|---|---:|---:|---:|---:|
+| `mtl` | Art Mûr | 5 | 1 | 0 | 4 |
 | `sf` | Jessica Silverman Gallery | 6 | 2 | 4 | 0 |
-| `mtl` | Art Mûr | 4 | 1 | 0 | 3 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
@@ -20,6 +20,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `la` | Dataland | 1 | 0 | 0 | 1 |
 | `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
+| `nyc` | Jane Lombard Gallery | 2 | 1 | 0 | 1 |
 | `pdx` | Nationale | 1 | 0 | 0 | 1 |
 | `pdx` | Oregon Contemporary | 3 | 2 | 0 | 1 |
 | `pdx` | PDX Contemporary Art | 2 | 1 | 0 | 1 |
@@ -29,18 +30,19 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 ### Events without a picture of their own
 
+**Art Mûr** (`mtl`)
+
+- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
+- [David Garneau](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
+- [Jean-Robert Drouillard, Hélène et son mari, Edward Jean: Au comptoir des objets perdus (une visite d’atelier)](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-17
+- [Holly King & David Hall: Landscapes in Flux](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-17
+
 **Jessica Silverman Gallery** (`sf`)
 
 - [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-12-06
 - [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-12-06
-- [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-03
+- [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-17
 - [Clare Rojas: Seeing is Believing](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-12-04
-
-**Art Mûr** (`mtl`)
-
-- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
-- [Holly King & David Hall](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
-- [David Garneau](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
 
 **Queens Museum** (`nyc`)
 
@@ -80,6 +82,10 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Dia Chelsea** (`nyc`)
 
 - [David Lamelas: The Machine](https://diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition): blank; page last checked 2026-12-13
+
+**Jane Lombard Gallery** (`nyc`)
+
+- [JLG Projects + Design](https://www.janelombardgallery.com/exhibitions/102-jlg-projects-design/): blank; page last checked 2026-12-17
 
 **Nationale** (`pdx`)
 
