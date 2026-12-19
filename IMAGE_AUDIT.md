@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-18: **979**. With their own picture: **948** (97%). Showing the venue's logo instead: **8**. No picture at all: **23**.
+Current and upcoming events on 2026-12-19: **997**. With their own picture: **966** (97%). Showing the venue's logo instead: **8**. No picture at all: **23**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -70,7 +70,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Elgiz Museum of Contemporary Art** (`ist`)
 
-- [Agah Uğur Koleksiyonu’ndan Bir Seçkiyi İzleyiciyle Buluşturan “Akıl Kârı Değil” Elgiz Müzesi’nde Ziyarete Açıldı](https://www.elgizmuseum.org/tr_TR/sergiler/temporary-exhibitions): blank; page last checked 2026-12-05
+- [Agah Uğur Koleksiyonu’ndan Bir Seçkiyi İzleyiciyle Buluşturan “Akıl Kârı Değil” Elgiz Müzesi’nde Ziyarete Açıldı](https://www.elgizmuseum.org/tr_TR/sergiler/temporary-exhibitions): blank; page last checked 2026-12-19
 
 **18th Street Arts Center** (`la`)
 
@@ -114,4 +114,4 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Cooper Cole** (`tor`)
 
-- [Kern Samuel: Geodesy](https://coopercolegallery.com/exhibitions/): blank; page last checked 2026-12-05
+- [Kern Samuel: Geodesy](https://coopercolegallery.com/exhibitions/): blank; page last checked 2026-12-19

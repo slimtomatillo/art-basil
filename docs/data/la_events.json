@@ -859,8 +859,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "4221b25c08ceb84f81dc1444b3f9af40"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "c6eca72670289d0afb3c3658dd0ff4ce"
         },
         "Artist Selects: Frances Stark, Periodic Love and Perpetual War-LACMA": {
             "name": "Artist Selects: Frances Stark, Periodic Love and Perpetual War",
@@ -1243,8 +1243,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "f52cf725d29b75ab4e47af24192c4805"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "73bbb40b48bc5d4d5614fe7ab8b4e11f"
         },
         "Richard Serra: Band-LACMA": {
             "name": "Richard Serra: Band",
@@ -1331,8 +1331,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "fabaf892d55eeddfda740872e5c8bcf1"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "da264573093ecb7e7842aa24123e5f85"
         },
         "Eileen Cowin: Between Panic and Paradise-LACMA": {
             "name": "Eileen Cowin: Between Panic and Paradise",
@@ -1362,8 +1362,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "54f8c9459a73432cda86a579a9b65aa0"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "021664627b1f3b5dc0119108d504e62c"
         },
         "Home of the Future, 1925\u20131985: Designing Domestic Utopias-LACMA": {
             "name": "Home of the Future, 1925\u20131985: Designing Domestic Utopias",
@@ -1392,8 +1392,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "a9a4fde4be571dfa8af5f4a16fd646a9"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "d123c986ebad2237c3fc65c2216a24fa"
         },
         "The Brockman Gallery: Los Angeles, 1967\u20131990-LACMA": {
             "name": "The Brockman Gallery: Los Angeles, 1967\u20131990",
@@ -1420,8 +1420,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "5ac8883ce0184ff019cb1f17ff8dabcf"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "59dfaac1322d1082b3ac17b0d611bc70"
         },
         "Christina Quarles: Now We\u2019re There (And We\u2019 Only Just Begun)-LACMA": {
             "name": "Christina Quarles: Now We\u2019re There (And We\u2019 Only Just Begun)",
@@ -1505,8 +1505,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "6c7666f94fe965f94a9cbf07d1dfec8d"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "583f6f65e4a81f15b0b3497748c5a185"
         },
         "Andrew Thomas Huang: The Deer of Nine Colors-LACMA": {
             "name": "Andrew Thomas Huang: The Deer of Nine Colors",
@@ -1761,8 +1761,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:15",
-            "hash": "389dbb52b55bfe00ac242b325b755936"
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "4e09cfd172109c51234dc244029be35d"
         },
         "Expressionisms: Japan, Germany, China-LACMA": {
             "name": "Expressionisms: Japan, Germany, China",
@@ -2164,6 +2164,65 @@
             ],
             "last_updated": "2026-12-16 06:09:30",
             "hash": "6c9e49400f54cae0a0f3dd1321019c25"
+        },
+        "From Degas to Matisse: Works on Paper from the Janice and Henri Lazarof Collection-LACMA": {
+            "name": "From Degas to Matisse: Works on Paper from the Janice and Henri Lazarof Collection",
+            "venue": "LACMA",
+            "description": "From Degas to Matisse brings together works created in France and Germany during the first half of the 20th century, nearly all of them drawings and watercolors. Setting aside narrative, modernist artists turned to new forms and materials, expressive energy, and inner experience as ways of grappling with a rapidly changing world. These highlights from the Janice and Henri Lazarof Collection, on view in the Modern Art Galleries, trace that...",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "painting",
+                "drawing"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-12-17",
+                "end": "2027-05-16"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://lacma.org/art/exhibition/degas-matisse-works-paper-janice-and-henri-lazarof-collection",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www-images.lacma.org/s3fs-public/styles/grid_natural_1x/public/2026-12/19445_7ee51486a6a2727.jpg.webp?VersionId=vZ7wS5fZWJzRaF_yAehj_FF6bBuUvMfY&itok=k5D1TJgr",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "ff7c2b8f36538f8ff3d0c1b7acbc3aaa"
+        },
+        "The Color Woodcut in Germany and Austria-LACMA": {
+            "name": "The Color Woodcut in Germany and Austria",
+            "venue": "LACMA",
+            "description": "The color woodcut experienced a remarkable resurgence in the early 20th century. Drawing inspiration from Japanese prints and finding new outlets for expression in posters and illustrated magazines, artists revived the medium with fresh ambition. In Germany, Expressionists of the Br\u00fccke (Bridge) and Blaue Reiter (Blue Rider) groups embraced the woodcut\u2019s potential for abstraction. In Vienna and Munich, artists of the Secession and followers of Jugendstil (Youth Style) integrated it...",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "printmaking"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-12-17",
+                "end": "2027-05-16"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://lacma.org/art/exhibition/color-woodcut-germany-and-austria",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www-images.lacma.org/s3fs-public/styles/grid_natural_1x/public/2026-12/M82_288_219-20130403%20%281%29.jpg.webp?VersionId=BKNOUalvj3Gm_8IE7EccOh_1WOVHb2MS&itok=RhTeYxKK",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-19 17:16:13",
+            "hash": "3c7cd05984340e54a05eba9d1c384088"
         }
     },
     "The Broad": {
@@ -2193,8 +2252,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:29",
-            "hash": "953752c30e38973dfb1d3d0063113e69"
+            "last_updated": "2026-12-19 17:16:28",
+            "hash": "c26cbf802e06fc3ab2bfb8a5190c400a"
         },
         "Jeffrey Gibson: the space in which to place me-The Broad": {
             "name": "Jeffrey Gibson: the space in which to place me",
@@ -2224,8 +2283,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:28",
-            "hash": "9d7b40c33a9649dfa318244ad17f16d9"
+            "last_updated": "2026-12-19 17:16:25",
+            "hash": "d2d4fccab7b9eef85fc4b6e3181e9f1c"
         },
         "Mickalene Thomas: All About Love-The Broad": {
             "name": "Mickalene Thomas: All About Love",
@@ -2257,8 +2316,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:31",
-            "hash": "6a732e35e696d97d4467f44e0fa2e8b3"
+            "last_updated": "2026-12-19 17:16:30",
+            "hash": "b5e1a96ab817bd12010bf0d1348a2a19"
         },
         "Desire, Knowledge, and Hope (with Smog)-The Broad": {
             "name": "Desire, Knowledge, and Hope (with Smog)",
@@ -2290,8 +2349,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:32",
-            "hash": "0225e27dc62c5d6b29ae8d53240348a8"
+            "last_updated": "2026-12-19 17:16:31",
+            "hash": "72152488e83b88fe8bd15038ff5b2480"
         },
         "Keith Haring: Art Is for Everybody-The Broad": {
             "name": "Keith Haring: Art Is for Everybody",
@@ -2322,8 +2381,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:34",
-            "hash": "350d945f0b8dd786f43bf48f670dfd6d"
+            "last_updated": "2026-12-19 17:16:33",
+            "hash": "14346aaf9292884f01c9b421059ec1bf"
         },
         "William Kentridge: In Praise of Shadows-The Broad": {
             "name": "William Kentridge: In Praise of Shadows",
@@ -2357,8 +2416,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:35",
-            "hash": "0fc45f5b28d15b014a7a03d65ea7e8e4"
+            "last_updated": "2026-12-19 17:16:34",
+            "hash": "4521b37e17272ec5048166fc0ec12dab"
         },
         "Takashi Murakami: Stepping on the Tail of a Rainbow-The Broad": {
             "name": "Takashi Murakami: Stepping on the Tail of a Rainbow",
@@ -2389,8 +2448,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:37",
-            "hash": "49a7f66cd4d672803a879ea2dcb2f468"
+            "last_updated": "2026-12-19 17:16:36",
+            "hash": "2bfee8a74de4797db468dba5422a3031"
         },
         "This Is Not America's Flag-The Broad": {
             "name": "This Is Not America's Flag",
@@ -2419,8 +2478,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:38",
-            "hash": "d929c7d269b12dcc481bc0c498b8357c"
+            "last_updated": "2026-12-19 17:16:37",
+            "hash": "4570cdabbd24b33a3f97dbbcdaf63e25"
         },
         "Since Unveiling: Selected Acquisitions of a Decade-The Broad": {
             "name": "Since Unveiling: Selected Acquisitions of a Decade",
@@ -2852,10 +2911,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:22",
+            "last_updated": "2026-12-19 17:16:20",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "b434c1dd886c95ac84d170dcd2e554ee"
+            "hash": "fe766320ff42bb53d72a7af257847ea6"
         },
         "Yoko Ono: Music of the Mind-The Broad": {
             "name": "Yoko Ono: Music of the Mind",
@@ -2884,8 +2943,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:25",
-            "hash": "06f76563ae0451ef7d192956035e25c5"
+            "last_updated": "2026-12-19 17:16:23",
+            "hash": "486a34ada6d193f87693413b53548fa3"
         },
         "Fresh Collection Galleries-The Broad": {
             "name": "Fresh Collection Galleries",
@@ -2913,8 +2972,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:18",
-            "hash": "b0dfec7628d1ae8522aacca196723ffb"
+            "last_updated": "2026-12-19 17:16:16",
+            "hash": "ba46bc13c336b7b16e0b96b509b28af2"
         },
         "Featured Installation of Takashi Murakami-The Broad": {
             "name": "Featured Installation of Takashi Murakami",
@@ -2943,8 +3002,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:19",
-            "hash": "5eb94e5535faeb79f51b8539dcb9a716"
+            "last_updated": "2026-12-19 17:16:17",
+            "hash": "d60de8b0faf475aafe0621aa14a8a1a2"
         },
         "Featured Installation of Jean-Michel Basquiat-The Broad": {
             "name": "Featured Installation of Jean-Michel Basquiat",
@@ -2973,8 +3032,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:20",
-            "hash": "e0128ce1a1c0404e24216db0e45a7b91"
+            "last_updated": "2026-12-19 17:16:18",
+            "hash": "764201ded48d867355e58d9854e85ba5"
         },
         "Yoko Ono: Music of the Mind | Free Thursday-The Broad": {
             "name": "Yoko Ono: Music of the Mind | Free Thursday",
@@ -3031,8 +3090,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:17",
-            "hash": "b679a81bdb80734ddfdf07e8ed59c385"
+            "last_updated": "2026-12-19 17:16:14",
+            "hash": "fdaa13901661d1722098195cfd3adf83"
         },
         "Robert Therrien: This is a Story-The Broad": {
             "name": "Robert Therrien: This is a Story",
@@ -3062,8 +3121,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:27",
-            "hash": "04e80ba11f40a0c1191c83f7233db1e1"
+            "last_updated": "2026-12-19 17:16:24",
+            "hash": "121a9723c52b52fcfb28636a696230d6"
         },
         "Yoko Ono: Music of the Mind\u2014Early Access-The Broad": {
             "name": "Yoko Ono: Music of the Mind\u2014Early Access",
@@ -3100,12 +3159,12 @@
             "description": "On December 19, 2026, The Broad will open a new ground-floor gallery in space that previously held art storage, bringing more of its collection into public view ahead of its 2028 expansion. The gallery debuts with On View, a free exhibition of photography from the Broad collection. Marking the 200th anniversary of the first photograph, On View brings together significant works by artists Gregory Crewdson, Andreas Gursky, Sharon Lockhart, Paul Pfeiffer, Thomas Struth, and Jeff Wall. Organized by Ed Schad, Curator and Publications Manager at The Broad, the exhibition centers on spectatorship, being viewed and being seen, exploring how images are constructed and what truths they offer about the world around us.The new gallery is...",
             "tags": [
                 "exhibition",
-                "future",
+                "current",
                 "museum",
                 "photography",
                 "free"
             ],
-            "phase": "future",
+            "phase": "current",
             "dates": {
                 "start": "2026-12-19",
                 "end": "2027-04-04"
@@ -3121,8 +3180,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:23",
-            "hash": "2c9678b4bf98068949e6039f75405852"
+            "last_updated": "2026-12-19 17:16:19",
+            "hash": "6bc27749cca3772d54be739ccca866e1"
         },
         "Art of Manga-The Broad": {
             "name": "Art of Manga",
@@ -3152,8 +3211,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:24",
-            "hash": "f0d389dfe33aa9b359dfaeef57f4ec3b"
+            "last_updated": "2026-12-19 17:16:21",
+            "hash": "c52705d2be4b31267aee722d3bc8075d"
         }
     },
     "Getty": {
@@ -3183,8 +3242,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:49",
-            "hash": "b30397c34aef3853b3e0fe39ca7bc2c8"
+            "last_updated": "2026-12-19 17:16:46",
+            "hash": "1ca7b5146bdb066d64e7130d5533fbd6"
         },
         "Odilon Redon: Otherworldly Visions-Getty": {
             "name": "Odilon Redon: Otherworldly Visions",
@@ -3417,8 +3476,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:46",
-            "hash": "13bdd8d885c0bb716230fe65364a9297"
+            "last_updated": "2026-12-19 17:16:44",
+            "hash": "e6545e1a4ade5ea070b40de2416a44cf"
         },
         "Instante/revelaci\u00f3n: Moments in Mexican Photography-Getty": {
             "name": "Instante/revelaci\u00f3n: Moments in Mexican Photography",
@@ -3447,8 +3506,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:47",
-            "hash": "bc4f0e1cabb97c7a4707f238b988cd8e"
+            "last_updated": "2026-12-19 17:16:45",
+            "hash": "115e371a3285608dad0c56341e84481e"
         },
         "Joshua Reynolds's Portrait of Mai and 18th\u2011Century Portraiture-Getty": {
             "name": "Joshua Reynolds's Portrait of Mai and 18th\u2011Century Portraiture",
@@ -3476,8 +3535,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:45",
-            "hash": "cbc36b90058fdf3e270325f40d3e40bc"
+            "last_updated": "2026-12-19 17:16:43",
+            "hash": "1e2d8ce926fbd8cb68e3f4c419acc971"
         },
         "The Holy Family at Home-Getty": {
             "name": "The Holy Family at Home",
@@ -3506,8 +3565,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:44",
-            "hash": "d3157aee0905e4da54b6bda70b09b5e3"
+            "last_updated": "2026-12-19 17:16:42",
+            "hash": "16e7c945185a368f5cf944e23f034b6e"
         },
         "Reggie Burrows Hodges: A Theater of Passions-Getty": {
             "name": "Reggie Burrows Hodges: A Theater of Passions",
@@ -3536,8 +3595,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:42",
-            "hash": "1114b24fcdf9c6b95134db3721f1b8c4"
+            "last_updated": "2026-12-19 17:16:40",
+            "hash": "4e4e26c1c60327721182b64591b367e3"
         },
         "A Light in the Dark: Joseph Wright of Derby-Getty": {
             "name": "A Light in the Dark: Joseph Wright of Derby",
@@ -3566,8 +3625,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:41",
-            "hash": "e5b47fc36aec41c8f921e11088fa451d"
+            "last_updated": "2026-12-19 17:16:39",
+            "hash": "8dc660c2443f2617ca4ed93565f10b64"
         },
         "Paul R. Williams-Getty": {
             "name": "Paul R. Williams",
@@ -3595,8 +3654,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:39",
-            "hash": "16a0d296b4ca535d9b0a0dab592a9218"
+            "last_updated": "2026-12-19 17:16:38",
+            "hash": "3a926cbca28bfea0d0b7adb348ed3e88"
         },
         "Ancient Queenship: Art, Power, and Presence-Getty": {
             "name": "Ancient Queenship: Art, Power, and Presence",
@@ -3624,8 +3683,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:50",
-            "hash": "c9d5cf5ae1175a0949ae480e18cdb1d1"
+            "last_updated": "2026-12-19 17:16:47",
+            "hash": "51565ea6bd60e3806fedaf3984cadd89"
         },
         "Highlights of the Getty's Collection-Getty": {
             "name": "Highlights of the Getty's Collection",
@@ -3655,8 +3714,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:51",
-            "hash": "cf1f91110501e45d866af0350e8a9e5b"
+            "last_updated": "2026-12-19 17:16:49",
+            "hash": "cc56539a2627974e615b40ef6df610d3"
         }
     },
     "Hammer Museum": {
@@ -3686,8 +3745,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "5177dd2594454ad03ddaf772ef4d1289"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "bbdc3d81f6eb679ae707c9f6b64dda2a"
         },
         "Five Centuries of Works on Paper: The Grunwald Center at 70, Part II-Hammer Museum": {
             "name": "Five Centuries of Works on Paper: The Grunwald Center at 70, Part II",
@@ -3715,8 +3774,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "62eb8c22404cd297d1b60105118cea6a"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "7d86c6401e26c8682ed0e0f05a0a4045"
         },
         "Arthur Jafa: The White Album-Hammer Museum": {
             "name": "Arthur Jafa: The White Album",
@@ -3744,8 +3803,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "ff65dd6affba215b4f4550a47325f913"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "0807ebced43f1a6ddc4e5880407023fd"
         },
         "Hammer Projects: Mike Cloud-Hammer Museum": {
             "name": "Hammer Projects: Mike Cloud",
@@ -3773,10 +3832,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:52",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "b361667dc9805862f0a66db037e72a5e"
+            "hash": "2a697c71bbc5df2955b8da6960496f55"
         },
         "Huguette Caland: A Life in a Few Lines-Hammer Museum": {
             "name": "Huguette Caland: A Life in a Few Lines",
@@ -3804,10 +3863,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:51",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "8d541c518c66cfb8964b04b6dad83224"
+            "hash": "55cf74b702f096e3488555843f849fca"
         },
         "Hammer Projects: G\u00ea Viana-Hammer Museum": {
             "name": "Hammer Projects: G\u00ea Viana",
@@ -3836,10 +3895,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:51",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "eb9cce18d6ade6b69ee6698f48142122"
+            "hash": "a8a1bc523a9acc18988a88c9792f9209"
         },
         "Hammer Projects: Vibeke Mascini-Hammer Museum": {
             "name": "Hammer Projects: Vibeke Mascini",
@@ -3867,10 +3926,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:52",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "d5dfd483d19d4f13d1bbbb870499ac87"
+            "hash": "73a8e2ab8bb4b6e7de7c79d84ae5d9a8"
         },
         "Felipe Baeza: Anima-Hammer Museum": {
             "name": "Felipe Baeza: Anima",
@@ -3899,10 +3958,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:51",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "94ff4dd0dfb83adfbbd2f77ef487afe6"
+            "hash": "8926ee57881e20892f147bc139f74fb6"
         },
         "Mavis Pusey: Mobile Images-Hammer Museum": {
             "name": "Mavis Pusey: Mobile Images",
@@ -3933,10 +3992,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:51",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "c6206fd71b7f7f883fe0e2fd7489465d"
+            "hash": "f74d9cd9570d6b3d28c4819703f0ef8b"
         },
         "Several Eternities in a Day: Form in the Age of Living Materials-Hammer Museum": {
             "name": "Several Eternities in a Day: Form in the Age of Living Materials",
@@ -3960,8 +4019,8 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "e0513215c78a23fd779a26eccb87b80a"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "03b3fc6edf11f4063d809de9ec2cda1b"
         },
         "Five Centuries of Works on Paper: The Grunwald Center at 70-Hammer Museum": {
             "name": "Five Centuries of Works on Paper: The Grunwald Center at 70",
@@ -3989,8 +4048,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "52b57c1875e0056d27de5a5efbd3684e"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "fa24ccdcf941f5bd23a57d1d6965faef"
         },
         "Alake Shilling: Buggy Bear Crashes Made in L.A.-Hammer Museum": {
             "name": "Alake Shilling: Buggy Bear Crashes Made in L.A.",
@@ -4018,8 +4077,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "73b31430373f8b9917ddccd0a1ea8516"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "917606d6528286e7f67bf17708353730"
         },
         "Made in L.A. 2025-Hammer Museum": {
             "name": "Made in L.A. 2025",
@@ -4047,8 +4106,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "cad4049bd1dc7b7be30e8f34b3a5aa25"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "cd1e2f07457f998f648b85d7a00b8bf8"
         },
         "Rising Sun, Falling Rain: Japanese Woodblock Prints from the Grunwald Center for the Graphic Arts-Hammer Museum": {
             "name": "Rising Sun, Falling Rain: Japanese Woodblock Prints from the Grunwald Center for the Graphic Arts",
@@ -4077,8 +4136,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "a5be0a5a2a72de5ad87fdab15e103ee6"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "ab2656a469d80f9c9a4493517d67b62e"
         },
         "Lawrence Lek: NOX High-Rise-Hammer Museum": {
             "name": "Lawrence Lek: NOX High-Rise",
@@ -4106,8 +4165,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "b65decf66731cabee949bfd7388fbf77"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "a31e36a48b0d97bbf422189de1adfae0"
         },
         "Hammer Projects: Renata Petersen-Hammer Museum": {
             "name": "Hammer Projects: Renata Petersen",
@@ -4135,8 +4194,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "8412604a71b2732679ff8b49f8628f62"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "034d16d997be13881723a2bc4f087a20"
         },
         "Hammer Projects: Lap-See Lam-Hammer Museum": {
             "name": "Hammer Projects: Lap-See Lam",
@@ -4253,10 +4312,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:52",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "887d8dcdb042330c7bdbda84a3e3f1c5"
+            "hash": "83e571d8e9f0049066e520c69570b904"
         },
         "Michelle Stuart: The Memory of Paper-Hammer Museum": {
             "name": "Michelle Stuart: The Memory of Paper",
@@ -4285,10 +4344,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:52",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "655fa21f3eb3a1fdcece54178adf503f"
+            "hash": "f9dc51d34793e885d4ecf0f555cff61b"
         },
         "Hammer Projects: Inga Somdyala-Hammer Museum": {
             "name": "Hammer Projects: Inga Somdyala",
@@ -4318,10 +4377,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:52",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "13e685acab5213f6b9b578b631f8a4d3"
+            "hash": "b234416b19db128cbdcdd35f5953e828"
         },
         "Hammer Projects: Oriol Vilanova-Hammer Museum": {
             "name": "Hammer Projects: Oriol Vilanova",
@@ -4349,10 +4408,41 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:52",
+            "last_updated": "2026-12-19 17:17:14",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "b231a479b686badd88776938c81f6c0f"
+            "hash": "c3adcffcf82fc5b0eb8b84f5da898780"
+        },
+        "Echoes: Selections from the Hammer Contemporary Collection-Hammer Museum": {
+            "name": "Echoes: Selections from the Hammer Contemporary Collection",
+            "venue": "Hammer Museum",
+            "description": "This exhibition explores the dynamic relationship between original and copy, examining how artists transform everyday objects, collective experiences, and art historical references through acts of reproduction and reinvention. Featured works are drawn from the Hammer Contemporary Collection, including recent acquisitions and works never before shown at the museum.",
+            "tags": [
+                "exhibition",
+                "future",
+                "museum",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-02-20",
+                "end": "2027-09-19"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://hammer.ucla.edu/exhibitions/2027/echoes-selections-hammer-contemporary-collection",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://hammer.ucla.edu/sites/default/files/styles/content_block_default/public/2026-12/2016.13.jpg?h=28332c27&itok=ZMaTtDfl",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "33e27f7543882c7c94c2b05883315a03",
+            "description_checked": "2026-12-19",
+            "description_source": "page"
         }
     },
     "MOCA": {
@@ -4383,8 +4473,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "edf4ba21b3d06d8b8fa46ed1cf0307d1"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "a7f3b046640f8fe76bd083fcc5ed148d"
         },
         "In These Times: Recent Acquisitions at MOCA-MOCA": {
             "name": "In These Times: Recent Acquisitions at MOCA",
@@ -4413,8 +4503,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "adcc884eac359c734f620099889d9f3a"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "0ae2725f5ed7a2c08a5dfddde5062882"
         },
         "Alexander Ap\u00f3stol Regime: Dramatis Personae-MOCA": {
             "name": "Alexander Ap\u00f3stol Regime: Dramatis Personae",
@@ -4445,8 +4535,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "b8474ac3c067be2150c9de3294fd0379"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "2c06da58a54cbab6b14a74e8985cc841"
         },
         "The Expanding Field: MOCA's Collection from the 1940s to 1970s-MOCA": {
             "name": "The Expanding Field: MOCA's Collection from the 1940s to 1970s",
@@ -4476,8 +4566,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "2fe4ea4a12ac92db28e54ce7b3f62564"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "9ec8f5c5445d981e539a5f7d8f5af347"
         },
         "MOCA Focus: Diane Severin Nguyen WAR SONGS-MOCA": {
             "name": "MOCA Focus: Diane Severin Nguyen WAR SONGS",
@@ -4509,8 +4599,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "45c0ec0c7091b0b3ceed6ed40bb5b67e"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "a5ee187e9b4a419833a56663f73331a4"
         },
         "Haegue Yang: Star-Crossed Rendezvous-MOCA": {
             "name": "Haegue Yang: Star-Crossed Rendezvous",
@@ -4539,8 +4629,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "dcf2775571caab5086b8d3f757a85db2"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "5a57b1132bf855973af176e2fe7a211c"
         },
         "Michael Asher-MOCA": {
             "name": "Michael Asher",
@@ -4569,8 +4659,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "e20444f271e88450323b5dcebb680a6a"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "19c58dbf98f75f7473c01bca13a25e1f"
         },
         "Good on Paper: Works from the Gene J. and Betye M. Burton Acquisitions Endowment-MOCA": {
             "name": "Good on Paper: Works from the Gene J. and Betye M. Burton Acquisitions Endowment",
@@ -4598,8 +4688,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "89a37c0d5dffdb558d60c52b545d7b75"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "caf7de1dfcee5d6dcb23bee14b813f98"
         },
         "Gifts of Michael Asher-MOCA": {
             "name": "Gifts of Michael Asher",
@@ -4627,8 +4717,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "a86f4755d6d8ad93bc4927f2bdac78d5"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "2175393067039a58b2fdab9d0eed80f4"
         },
         "MONUMENTS-MOCA": {
             "name": "MONUMENTS",
@@ -4657,8 +4747,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "2657eee325ee9f416eacc9e04cbd5ef0"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "54f0c4a82f29032198478bb89385e541"
         },
         "MOCA Focus: Takako Yamaguchi-MOCA": {
             "name": "MOCA Focus: Takako Yamaguchi",
@@ -4687,8 +4777,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "01bda8f6d5e08d3c5bb9aea8e2748e0a"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "73fd438cc8033143ecfff091856e3c85"
         },
         "Fictions of Display-MOCA": {
             "name": "Fictions of Display",
@@ -4721,8 +4811,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "fe337b30de086099d7f0c83516fefda4"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "d12a7938317afb74df53d25f79340b33"
         },
         "Diary of Flowers: Artists and their Worlds-MOCA": {
             "name": "Diary of Flowers: Artists and their Worlds",
@@ -4750,8 +4840,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "f7a697ed22484b54dacdae09b41b912b"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "482ab62700900dd268bc8f2d2e414780"
         },
         "Wael Shawky: Drama 1882-MOCA": {
             "name": "Wael Shawky: Drama 1882",
@@ -4782,8 +4872,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "72cc42eeaf38099c6fe58fb5fed11bbb"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "1783f56e80356dd5285ae0947c3f2148"
         },
         "Ordinary People: Photorealism and the Work of Art since 1968-MOCA": {
             "name": "Ordinary People: Photorealism and the Work of Art since 1968",
@@ -4814,8 +4904,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "e3c829008dc3470a1ea394fdf99012fb"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "a37350366f052f9728391d6c4821a77e"
         },
         "MOCA Focus: Ana Segovia-MOCA": {
             "name": "MOCA Focus: Ana Segovia",
@@ -4846,8 +4936,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "60ed3aafdd0d5b38a0579db82aa099eb"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "80ba376e3518d47cd7fcc76571699388"
         },
         "Olafur Eliasson: OPEN-MOCA": {
             "name": "Olafur Eliasson: OPEN",
@@ -4875,8 +4965,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "bb158bfcefcbf50e5910ae6bd151e0aa"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "e81ecbd6db43a983e63aec329637d4d8"
         },
         "Josh Kline: Climate Change-MOCA": {
             "name": "Josh Kline: Climate Change",
@@ -4907,8 +4997,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
-            "hash": "ef31e2c3a51550fed5cb469716a0bf77"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "cfc1ec8b3e4b3125d0113bba8c7943d5"
         },
         "Reverberations-MOCA": {
             "name": "Reverberations",
@@ -4967,8 +5057,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "a9d0db30345136e2e9f78077fe6ac4d6"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "44b8b08512b5988a432685320a40f579"
         },
         "Cecilia Vicu\u00f1a The Dream of Water: Quipu of Encounters Maricunga-MOCA": {
             "name": "Cecilia Vicu\u00f1a The Dream of Water: Quipu of Encounters Maricunga",
@@ -4999,8 +5089,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:53",
-            "hash": "05e44f2708c935c01bbf050c28c0116b"
+            "last_updated": "2026-12-19 17:17:15",
+            "hash": "3e57808a878985d368287adace8ddb9a"
         }
     },
     "Hauser & Wirth DTLA": {
@@ -5130,9 +5220,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
+            "last_updated": "2026-12-19 17:17:14",
             "description_proxy_checked": "2026-11-14",
-            "hash": "76ed648b47bbc04604c0b6de89a9c5c2"
+            "hash": "487a97dc4d549b9bea2130a440e51879"
         },
         "Takers | Makers: Photographic Practice in California, 1945\u20131980-Norton Simon Museum": {
             "name": "Takers | Makers: Photographic Practice in California, 1945\u20131980",
@@ -5160,10 +5250,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-15 10:20:19",
+            "last_updated": "2026-12-19 17:17:05",
             "description_source": "page",
             "description_proxy_checked": "2026-12-12",
-            "hash": "94710d9b0fefba09b6aa1a233a3e4bdc"
+            "hash": "34dd51c45ebc55335c4e8ac1125d3f58"
         },
         "Raphael 2020-Norton Simon Museum": {
             "name": "Raphael 2020",
@@ -5190,8 +5280,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "08f0c1eabf0e313f87264d9fa9d4a544"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "d0277d96d28ac64969a8fb18d2a39293"
         },
         "Unseen Picasso-Norton Simon Museum": {
             "name": "Unseen Picasso",
@@ -5219,8 +5309,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "81f209f2074c6cc89ec1cf06dca98793"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "30aad08438a784d11f4c18543fd4cbcd"
         },
         "The Expressive Body: Memory, Devotion, Desire (1400\u20131750)-Norton Simon Museum": {
             "name": "The Expressive Body: Memory, Devotion, Desire (1400\u20131750)",
@@ -5247,8 +5337,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "63a714cc611513c5ba152ee78e63398d"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "9bfe94b17d16242b03721456f75ed78e"
         },
         "Manet\u2019s Philosophers from the Art Institute of Chicago-Norton Simon Museum": {
             "name": "Manet\u2019s Philosophers from the Art Institute of Chicago",
@@ -5276,8 +5366,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "0679d2205704338bcfa0a3761bd896ce"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "3263e85bd8a54ee91b6fb549dd26c030"
         },
         "Richard Hunt: Details-Norton Simon Museum": {
             "name": "Richard Hunt: Details",
@@ -5306,8 +5396,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "56865836fd289fd9d2f3420b97654fb8"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "a3838f088c21d95f3bd459cdbda5af84"
         },
         "Alternate Realities: Altoon, Diebenkorn, Lobdell, Woelffer-Norton Simon Museum": {
             "name": "Alternate Realities: Altoon, Diebenkorn, Lobdell, Woelffer",
@@ -5334,8 +5424,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "0f7b151559350a271545014b5c60601d"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "fe3bd37885b1773d68ac1a37f265eabb"
         },
         "Modernism in Miniature-Norton Simon Museum": {
             "name": "Modernism in Miniature",
@@ -5362,8 +5452,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "fa21f3206dabb4a5489c2dd29210a6a9"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "25455ca2ae43405a7b3d18e62ddb0a1d"
         },
         "Ink, Paper, Stone: Six Women Artists and the Language of Lithography-Norton Simon Museum": {
             "name": "Ink, Paper, Stone: Six Women Artists and the Language of Lithography",
@@ -5391,8 +5481,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "f455c5a4d19ef9cb4b3135d36f7edfc6"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "da308cdd947dddaa991988ab69e2429e"
         },
         "Picasso Ingres: Face to Face-Norton Simon Museum": {
             "name": "Picasso Ingres: Face to Face",
@@ -5420,8 +5510,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "bebc5b444cf5bf959b40582435fc2048"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "cd118a0f72d6ce2c6afad3464e71b157"
         },
         "Saint Sebastian: Anatomy of a Sculpture-Norton Simon Museum": {
             "name": "Saint Sebastian: Anatomy of a Sculpture",
@@ -5449,8 +5539,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "e9caac6ed934f6f71655f913b7dbbd29"
+            "last_updated": "2026-12-19 17:17:13",
+            "hash": "febffff36d3ffd93f3baa78f51f3b51d"
         },
         "All Consuming: Art and the Essence of Food-Norton Simon Museum": {
             "name": "All Consuming: Art and the Essence of Food",
@@ -5477,8 +5567,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "5267a0a0eeef2d16a0fd227000defa24"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "f5feaf8b1882b2b1ccd01dda510f1ca2"
         },
         "Word as Image-Norton Simon Museum": {
             "name": "Word as Image",
@@ -5505,8 +5595,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "1bb2a331fd41441ef35743c8938fe15d"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "3df66e219ca0b7d1efaac627e8359d5e"
         },
         "Benevolent Beings: Buddhas and Bodhisattvas from South and Southeast Asia-Norton Simon Museum": {
             "name": "Benevolent Beings: Buddhas and Bodhisattvas from South and Southeast Asia",
@@ -5533,8 +5623,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "5f4cf2b90989e794bb93c0d48f72a398"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "25bd8024c099afd82d1d4f890f150281"
         },
         "I Saw It: Francisco de Goya, Printmaker-Norton Simon Museum": {
             "name": "I Saw It: Francisco de Goya, Printmaker",
@@ -5562,8 +5652,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "b4cb60123d40749df0891b971c9f56ed"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "d1ebd4dc147d467133a3bbe1fde96849"
         },
         "I Saw It: Modern Artists Respond to Goya-Norton Simon Museum": {
             "name": "I Saw It: Modern Artists Respond to Goya",
@@ -5591,8 +5681,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "f6b632734b350ca9a4045c4d293c1d23"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "65d6f3719a8e542aaa3e85dd5d5c0ca0"
         },
         "Plugged In: Art and Electric Light-Norton Simon Museum": {
             "name": "Plugged In: Art and Electric Light",
@@ -5619,8 +5709,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "b1f1c858bee444c6e02ad95557483e2a"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "222f81c5b1449c8c45791c6d7423c31d"
         },
         "Look Alive! A Still Life Comparison-Norton Simon Museum": {
             "name": "Look Alive! A Still Life Comparison",
@@ -5648,8 +5738,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "19b1f2206dfe4b43d70c73d4b4ccf214"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "e00c239fdea2bdbc73cf48a26f10fd91"
         },
         "Mariana: Vel\u00e1zquez\u2019s Portrait of a Queen from the Museo Nacional del Prado-Norton Simon Museum": {
             "name": "Mariana: Vel\u00e1zquez\u2019s Portrait of a Queen from the Museo Nacional del Prado",
@@ -5676,8 +5766,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "88cc7b6c31381797c2e53b0a5cbefc93"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "22d710e1793cbc89f2795eecb545a306"
         },
         "Retrospect: 50 Years at the Norton Simon Museum-Norton Simon Museum": {
             "name": "Retrospect: 50 Years at the Norton Simon Museum",
@@ -5704,8 +5794,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "914052cee6f3822a5688c75ae6249fe5"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "fd0be5f25afe92a82db6106ad6591495"
         },
         "Gold: Enduring Power, Sacred Craft-Norton Simon Museum": {
             "name": "Gold: Enduring Power, Sacred Craft",
@@ -5732,8 +5822,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "3e8545b390203dab5fd4a22d0236effe"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "3d63bac5b36f323b11f1756ff0a1f0da"
         },
         "Dear Little Friend: Impressions of Galka Scheyer-Norton Simon Museum": {
             "name": "Dear Little Friend: Impressions of Galka Scheyer",
@@ -5760,8 +5850,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "c76906959af8103712097022c192ff99"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "79733b7cbd77e6b106c3508ab85e4457"
         },
         "The Art of Kandy: Sri Lanka\u2019s Last Kingdom-Norton Simon Museum": {
             "name": "The Art of Kandy: Sri Lanka\u2019s Last Kingdom",
@@ -5788,8 +5878,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-11 06:07:54",
-            "hash": "962ded94e6b220a3ef32bf44aec3fd50"
+            "last_updated": "2026-12-19 17:17:14",
+            "hash": "f326a605f7e78b5cc211eccec92fa09b"
         },
         "Second Nature: Interpreting Landscape-Norton Simon Museum": {
             "name": "Second Nature: Interpreting Landscape",
@@ -5818,10 +5908,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-15 10:20:19",
+            "last_updated": "2026-12-19 17:17:05",
             "description_source": "page",
             "description_proxy_checked": "2026-11-14",
-            "hash": "8bcb9a2afe803a40784f8f5c1cabe0f7"
+            "hash": "6bcaa4346bebad6309dd65bf464168de"
         },
         "Rembrandt\u2019s Spring: A Portrait of Saskia from the National Gallery, London-Norton Simon Museum": {
             "name": "Rembrandt\u2019s Spring: A Portrait of Saskia from the National Gallery, London",
@@ -5850,10 +5940,41 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-15 10:20:19",
+            "last_updated": "2026-12-19 17:17:05",
             "description_source": "page",
             "description_proxy_checked": "2026-11-14",
-            "hash": "23225986c3732221459e6de4cd5c5d2a"
+            "hash": "4631a148bd52ed5daf848abe4da1b7be"
+        },
+        "Taking a Hint: Helen Frankenthaler &  the Norton Simon Collections-Norton Simon Museum": {
+            "name": "Taking a Hint: Helen Frankenthaler &  the Norton Simon Collections",
+            "venue": "Norton Simon Museum",
+            "description": "The American Abstract Expressionist artist Helen Frankenthaler was a long-standing friend and colleague of Norton Simon\u2014advising him on acquisitions and introducing him to art dealers\u2014and his collection, in turn, served as inspiration for her paintings.",
+            "tags": [
+                "exhibition",
+                "future",
+                "museum",
+                "painting"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-09-24",
+                "end": "2028-01-10"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.nortonsimon.org/exhibitions/2020-2029/taking-a-hint-helen-frankenthaler-and-the-norton-simon-collections",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://www.nortonsimon.org/assets/Exhibition/Images/Hint_from_Bassano_500x300__ScaleWidthWzQwMF0.jpg",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-19 17:17:05",
+            "hash": "bf3e52641f1d58c3910bdd8931314bab",
+            "description_proxy_checked": "2026-12-19",
+            "description_source": "page"
         }
     },
     "Huntington": {
@@ -6400,10 +6521,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
+            "last_updated": "2026-12-19 17:17:16",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "e781bd0da18bd2ae33b4e20a892ea6db"
+            "hash": "dabd74c059e951b81aa08db8c1e9d9d1"
         },
         "The 1960s\u2014A Generation on Fire: Judy Baca's Great Wall of Los Angeles-Skirball Cultural Center": {
             "name": "The 1960s\u2014A Generation on Fire: Judy Baca's Great Wall of Los Angeles",
@@ -6430,9 +6551,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
+            "last_updated": "2026-12-19 17:17:16",
             "description_checked": "2026-12-11",
-            "hash": "18872b733953a8c08c159cc68d3a2e23"
+            "hash": "433805c095bdde765bc5a21b588cd4b0"
         },
         "Jenny Yurshansky: What We Carry-Skirball Cultural Center": {
             "name": "Jenny Yurshansky: What We Carry",
@@ -6459,10 +6580,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
+            "last_updated": "2026-12-19 17:17:16",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "0b9cec0267e078724b9229749e9443ff"
+            "hash": "d1d0575ac5e8563db9aac51bb419fa04"
         },
         "Patrisse Cullors: Wishes Made Material-Skirball Cultural Center": {
             "name": "Patrisse Cullors: Wishes Made Material",
@@ -6489,10 +6610,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
+            "last_updated": "2026-12-19 17:17:16",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "6045d83807f10ab9bed28e887604e782"
+            "hash": "fd5e95baf623902f071878621293c93b"
         },
         "Common Ground-Skirball Cultural Center": {
             "name": "Common Ground",
@@ -6520,10 +6641,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:54",
+            "last_updated": "2026-12-19 17:17:16",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "ba3e205c816e74f7f8f1c44849da1d55"
+            "hash": "be6dc2a7bdcbdc41f84c1069fdb9db54"
         }
     },
     "USC Fisher Museum of Art": {
@@ -6715,10 +6836,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:55",
+            "last_updated": "2026-12-19 17:17:22",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "0d5d193cbe0f8b986ce26bf6fb84a779"
+            "hash": "6d30b434bf2feaa0b2d0e866abdee79a"
         },
         "francis and anthony almend\u00e1rez: navigating the archives within, vol. 2-Vincent Price Art Museum": {
             "name": "francis and anthony almend\u00e1rez: navigating the archives within, vol. 2",
@@ -6749,10 +6870,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:55",
+            "last_updated": "2026-12-19 17:17:22",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "f322412e7f424ec9ae9a802f34dd4141"
+            "hash": "f151281311b49cfd7415d8286fdae912"
         },
         "California Collectives: Asian American moderns, 1924-1965-Vincent Price Art Museum": {
             "name": "California Collectives: Asian American moderns, 1924-1965",
@@ -6785,10 +6906,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:55",
+            "last_updated": "2026-12-19 17:17:22",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "1a69829033198918b5e3012cbcdb9e63"
+            "hash": "9f8f81ada445e5de8e695c80d7c21e0e"
         },
         "New Voices: The 2027 District Wide Student Art Biennial-Vincent Price Art Museum": {
             "name": "New Voices: The 2027 District Wide Student Art Biennial",
@@ -6816,10 +6937,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:55",
+            "last_updated": "2026-12-19 17:17:22",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "6e98e85fa2b53b93a31e9775a0628ffb"
+            "hash": "5a86b8897741c356b4c036821bae4408"
         }
     },
     "Armory Center for the Arts": {
@@ -6850,7 +6971,7 @@
                 }
             ],
             "last_updated": "2026-12-17 18:07:29",
-            "description_checked": "2026-12-18",
+            "description_checked": "2026-12-19",
             "hash": "caab3fe5902aef52479d89543b96660e"
         },
         "NOMAD: Dominique Moody and the Assemblage of Home-Armory Center for the Arts": {
@@ -6880,7 +7001,7 @@
                 }
             ],
             "last_updated": "2026-12-17 18:07:30",
-            "description_checked": "2026-12-18",
+            "description_checked": "2026-12-19",
             "hash": "b228287da8be04e2c3f01a026700ba5c"
         }
     },
@@ -6910,9 +7031,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:57",
+            "last_updated": "2026-12-19 17:17:22",
             "description_checked": "2026-12-11",
-            "hash": "d25638318ad31c4853d9693e31879fad"
+            "hash": "4c65008ccf41bca5ca3dce7078213d08"
         }
     },
     "18th Street Arts Center": {
@@ -7108,11 +7229,11 @@
             "description": "In the sequel to Red Night, a group of monsters summons the Smile to displace and eliminate the inhabitants of a suburban h ome. Once they take over the house, the group meets their own violent end at the hands of the seemingly indestructible Smile. One of the victims escapes and the Smile is lured into a supernatural forest.",
             "tags": [
                 "exhibition",
-                "current",
                 "gallery",
-                "free"
+                "free",
+                "past"
             ],
-            "phase": "current",
+            "phase": "past",
             "dates": {
                 "start": "2026-11-13",
                 "end": "2026-12-18"
@@ -7473,10 +7594,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "259d293011fbdf31d77c952df1681f79"
+            "hash": "0f79194b0da486da19c740836880fb3b"
         },
         "Between Two Empires: Argentina in the Cold War Pendulum (1945\u20131989)-Wende Museum": {
             "name": "Between Two Empires: Argentina in the Cold War Pendulum (1945\u20131989)",
@@ -7505,10 +7626,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "4793ea06eed468a61614c882a094f715"
+            "hash": "80f67542dd4fbb43184b5c916ae857c3"
         },
         "Competing Cosmologies: Interpreting the Sky-Wende Museum": {
             "name": "Competing Cosmologies: Interpreting the Sky",
@@ -7536,10 +7657,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "90d37528398411d7a4f73a2caf005bc1"
+            "hash": "c0ddbf686aa53920418d2dcc84f4983d"
         }
     },
     "Craft Contemporary": {
@@ -7570,11 +7691,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:02",
+            "last_updated": "2026-12-19 17:17:33",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "3d89555a47669820003280db8c8c82ad"
+            "hash": "b5afda26036fe8ae57349cc4b1cb2195"
         },
         "Embers of Generational Memory-Craft Contemporary": {
             "name": "Embers of Generational Memory",
@@ -7601,11 +7722,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:02",
+            "last_updated": "2026-12-19 17:17:33",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "59c71f9a950c3c8d4aef9f278c703dc6"
+            "hash": "cbb6ecdd61293d7be77870b57bf8374d"
         },
         "Maker-in-Residence: Meztli Projects-Craft Contemporary": {
             "name": "Maker-in-Residence: Meztli Projects",
@@ -7633,11 +7754,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:02",
+            "last_updated": "2026-12-19 17:17:33",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "476755ac177ee4e59f4cd63298b10c99"
+            "hash": "dbabcf18c00202b7b3c062b7acb83e18"
         },
         "B\u2019atz\u2019: Legacy in Guatemalan Textiles & Contemporary Art-Craft Contemporary": {
             "name": "B\u2019atz\u2019: Legacy in Guatemalan Textiles & Contemporary Art",
@@ -7665,11 +7786,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
+            "last_updated": "2026-12-19 17:17:33",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "605ec6960fe31183871598690723abaf"
+            "hash": "20a6819db1cc0b6992c9f351f386926f"
         }
     },
     "California African American Museum": {
@@ -7700,8 +7821,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
-            "hash": "da6007245b80392d4d175a5ad58e2047"
+            "last_updated": "2026-12-19 17:17:34",
+            "hash": "ad711e455a91fa5befc761b2180bdfb7"
         },
         "Free and Queer: Black Californian Roots of Gay Liberation-California African American Museum": {
             "name": "Free and Queer: Black Californian Roots of Gay Liberation",
@@ -7730,8 +7851,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
-            "hash": "7ff2b7558b9bbab634249fa608ee445d"
+            "last_updated": "2026-12-19 17:17:34",
+            "hash": "438fc9095376cda7428aa1d8f471c827"
         },
         "Reggie Burrows Hodges: A Theater of Miracles-California African American Museum": {
             "name": "Reggie Burrows Hodges: A Theater of Miracles",
@@ -7760,8 +7881,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
-            "hash": "91b1828c4214991253b316d62cf2b25d"
+            "last_updated": "2026-12-19 17:17:34",
+            "hash": "aca87d54c6e64ab8be18f5b4f6905ed3"
         },
         "Sinners: Sounds That Summon-California African American Museum": {
             "name": "Sinners: Sounds That Summon",
@@ -7789,8 +7910,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
-            "hash": "66fa78de7d0c9c3d5c9e08537ceb22bc"
+            "last_updated": "2026-12-19 17:17:34",
+            "hash": "ef7e9a347c3a7e317d2db9ec25cd4544"
         },
         "Fred Wilson: Reflections-California African American Museum": {
             "name": "Fred Wilson: Reflections",
@@ -7822,8 +7943,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
-            "hash": "ab58852a4884272c62bb7a52d7fd5b05"
+            "last_updated": "2026-12-19 17:17:34",
+            "hash": "4252b7d671da23ddc29326380c13268d"
         },
         "Jamea Richmond-Edwards: Another World and Yet the Same-California African American Museum": {
             "name": "Jamea Richmond-Edwards: Another World and Yet the Same",
@@ -7852,8 +7973,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:03",
-            "hash": "c7f245460ab4c9a040e7ca2685da20ee"
+            "last_updated": "2026-12-19 17:17:34",
+            "hash": "e037024ed113e0724eb564761fe260c9"
         }
     },
     "Museum of Latin American Art": {
@@ -7882,11 +8003,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:04",
+            "last_updated": "2026-12-19 17:17:34",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "06664f4aaca581f4d1909dfd853e1ea6"
+            "hash": "27e69c40990cbcb64e199999212d8447"
         },
         "Sigils: Unveiling the Sacred in the MOLAA Permanent Collection-Museum of Latin American Art": {
             "name": "Sigils: Unveiling the Sacred in the MOLAA Permanent Collection",
@@ -7914,11 +8035,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:04",
+            "last_updated": "2026-12-19 17:17:35",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "ba8d5669ddcd1cc740522d997e015904"
+            "hash": "05f7b5d300b262cf3f9b7ebdea53a17d"
         },
         "Antonio Romero: TROPICALIA [VOL2]-Museum of Latin American Art": {
             "name": "Antonio Romero: TROPICALIA [VOL2]",
@@ -7945,11 +8066,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:05",
+            "last_updated": "2026-12-19 17:17:35",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "906965dab8d6605884e5e3138eff1d08"
+            "hash": "d37f3e018c58c5a1ec9b1801e96888c7"
         },
         "RED RED RED, Geometry of a Scar: AN EXHIBITION BY MIA ART COLLECTION-Museum of Latin American Art": {
             "name": "RED RED RED, Geometry of a Scar: AN EXHIBITION BY MIA ART COLLECTION",
@@ -7976,10 +8097,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:05",
+            "last_updated": "2026-12-19 17:17:35",
             "description_source": "page",
             "description_checked": "2026-12-08",
-            "hash": "6a55b9a0764b10b113a23ddded175b28"
+            "hash": "e78efd47f760efbe5eee6735d28ad40d"
         }
     },
     "Institute of Contemporary Art, Los Angeles": {
@@ -8009,11 +8130,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:05",
+            "last_updated": "2026-12-19 17:17:36",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "3f2b2591831899bd317c8428f529ef32"
+            "hash": "b773e2b86006837d84ab6ba5b28da29d"
         },
         "Zoe Walsh: Gathering-Institute of Contemporary Art, Los Angeles": {
             "name": "Zoe Walsh: Gathering",
@@ -8042,11 +8163,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:05",
+            "last_updated": "2026-12-19 17:17:36",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "6097dd1b12c4e3ace49d58d9aaf39117"
+            "hash": "4d81f59de4532e3a9848fdc62873d9bd"
         },
         "Amia Yokoyama: Our Strange Hollows-Institute of Contemporary Art, Los Angeles": {
             "name": "Amia Yokoyama: Our Strange Hollows",
@@ -8074,11 +8195,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:05",
+            "last_updated": "2026-12-19 17:17:36",
             "description_source": "page",
             "description_checked": "2026-11-13",
             "image_checked": "2026-11-04",
-            "hash": "9c3add46a7678e2ce3e143c412ae3cbe"
+            "hash": "f46eead76b53f261a8c03d8d2f297ae7"
         },
         "Teresa Baker: Somewhere Between Earth and Sky-Institute of Contemporary Art, Los Angeles": {
             "name": "Teresa Baker: Somewhere Between Earth and Sky",
@@ -8109,10 +8230,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:06",
+            "last_updated": "2026-12-19 17:17:36",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "1fde7ff353ecaac7e4fd05fa30221acc"
+            "hash": "8460eace5a9c1f531d53fd71fab5405a"
         },
         "Sming Sming Books: LONG LIVE BOOKS!-Institute of Contemporary Art, Los Angeles": {
             "name": "Sming Sming Books: LONG LIVE BOOKS!",
@@ -8140,10 +8261,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:05",
+            "last_updated": "2026-12-19 17:17:36",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "5680de6a9a2b8d320c3e0efc93e38af4"
+            "hash": "c5f94389fc342faa05212ab1e368d2c2"
         },
         "Lara Sarkissian-Institute of Contemporary Art, Los Angeles": {
             "name": "Lara Sarkissian",
@@ -8171,10 +8292,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:06",
+            "last_updated": "2026-12-19 17:17:36",
             "description_source": "page",
             "description_checked": "2026-11-19",
-            "hash": "cabe095b71a1e76a4c16d00f02b1839f"
+            "hash": "b0854dcb838f05f7719870120ee70c9b"
         }
     },
     "Regen Projects": {
@@ -8204,9 +8325,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:06",
+            "last_updated": "2026-12-19 17:17:36",
             "description_checked": "2026-12-11",
-            "hash": "f834e3b77e457e8d659ac330d6bfe5ba"
+            "hash": "cdd2296904defc91880880cc54f3e58c"
         }
     },
     "David Kordansky Gallery": {
@@ -8334,10 +8455,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:09",
+            "last_updated": "2026-12-19 17:17:39",
             "description_source": "page",
             "description_checked": "2026-12-11",
-            "hash": "deefb0c1fd065cd7b9c8491200ed5ae6"
+            "hash": "50f107a16d5ed3b0dc2c2b832912278b"
         },
         "Sam Gilliam: Sewn-David Kordansky Gallery": {
             "name": "Sam Gilliam: Sewn",
@@ -8366,10 +8487,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:09",
+            "last_updated": "2026-12-19 17:17:39",
             "description_source": "page",
             "description_checked": "2026-12-11",
-            "hash": "7a47c06429a0fb4967e6c9ea497bfe5d"
+            "hash": "9fe845ee76a7b4c60af584ff24f0285d"
         },
         "Lauren Halsey-David Kordansky Gallery": {
             "name": "Lauren Halsey",
@@ -8398,10 +8519,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:09",
+            "last_updated": "2026-12-19 17:17:39",
             "description_source": "page",
             "description_checked": "2026-12-11",
-            "hash": "44e07fbc970c4dbae34b5594733dfb92"
+            "hash": "af3de84dff492eaa6b830a574f118fd7"
         }
     },
     "Night Gallery": {
@@ -8431,9 +8552,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:13",
+            "last_updated": "2026-12-19 17:17:43",
             "description_checked": "2026-12-13",
-            "hash": "a3f927b84ace60f3ed2da582d3eb4ce8"
+            "hash": "26fd2471004dce8a33e2fe1612bdbaec"
         },
         "Carla Edwards: Wrung Out Put Up Wet-Night Gallery": {
             "name": "Carla Edwards: Wrung Out Put Up Wet",
@@ -8461,9 +8582,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:13",
+            "last_updated": "2026-12-19 17:17:43",
             "description_checked": "2026-12-13",
-            "hash": "e1513807921ab3b6551c30f34812210e"
+            "hash": "4d1722cb45ce8e2ca1501067f4298ad6"
         },
         "Jesse Mockrin-Night Gallery": {
             "name": "Jesse Mockrin",
@@ -8491,9 +8612,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:13",
+            "last_updated": "2026-12-19 17:17:43",
             "description_checked": "2026-12-18",
-            "hash": "1551d97d8fcc6857007e12b92ea04309"
+            "hash": "af0d4a2d733541a8605a293062b26685"
         },
         "Cato Ouyang-Night Gallery": {
             "name": "Cato Ouyang",
@@ -8521,9 +8642,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:13",
+            "last_updated": "2026-12-19 17:17:43",
             "description_checked": "2026-12-18",
-            "hash": "63b0403195f366d98b7ac97d38406c1f"
+            "hash": "b64224515cdc56ee103806a7bdcfe34f"
         },
         "Kemi Onabul\u00e9-Night Gallery": {
             "name": "Kemi Onabul\u00e9",
@@ -8551,9 +8672,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:13",
+            "last_updated": "2026-12-19 17:17:43",
             "description_checked": "2026-12-18",
-            "hash": "3b3cc4273d4a246a17bbf920015bb9a8"
+            "hash": "cae191b6adda68d5d577dad55d7a01e8"
         }
     },
     "Roberts Projects": {
@@ -8584,10 +8705,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:16",
+            "last_updated": "2026-12-19 17:17:45",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "b742bd277187fc7a61d227a63f60145b"
+            "hash": "90632d5d4fa74ca154ca9729b900598e"
         },
         "Collins Obijiaku: Wherever You Are, Remember Me-Roberts Projects": {
             "name": "Collins Obijiaku: Wherever You Are, Remember Me",
@@ -8615,10 +8736,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:16",
+            "last_updated": "2026-12-19 17:17:45",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "3a573ef21c2b358a2417daadcdaac2aa"
+            "hash": "a7ea330c21e4cb1b2a74457323bea94c"
         },
         "Suchitra Mattai: Sojourn-Roberts Projects": {
             "name": "Suchitra Mattai: Sojourn",
@@ -8646,9 +8767,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:16",
+            "last_updated": "2026-12-19 17:17:45",
             "description_checked": "2026-12-16",
-            "hash": "501319c05872ed3ddb2a2d8a64c43c31"
+            "hash": "56f200fe71136688834b47f23177bd42"
         }
     },
     "Nazarian / Curcio": {
@@ -8679,10 +8800,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:17",
+            "last_updated": "2026-12-19 17:17:46",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "54c82adb43b0c70e417806ae1c8065a5"
+            "hash": "feb46e3fb27781a8b55cedbfca587d89"
         },
         "Mar Figueroa-Nazarian / Curcio": {
             "name": "Mar Figueroa",
@@ -8712,10 +8833,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:17",
+            "last_updated": "2026-12-19 17:17:46",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "f32174400878189f2281409840c9886d"
+            "hash": "de3a4aad2ea754bd890949e92c6c943f"
         },
         "Peter McRury-Nazarian / Curcio": {
             "name": "Peter McRury",
@@ -8744,10 +8865,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:17",
+            "last_updated": "2026-12-19 17:17:46",
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "0d4f63e9e2b07c230e8a2b1a2e5c5568"
+            "hash": "c091ca44b4d1e44854a0ba27c99c4926"
         },
         "Into Outer Depths: Heather Day, Gabriel Mills, and Brian Rochefort-Nazarian / Curcio": {
             "name": "Into Outer Depths: Heather Day, Gabriel Mills, and Brian Rochefort",
@@ -8777,10 +8898,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:17",
+            "last_updated": "2026-12-19 17:17:46",
             "description_source": "page",
             "description_checked": "2026-12-13",
-            "hash": "ad2469fd55f7d6c8d71671dbd138c22f"
+            "hash": "e595973ca0f02a52ebb9f66bb7d5d80c"
         }
     },
     "Fran\u00e7ois Ghebaly": {
@@ -8810,13 +8931,13 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:18",
+            "last_updated": "2026-12-19 17:17:47",
             "locations": [
                 "Beverly Hills"
             ],
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "bdad905506d54b60d23ae45b075fc4d7"
+            "hash": "1da63f05152ac764055f081bd4643d16"
         },
         "Tran Truong-Fran\u00e7ois Ghebaly": {
             "name": "Tran Truong",
@@ -8845,14 +8966,14 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:18",
+            "last_updated": "2026-12-19 17:17:47",
             "locations": [
                 "Los Angeles"
             ],
             "description_source": "page",
             "description_checked": "2026-11-28",
             "image_checked": "2026-11-14",
-            "hash": "4bc2426e9f92988ff05e27f8f0739f86"
+            "hash": "053502cc0623a88889beaaab874400c7"
         },
         "CH3\u2013CH2\u2013O\u2013CH2\u2013CH3-Fran\u00e7ois Ghebaly": {
             "name": "CH3\u2013CH2\u2013O\u2013CH2\u2013CH3",
@@ -8880,13 +9001,13 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:18",
+            "last_updated": "2026-12-19 17:17:47",
             "locations": [
                 "Los Angeles"
             ],
             "description_checked": "2026-12-12",
             "image_checked": "2026-11-14",
-            "hash": "c800c82e146bdfb538e0a56c404cf069"
+            "hash": "cb51af7b20d90538c7f1948c3a066304"
         },
         "Toshinori Tanuma-Fran\u00e7ois Ghebaly": {
             "name": "Toshinori Tanuma",
@@ -8914,9 +9035,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:18",
-            "hash": "54795ef826c2fe7bd091c642526da0fa",
-            "description_checked": "2026-12-18"
+            "last_updated": "2026-12-19 17:17:47",
+            "description_checked": "2026-12-18",
+            "hash": "0dcd009740cad05f3b31b0fafa27440f"
         }
     },
     "Charlie James Gallery": {
@@ -9005,13 +9126,13 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:21",
+            "last_updated": "2026-12-19 17:17:50",
             "locations": [
                 "Gallery 2"
             ],
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "a0a31f7b6297937c2f47017d5b960fa1"
+            "hash": "f0bf49728e28bc4eca2b120ac123f327"
         },
         "Jay Bell: Reason to Believe-Charlie James Gallery": {
             "name": "Jay Bell: Reason to Believe",
@@ -9040,13 +9161,13 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:21",
+            "last_updated": "2026-12-19 17:17:50",
             "locations": [
                 "Gallery 1"
             ],
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "e36b61b68e1fc2770e425171e56ba71e"
+            "hash": "dcc0a7e73d6013b9d0b63def9d042cde"
         },
         "James McClung: At That Moment-Charlie James Gallery": {
             "name": "James McClung: At That Moment",
@@ -9071,17 +9192,17 @@
                     "description": "Event Page"
                 },
                 {
-                    "link": "https://images.weserv.nl/?url=images.squarespace-cdn.com%2Fcontent%2Fv1%2F5fa196c157852a3ac79f4c49%2F1794344442356-L2F21RV74O0VLX93QF9B%2FBlueInGreenWasPlaying-RoughImage%2Bcopy.jpg&w=640&we&output=jpg&q=80",
+                    "link": "https://images.squarespace-cdn.com/content/v1/5fa196c157852a3ac79f4c49/1794344442356-L2F21RV74O0VLX93QF9B/BlueInGreenWasPlaying-RoughImage+copy.jpg",
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:21",
+            "last_updated": "2026-12-19 17:17:50",
             "locations": [
                 "Gallery 1"
             ],
             "description_source": "page",
             "description_checked": "2026-11-13",
-            "hash": "7f02485674200e998f788b6321c36d1a"
+            "hash": "e0a6b675fcd4d3ba69a7134eecd56e74"
         },
         "Carlos Rol\u00f3n: Boulevard of Dreams-Charlie James Gallery": {
             "name": "Carlos Rol\u00f3n: Boulevard of Dreams",
@@ -9109,13 +9230,13 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:21",
+            "last_updated": "2026-12-19 17:17:50",
             "locations": [
                 "Gallery 2"
             ],
             "description_source": "page",
             "description_checked": "2026-12-15",
-            "hash": "3cb4e386dac725d98aa2cfb4c0bd8a91"
+            "hash": "7c393be050b255f17ea1348da0cda96b"
         }
     },
     "Anat Ebgi Gallery": {
@@ -9526,9 +9647,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:26",
+            "last_updated": "2026-12-19 17:18:20",
             "description_checked": "2026-12-11",
-            "hash": "97eb3b150328b77b7d6865e3a0d29a95"
+            "hash": "88ca5a86abb1155b298406ae73174abd"
         },
         "Lita Albuquerque-Kohn Gallery": {
             "name": "Lita Albuquerque",
@@ -9556,10 +9677,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:26",
+            "last_updated": "2026-12-19 17:18:20",
             "description_source": "page",
             "description_checked": "2026-11-27",
-            "hash": "3b90d37148e40edd0f25ea855e4a1a7f"
+            "hash": "591ae440f50f0721841135d924fe1a1e"
         }
     },
     "Jeffrey Deitch Los Angeles": {
@@ -9589,11 +9710,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:27",
+            "last_updated": "2026-12-19 17:18:22",
             "locations": [
                 "Santa Monica Boulevard"
             ],
-            "hash": "fc3bde1cd02f7ed9891e997ddbb1d886"
+            "hash": "07fe45fb43a726e9f5d95f68d7d387e0"
         },
         "Kiki Smith: Untethered Journey-Jeffrey Deitch Los Angeles": {
             "name": "Kiki Smith: Untethered Journey",
@@ -9621,11 +9742,11 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:27",
+            "last_updated": "2026-12-19 17:18:22",
             "locations": [
                 "Orange Drive"
             ],
-            "hash": "d4667c620e9497abf0bfb49b9bd80a76"
+            "hash": "1617909019c72acf4dffa85282fa3ef2"
         }
     },
     "Academy Museum of Motion Pictures": {
@@ -9655,10 +9776,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "765dc479003bc34d135e6c4ea3b3894f"
+            "hash": "9b85d5e5331415c810fa0cde00c76689"
         },
         "Marilyn Monroe: Hollywood Icon-Academy Museum of Motion Pictures": {
             "name": "Marilyn Monroe: Hollywood Icon",
@@ -9685,10 +9806,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "1232622ce5f9d83cd9d277ef2429bf63"
+            "hash": "101d302f8db95b3a764114fd9d4ba75d"
         },
         "Studio Ghibli\u2019s PONYO-Academy Museum of Motion Pictures": {
             "name": "Studio Ghibli\u2019s PONYO",
@@ -9715,10 +9836,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "45465ded22b8697a83af8cf157c96e6e"
+            "hash": "0709667f3884cba356d01b4e05452ba1"
         },
         "Screenwriting: Takes on LA Noir-Academy Museum of Motion Pictures": {
             "name": "Screenwriting: Takes on LA Noir",
@@ -9745,10 +9866,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "09f61c3392b83b9e4e850b9f60b7116a"
+            "hash": "0653646001ab1fd6a7123e9dc7b35c37"
         },
         "Sound-Academy Museum of Motion Pictures": {
             "name": "Sound",
@@ -9775,10 +9896,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "330e3999803f0aced558bf09515d40cd"
+            "hash": "b29bf92906adcd16fce0dba39b0db975"
         },
         "19 Branches of the Academy-Academy Museum of Motion Pictures": {
             "name": "19 Branches of the Academy",
@@ -9805,10 +9926,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "bfbbc3970705f3a5a3dc378dd3098b62"
+            "hash": "aa1c9f281a2448273c6d86399ef308f8"
         },
         "Zombies!-Academy Museum of Motion Pictures": {
             "name": "Zombies!",
@@ -9835,10 +9956,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "84bb0d8f9a6879a8c876b5a6bee30437"
+            "hash": "bd6435af9451193aded8060c625b6a54"
         },
         "Glow: A Cinematic Moodscape-Academy Museum of Motion Pictures": {
             "name": "Glow: A Cinematic Moodscape",
@@ -9866,10 +9987,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "be59149f0fe5406ac18fbb2a4866687c"
+            "hash": "ef6694a5461b3364ce25d7f322c82ae4"
         },
         "Director\u2019s Inspiration: Bong Joon Ho-Academy Museum of Motion Pictures": {
             "name": "Director\u2019s Inspiration: Bong Joon Ho",
@@ -9896,10 +10017,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "edf3e0322e4530bef15e3a344d242e12"
+            "hash": "7065d76219ae222e5185b2be888ebabe"
         },
         "We Are There: The Power of Documentary-Academy Museum of Motion Pictures": {
             "name": "We Are There: The Power of Documentary",
@@ -9927,10 +10048,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "70fcbfa8620a71ed5c4dd4d5109d387f"
+            "hash": "446012c757a053fbe312c60afb453b7a"
         },
         "The Godfather: Photo Experience-Academy Museum of Motion Pictures": {
             "name": "The Godfather: Photo Experience",
@@ -9957,10 +10078,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "84a13aff0e2c0627de0a7d74a8ca676d"
+            "hash": "d770df5aa2e8f1117736d452a7c15268"
         },
         "Academy Awards History-Academy Museum of Motion Pictures": {
             "name": "Academy Awards History",
@@ -9988,10 +10109,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "d3ae202dd49829a5a214d52e6a6d2323"
+            "hash": "3d601ad6344aa7d26795a344bf2cd0b8"
         },
         "Image-Academy Museum of Motion Pictures": {
             "name": "Image",
@@ -10019,10 +10140,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "5221d85b544f6c0cea92bc981ab9b6f2"
+            "hash": "ce7f1041c80c7fb53559f5f55a091ee4"
         },
         "Identity-Academy Museum of Motion Pictures": {
             "name": "Identity",
@@ -10050,10 +10171,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "41435b01510f94578cc15540f49e4e84"
+            "hash": "75807e96b384d162ee23f809d158ac1c"
         },
         "Hidden Worlds: The Films of LAIKA-Academy Museum of Motion Pictures": {
             "name": "Hidden Worlds: The Films of LAIKA",
@@ -10081,10 +10202,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:58",
+            "last_updated": "2026-12-19 17:17:29",
             "description_source": "page",
             "description_checked": "2026-12-13",
-            "hash": "6539aadc3ac44d771f650a6d91163d60"
+            "hash": "70955b9bea5505b551ccaaafd0a2e113"
         }
     },
     "Autry Museum of the American West": {
@@ -10114,10 +10235,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "da874384081a8be310c7f3d11f840782"
+            "hash": "e87d832cb33304ce922edd30e5a2c890"
         },
         "Life, Liberty, and Los Angeles-Autry Museum of the American West": {
             "name": "Life, Liberty, and Los Angeles",
@@ -10144,10 +10265,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "607020a0ea51a02dad71ab5cc5bcf3df"
+            "hash": "8952e5767ce647838a6a798d85e279ad"
         },
         "Creative Continuities: Family, Pride, and Community in Native Art-Autry Museum of the American West": {
             "name": "Creative Continuities: Family, Pride, and Community in Native Art",
@@ -10175,10 +10296,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:30",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "0d9cb85783fb96d40baa30d1fa7cd61d"
+            "hash": "1313a1bba4035c62502e85e609e90696"
         }
     },
     "Long Beach Museum of Art": {
@@ -10207,43 +10328,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:54:59",
+            "last_updated": "2026-12-19 17:17:31",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "a4f361c4df01a3a3db83eaa7cf45e079"
-        },
-        "DABSMYLA presents Garden Party-Long Beach Museum of Art": {
-            "name": "DABSMYLA presents Garden Party",
-            "venue": "Long Beach Museum of Art",
-            "description": "Garden Party at LBMA Downtown, opening on Saturday, November 14. Transforming LBMA Downtown into a fully immersive and interactive world, DABSMYLA's exhibition, Garden Party, brings together paintings, ceramics, textile design, murals, animation, and an original soundscape.",
-            "tags": [
-                "exhibition",
-                "current",
-                "museum",
-                "painting",
-                "ceramics",
-                "textiles"
-            ],
-            "phase": "current",
-            "dates": {
-                "start": "2026-11-14",
-                "end": "2027-03-28"
-            },
-            "ongoing": false,
-            "links": [
-                {
-                    "link": "https://www.lbma.org/exhibitions",
-                    "description": "Event Page"
-                },
-                {
-                    "link": "https://lbma.org/client-uploads/transform/_squareTest/image.png",
-                    "description": "Image"
-                }
-            ],
-            "last_updated": "2026-12-18 17:54:59",
-            "description_source": "page",
-            "description_checked": "2026-12-04",
-            "hash": "ff74fb4ef872ed0d7ea7ef8a1b0c3294"
+            "hash": "2e8acd5df96c54a5cb211a55ea29ba0c"
         },
         "Beyond the Page: LBUSD Middle School Exhibition-Long Beach Museum of Art": {
             "name": "Beyond the Page: LBUSD Middle School Exhibition",
@@ -10270,10 +10358,10 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:00",
+            "last_updated": "2026-12-19 17:17:31",
             "description_source": "page",
             "description_checked": "2026-12-04",
-            "hash": "481578d41a52f87e3cab7ad17171d109"
+            "hash": "f2967255ac788e58d0e8dc7da5d4f86a"
         },
         "Quinn-Long Beach Museum of Art": {
             "name": "Quinn",
@@ -10325,11 +10413,11 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:00",
+            "last_updated": "2026-12-19 17:17:31",
             "description_source": "page",
             "description_checked": "2026-12-04",
             "image_checked": "2026-12-18",
-            "hash": "4bcd0132352fd2a0bde848829ecbc852"
+            "hash": "14ea208d0dfcc78da3ff09c208823b96"
         },
         "Deanna Templeton-Long Beach Museum of Art": {
             "name": "Deanna Templeton",
@@ -10353,11 +10441,11 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:00",
+            "last_updated": "2026-12-19 17:17:31",
             "description_source": "page",
             "description_checked": "2026-12-04",
             "image_checked": "2026-12-18",
-            "hash": "6c24961ad660098ec52d403567aae67b"
+            "hash": "57b072696427fa26c2092d3ec83bec06"
         },
         "Joan and Jack Quinn Family Collection-Long Beach Museum of Art": {
             "name": "Joan and Jack Quinn Family Collection",
@@ -10370,7 +10458,7 @@
             ],
             "phase": "future",
             "dates": {
-                "start": "2027-03-26",
+                "start": "2027-04-02",
                 "end": "2027-09-05"
             },
             "ongoing": false,
@@ -10384,9 +10472,42 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:00",
+            "last_updated": "2026-12-19 17:17:31",
             "description_checked": "2026-12-12",
-            "hash": "882d6994708994f9d61f114097757ba8"
+            "hash": "4eacceadac1760b2155cc5a49544a917"
+        },
+        "DABSMYLA: Garden Party-Long Beach Museum of Art": {
+            "name": "DABSMYLA: Garden Party",
+            "venue": "Long Beach Museum of Art",
+            "description": "Garden Party at LBMA Downtown, opening on Saturday, November 14. Transforming LBMA Downtown into a fully immersive and interactive world, DABSMYLA's exhibition, Garden Party, brings together paintings, ceramics, textile design, murals, animation, and an original soundscape.",
+            "tags": [
+                "exhibition",
+                "current",
+                "museum",
+                "painting",
+                "ceramics",
+                "textiles"
+            ],
+            "phase": "current",
+            "dates": {
+                "start": "2026-11-14",
+                "end": "2027-03-28"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://www.lbma.org/exhibitions",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://lbma.org/client-uploads/transform/_squareTest/image.png",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-19 17:17:31",
+            "hash": "4e7690d0f34fef22ea182009a36c159e",
+            "description_checked": "2026-12-19",
+            "description_source": "page"
         }
     },
     "Dataland": {
@@ -10412,11 +10533,11 @@
                     "description": "Event Page"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:00",
+            "last_updated": "2026-12-19 17:17:31",
             "description_source": "page",
             "description_checked": "2026-12-04",
             "image_checked": "2026-12-18",
-            "hash": "c33a9ff74d01ef50edc329afdfbca5ea"
+            "hash": "051b68862b8d49be5ec6430a405e9579"
         }
     },
     "Lucas Museum of Narrative Art": {
@@ -10446,8 +10567,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:01",
-            "hash": "273c1b1dbc04740b67780ddfa09d9a71"
+            "last_updated": "2026-12-19 17:17:31",
+            "hash": "656eb904578b72acb52e712a2d19b9b7"
         },
         "Children's Stories-Lucas Museum of Narrative Art": {
             "name": "Children's Stories",
@@ -10475,8 +10596,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:01",
-            "hash": "052050af2af5bf2dbfdfc7879a9f19f6"
+            "last_updated": "2026-12-19 17:17:31",
+            "hash": "988718588883e07b475c700e50d20b24"
         },
         "History-Lucas Museum of Narrative Art": {
             "name": "History",
@@ -10505,8 +10626,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:01",
-            "hash": "fd33e7c0ea9baba91e3c461326954d6d"
+            "last_updated": "2026-12-19 17:17:31",
+            "hash": "17b8c315349056e3175a3aa52562c732"
         },
         "Narrative Forms-Lucas Museum of Narrative Art": {
             "name": "Narrative Forms",
@@ -10533,8 +10654,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:01",
-            "hash": "50271fd4e97008d4382479adfbf439c2"
+            "last_updated": "2026-12-19 17:17:32",
+            "hash": "f00d42b0741fd99a7886bb6123e6eb61"
         },
         "Everyday Life-Lucas Museum of Narrative Art": {
             "name": "Everyday Life",
@@ -10561,8 +10682,8 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:01",
-            "hash": "727c468329f9efbaf256fd39ed32bbe2"
+            "last_updated": "2026-12-19 17:17:32",
+            "hash": "dfb02f925a9efab25d32a855420a05f4"
         },
         "Cinema and the Lucas Archives-Lucas Museum of Narrative Art": {
             "name": "Cinema and the Lucas Archives",
@@ -10591,9 +10712,9 @@
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-18 17:55:01",
+            "last_updated": "2026-12-19 17:17:32",
             "image_checked": "2026-12-05",
-            "hash": "8418f7bc0c259a44a7fa92d179c2e92d"
+            "hash": "a876bfe070dd9eed715956b105da76d4"
         }
     }
 }
