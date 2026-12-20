@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-19: **997**. With their own picture: **966** (97%). Showing the venue's logo instead: **8**. No picture at all: **23**.
+Current and upcoming events on 2026-12-20: **986**. With their own picture: **954** (97%). Showing the venue's logo instead: **8**. No picture at all: **24**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -17,8 +17,9 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
 | `la` | Long Beach Museum of Art | 7 | 5 | 0 | 2 |
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
-| `la` | 18th Street Arts Center | 11 | 10 | 0 | 1 |
+| `la` | 18th Street Arts Center | 10 | 9 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
+| `la` | Nazarian / Curcio | 5 | 4 | 0 | 1 |
 | `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `nyc` | Jane Lombard Gallery | 2 | 1 | 0 | 1 |
@@ -34,14 +35,14 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Art Mûr** (`mtl`)
 
 - [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
-- [David Garneau](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
 - [Jean-Robert Drouillard, Hélène et son mari, Edward Jean: Au comptoir des objets perdus (une visite d’atelier)](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-17
 - [Holly King & David Hall: Landscapes in Flux](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-17
+- [David Garneau: Beauty from Sacrifice](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-20
 
 **Jessica Silverman Gallery** (`sf`)
 
-- [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-12-06
-- [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-12-06
+- [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-12-20
+- [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-12-20
 - [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-17
 - [Clare Rojas: Seeing is Believing](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-12-18
 
@@ -80,9 +81,13 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 - [connectome data.link data.token large nature model latent forest machine dreams rainforest ruwe pinu Machine Dreams: Rainforest](https://dataland.art/exhibitions/machine-dreams-rainforest): blank; page last checked 2026-12-18
 
+**Nazarian / Curcio** (`la`)
+
+- [Rachel Mica Weiss](https://nazariancurcio.com/exhibitions/118-rachel-mica-weiss/): blank; page last checked 2026-12-20
+
 **Espace DÈS_** (`mtl`)
 
-- [Bettina Hoffmann: Au point de disparaître](https://espacedes.art): venue logo; page last checked 2026-12-06
+- [Bettina Hoffmann: Au point de disparaître](https://espacedes.art): venue logo; page last checked 2026-12-20
 
 **Dia Chelsea** (`nyc`)
 
