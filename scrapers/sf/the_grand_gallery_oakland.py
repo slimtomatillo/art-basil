@@ -11,7 +11,9 @@ HOME_URL = 'https://thegrandgalleryoakland.com/'
 # The home page slider mixes shows, classes and events; a show is the slide
 # whose text opens with "Show Dates <range>" ("October 2nd – 31st", no year); the
 # label is sometimes written with a colon ("Show Dates: Nov 5th - Nov 29th").
-_SHOW_DATES_RE = re.compile(r'Show Dates:?\s+(.+?)\s+(?:Artist|Reception|Opening|$)')
+_DAY = r'[A-Z][a-z]+\.? \d{1,2}(?:st|nd|rd|th)?'
+# The range itself is matched, so whatever text follows it doesn't matter
+_SHOW_DATES_RE = re.compile(rf'Show Dates:?\s+({_DAY}\s*[-–—]\s*(?:[A-Z][a-z]+\.? )?\d{{1,2}}(?:st|nd|rd|th)?(?:,? \d{{4}})?)')
 _MAX_DESCRIPTION = 400
 
 

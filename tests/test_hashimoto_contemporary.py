@@ -60,6 +60,11 @@ class HashimotoTest(unittest.TestCase):
         self.assertEqual(show['phase'], 'future')
         self.assertEqual(show['links'][0]['link'], 'https://www.hashimotocontemporary.com/exhibitions/324-james-eddy-figments-of-the-imagination/')
 
+    def test_list_items_that_name_no_gallery_do_not_hide_the_show(self):
+        extra = '<ul><li><a href="/news/1/"><div class="content"><h2>Studio Visit</h2><span class="date">1 Dec 2026</span></div></a></li></ul>'
+        stored = run({hashimoto.PAGES[0]: FORTHCOMING.replace('</body>', extra + '</body>')})
+        self.assertEqual([e['name'] for e in stored], ['James Eddy - "Figments of the Imagination"'])
+
     def test_a_list_page_is_still_read_as_a_list(self):
         stored = run({hashimoto.PAGES[0]: f'<html><body>{LIST_ITEM}</body></html>', hashimoto.PAGES[1]: FORTHCOMING})
         self.assertEqual(sorted(e['name'] for e in stored), ['A Show', 'James Eddy - "Figments of the Imagination"'])

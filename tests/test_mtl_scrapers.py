@@ -157,6 +157,16 @@ class BelgoTest(unittest.TestCase):
             self.assertEqual([l['description'] for l in show['links']], ['Event Page'])
 
 
+class BelgoNewYearTest(unittest.TestCase):
+    def test_a_run_over_new_year_printed_with_the_opening_year_is_moved_on(self):
+        fix, today = belgo_galleries._fix_new_year, dt.date(2026, 12, 21)
+        self.assertEqual(fix(dt.date(2025, 11, 12), dt.date(2026, 1, 10), today), (dt.date(2026, 11, 12), dt.date(2027, 1, 10)))
+        # shows that really are over stay over
+        self.assertEqual(fix(dt.date(2026, 7, 4), dt.date(2026, 8, 29), today), (dt.date(2026, 7, 4), dt.date(2026, 8, 29)))
+        self.assertEqual(fix(dt.date(2025, 11, 12), dt.date(2026, 1, 10), dt.date(2026, 6, 1)),
+                         (dt.date(2025, 11, 12), dt.date(2026, 1, 10)))
+
+
 class OboroTest(unittest.TestCase):
     def test_group_and_solo_shows(self):
         page = blocks('Expositions', 'En cours', '2 oct', 'au', '28 nov 2026', 'Le jaguar et l\'oiseau écarlate', 'Exposition collective',
