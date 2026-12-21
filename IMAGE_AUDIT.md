@@ -4,14 +4,14 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-20: **986**. With their own picture: **954** (97%). Showing the venue's logo instead: **8**. No picture at all: **24**.
+Current and upcoming events on 2026-12-21: **921**. With their own picture: **890** (97%). Showing the venue's logo instead: **7**. No picture at all: **24**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
 | Region | Venue | Events | Own picture | Logo | None |
 |---|---|---:|---:|---:|---:|
-| `mtl` | Art Mûr | 5 | 1 | 0 | 4 |
-| `sf` | Jessica Silverman Gallery | 6 | 2 | 4 | 0 |
+| `mtl` | Art Mûr | 4 | 0 | 0 | 4 |
+| `sf` | Jessica Silverman Gallery | 4 | 0 | 4 | 0 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
@@ -19,12 +19,11 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
 | `la` | 18th Street Arts Center | 10 | 9 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
-| `la` | Nazarian / Curcio | 5 | 4 | 0 | 1 |
-| `mtl` | Espace DÈS_ | 1 | 0 | 1 | 0 |
+| `la` | Nazarian / Curcio | 2 | 1 | 0 | 1 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `nyc` | Jane Lombard Gallery | 2 | 1 | 0 | 1 |
 | `pdx` | Nationale | 1 | 0 | 0 | 1 |
-| `pdx` | Oregon Contemporary | 3 | 2 | 0 | 1 |
+| `pdx` | Oregon Contemporary | 2 | 1 | 0 | 1 |
 | `pdx` | PDX Contemporary Art | 2 | 1 | 0 | 1 |
 | `pdx` | Portland Art Museum | 41 | 40 | 0 | 1 |
 | `pdx` | Waterstone Gallery | 1 | 0 | 0 | 1 |
@@ -84,10 +83,6 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Nazarian / Curcio** (`la`)
 
 - [Rachel Mica Weiss](https://nazariancurcio.com/exhibitions/118-rachel-mica-weiss/): blank; page last checked 2026-12-20
-
-**Espace DÈS_** (`mtl`)
-
-- [Bettina Hoffmann: Au point de disparaître](https://espacedes.art): venue logo; page last checked 2026-12-20
 
 **Dia Chelsea** (`nyc`)
 
