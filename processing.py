@@ -85,7 +85,14 @@ def _as_date(value):
         return value.date()
     if isinstance(value, dt.date):
         return value
-    return dt.datetime.strptime(value[:10], '%Y-%m-%d').date() if isinstance(value, str) and value else None
+    if not (isinstance(value, str) and value):
+        return None
+    try:
+        return dt.datetime.strptime(value[:10], '%Y-%m-%d').date()
+    except ValueError:
+        # One show's unreadable date must not stop the venue's scrape
+        logging.warning(f"Unreadable date {value!r}; comparing as if the show had none.")
+        return None
 
 
 def _dates(event):

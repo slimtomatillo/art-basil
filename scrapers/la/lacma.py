@@ -43,15 +43,28 @@ def parse_card_dates(text):
 
 
 def convert_date_to_dt(date_string):
-    """Converts a date in string form to a dt.date object."""
+    """Converts a date like 'march 7 2027' to a dt.date object; None if it is anything else ("fall 2027")."""
     date_parts = date_string.lower().split()
-    if len(date_parts) == 3:
-        month_num = int(MONTH_TO_NUM_DICT[date_parts[0]])
-        day = int(date_parts[1].replace(',', ''))
-        year = int(date_parts[2])
-        return dt.date(year, month_num, day)
-    else:
+    if len(date_parts) != 3:
         return None
+    try:
+        return dt.date(int(date_parts[2]), int(MONTH_TO_NUM_DICT[date_parts[0]]), int(date_parts[1].replace(',', '')))
+    except (KeyError, ValueError):
+        return None
+
+
+def convert_row_dates(start_text, end_text):
+    """(start, end) from the older layout's two date fields, each a date or None. A side written without a
+    year takes the other side's (or, when neither has one, this year)."""
+    if start_text and end_text:
+        if len(start_text.split()) == 2 and len(end_text.split()) == 3:
+            start_text = f'{start_text} {end_text.split()[-1]}'
+        elif len(start_text.split()) == 2 and len(end_text.split()) == 2:
+            year = dt.date.today().year
+            start_text, end_text = f'{start_text} {year}', f'{end_text} {year}'
+    # Text that is not a date must never be passed on: comparing it with a stored show crashed the run
+    return (convert_date_to_dt(start_text) if start_text else None,
+            convert_date_to_dt(end_text) if end_text else None)
 
 def scrape_lacma_exhibitions(env='prod', region='la'):
     """Scrape and process exhibitions from LACMA."""
@@ -178,23 +191,8 @@ def scrape_lacma_exhibitions(env='prod', region='la'):
             else:
                 ongoing = False
 
-            if start_date and end_date:                
-                # Handle cases with complete start and end dates
-                if len(start_date.split()) == 3 and len(end_date.split()) == 3:
-                    start_date = convert_date_to_dt(start_date)
-                    end_date = convert_date_to_dt(end_date)
-                # Handle cases where the start date is missing the year but the end date has it
-                elif len(start_date.split()) == 2 and len(end_date.split()) == 3:
-                    start_date = convert_date_to_dt(start_date + ' ' + end_date.split()[-1])  # Append year from end date
-                    end_date = convert_date_to_dt(end_date)
-                # Handle cases where the start and end dates share the same year
-                elif len(start_date.split()) == 2 and len(end_date.split()) == 2:
-                    shared_year = dt.datetime.now().year  # Default to the current year if not specified
-                    start_date = convert_date_to_dt(start_date + ' ' + str(shared_year))
-                    end_date = convert_date_to_dt(end_date + ' ' + str(shared_year))
-            elif start_date:
-                start_date = convert_date_to_dt(start_date)
-                        
+            start_date, end_date = convert_row_dates(start_date, end_date)
+
             # Extract description
             description_tag = exhibition.find('div', class_='views-field-field-location-building')
             description_text = description_tag.get_text().strip() if description_tag else None

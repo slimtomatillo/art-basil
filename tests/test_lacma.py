@@ -11,6 +11,7 @@ from unittest import mock
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+import processing
 from scrapers.la import lacma
 
 D = dt.date
@@ -72,6 +73,38 @@ class ScrapeTest(unittest.TestCase):
     def test_an_unreachable_ongoing_page_does_not_stop_the_rest(self):
         pages = {k: v for k, v in self.PAGES.items() if 'ongoing' not in k}
         self.assertEqual(list(self.scrape(pages)), ['Danse Macabre'])
+
+
+def row(title, start='', end=''):
+    """A row of the older layout, which the upcoming page still uses."""
+    fields = ''.join(f'<div class="views-field-field-{k}-date">{v}</div>' for k, v in (('start', start), ('end', end)) if v)
+    return f'<div class="views-row"><h2><a href="/art/exhibition/x">{title}</a></h2>{fields}</div>'
+
+
+class UpcomingRowDatesTest(unittest.TestCase):
+    def test_text_that_is_not_a_date_becomes_no_date(self):
+        self.assertEqual(lacma.convert_row_dates(None, 'fall 2027'), (None, None))
+        self.assertEqual(lacma.convert_row_dates('fall 2027', 'spring 2028'), (None, None))
+        self.assertEqual(lacma.convert_row_dates(None, 'dec 20 2026 and beyond'), (None, None))
+        self.assertEqual(lacma.convert_row_dates('march 7 2027', 'fall 2027'), (D(2027, 3, 7), None))
+
+    def test_an_end_date_on_its_own_is_converted(self):
+        self.assertEqual(lacma.convert_row_dates(None, 'december 20 2026'), (None, D(2026, 12, 20)))
+
+    def test_a_start_without_a_year_takes_the_end_year(self):
+        self.assertEqual(lacma.convert_row_dates('march 7', 'august 1 2027'), (D(2027, 3, 7), D(2027, 8, 1)))
+
+    def test_the_scrape_passes_on_only_dates(self):
+        rows = row('Vague Show', end='Fall 2027') + row('Dated Show', 'March 7', 'August 1, 2027')
+        pages = {'https://www.lacma.org/upcomingexhibitions': f'<div class="exhibition-list">{rows}</div>'}
+        stored = ScrapeTest().scrape(pages)
+        self.assertEqual(stored['Vague Show']['dates'], {'start': None, 'end': None})
+        self.assertEqual(stored['Dated Show']['dates'], {'start': D(2027, 3, 7), 'end': D(2027, 8, 1)})
+
+
+class UnreadableStoredDateTest(unittest.TestCase):
+    def test_comparing_shows_survives_an_unreadable_date(self):
+        self.assertEqual(processing._dates({'dates': {'start': 'fall 2027', 'end': '2027-08-01'}}), (None, D(2027, 8, 1)))
 
 
 if __name__ == '__main__':
