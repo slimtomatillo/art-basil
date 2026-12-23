@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-22: **920**. With their own picture: **889** (97%). Showing the venue's logo instead: **7**. No picture at all: **24**.
+Current and upcoming events on 2026-12-23: **929**. With their own picture: **897** (97%). Showing the venue's logo instead: **8**. No picture at all: **24**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -17,7 +17,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
 | `la` | Long Beach Museum of Art | 7 | 5 | 0 | 2 |
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
-| `la` | 18th Street Arts Center | 11 | 10 | 0 | 1 |
+| `la` | 18th Street Arts Center | 13 | 12 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
 | `la` | Nazarian / Curcio | 2 | 1 | 0 | 1 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
@@ -28,6 +28,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `pdx` | Portland Art Museum | 41 | 40 | 0 | 1 |
 | `pdx` | Waterstone Gallery | 1 | 0 | 0 | 1 |
 | `tor` | Cooper Cole | 2 | 1 | 0 | 1 |
+| `tor` | Paul Petro Contemporary Art | 3 | 2 | 1 | 0 |
 
 ### Events without a picture of their own
 
@@ -115,3 +116,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 **Cooper Cole** (`tor`)
 
 - [Kern Samuel: Geodesy](https://coopercolegallery.com/exhibitions/): blank; page last checked 2026-12-19
+
+**Paul Petro Contemporary Art** (`tor`)
+
+- [November 13 - December 23, 2026: 30th annual Christmas Spice - tree by Gary Evans](https://www.paulpetro.com/ppca/current): venue logo; page last checked 2026-12-23
