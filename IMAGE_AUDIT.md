@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-23: **929**. With their own picture: **897** (97%). Showing the venue's logo instead: **8**. No picture at all: **24**.
+Current and upcoming events on 2026-12-24: **925**. With their own picture: **893** (97%). Showing the venue's logo instead: **8**. No picture at all: **24**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -60,9 +60,9 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Marin Society of Artists** (`sf`)
 
-- [MSA See Us on C Street](https://www.marinsocietyofartists.org/seeusoncstreet): venue logo; page last checked 2026-12-10
-- [MSA "SEE US ON C STREET"](https://www.marinsocietyofartists.org/seeusoncstreet): venue logo; page last checked 2026-12-10
-- [MSA "VISIONARY MARIN"](https://www.marinsocietyofartists.org/visionarymarin): venue logo; page last checked 2026-12-10
+- [MSA See Us on C Street](https://www.marinsocietyofartists.org/seeusoncstreet): venue logo; page last checked 2026-12-24
+- [MSA "SEE US ON C STREET"](https://www.marinsocietyofartists.org/seeusoncstreet): venue logo; page last checked 2026-12-24
+- [MSA "VISIONARY MARIN"](https://www.marinsocietyofartists.org/visionarymarin): venue logo; page last checked 2026-12-24
 
 **Long Beach Museum of Art** (`la`)
 
@@ -95,7 +95,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Nationale** (`pdx`)
 
-- [William Matheson: Under the Firmament](https://www.nationale.us/two-shows): blank; page last checked 2026-12-10
+- [William Matheson: Under the Firmament](https://www.nationale.us/two-shows): blank; page last checked 2026-12-24
 
 **Oregon Contemporary** (`pdx`)
 
@@ -103,7 +103,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **PDX Contemporary Art** (`pdx`)
 
-- [small timber](https://www.pdxcontemporaryart.com/small-timber): blank; page last checked 2026-12-10
+- [small timber](https://www.pdxcontemporaryart.com/small-timber): blank; page last checked 2026-12-24
 
 **Portland Art Museum** (`pdx`)
 
