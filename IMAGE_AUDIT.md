@@ -4,22 +4,22 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-24: **925**. With their own picture: **893** (97%). Showing the venue's logo instead: **8**. No picture at all: **24**.
+Current and upcoming events on 2026-12-25: **910**. With their own picture: **882** (97%). Showing the venue's logo instead: **7**. No picture at all: **21**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
 | Region | Venue | Events | Own picture | Logo | None |
 |---|---|---:|---:|---:|---:|
-| `mtl` | Art Mûr | 4 | 0 | 0 | 4 |
 | `sf` | Jessica Silverman Gallery | 4 | 0 | 4 | 0 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
 | `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
-| `sf` | Marin Society of Artists | 5 | 2 | 3 | 0 |
+| `sf` | Marin Society of Artists | 4 | 1 | 3 | 0 |
 | `la` | Long Beach Museum of Art | 7 | 5 | 0 | 2 |
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
 | `la` | 18th Street Arts Center | 13 | 12 | 0 | 1 |
 | `la` | Dataland | 1 | 0 | 0 | 1 |
 | `la` | Nazarian / Curcio | 2 | 1 | 0 | 1 |
+| `mtl` | Art Mûr | 4 | 3 | 0 | 1 |
 | `nyc` | Dia Chelsea | 4 | 3 | 0 | 1 |
 | `nyc` | Jane Lombard Gallery | 2 | 1 | 0 | 1 |
 | `pdx` | Nationale | 1 | 0 | 0 | 1 |
@@ -28,16 +28,8 @@ Venues with events that have no picture of their own, most first. Worth a look n
 | `pdx` | Portland Art Museum | 41 | 40 | 0 | 1 |
 | `pdx` | Waterstone Gallery | 1 | 0 | 0 | 1 |
 | `tor` | Cooper Cole | 2 | 1 | 0 | 1 |
-| `tor` | Paul Petro Contemporary Art | 3 | 2 | 1 | 0 |
 
 ### Events without a picture of their own
-
-**Art Mûr** (`mtl`)
-
-- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
-- [Jean-Robert Drouillard, Hélène et son mari, Edward Jean: Au comptoir des objets perdus (une visite d’atelier)](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-17
-- [Holly King & David Hall: Landscapes in Flux](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-17
-- [David Garneau: Beauty from Sacrifice](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-20
 
 **Jessica Silverman Gallery** (`sf`)
 
@@ -85,6 +77,10 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 - [Rachel Mica Weiss](https://nazariancurcio.com/exhibitions/118-rachel-mica-weiss/): blank; page last checked 2026-12-20
 
+**Art Mûr** (`mtl`)
+
+- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
+
 **Dia Chelsea** (`nyc`)
 
 - [David Lamelas: The Machine](https://diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition): blank; page last checked 2026-12-13
@@ -111,12 +107,8 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Waterstone Gallery** (`pdx`)
 
-- [Be My Guest](https://www.waterstonegallery.com/exhibitions): blank; page last checked 2026-12-11
+- [Be My Guest](https://www.waterstonegallery.com/exhibitions): blank; page last checked 2026-12-25
 
 **Cooper Cole** (`tor`)
 
 - [Kern Samuel: Geodesy](https://coopercolegallery.com/exhibitions/): blank; page last checked 2026-12-19
-
-**Paul Petro Contemporary Art** (`tor`)
-
-- [November 13 - December 23, 2026: 30th annual Christmas Spice - tree by Gary Evans](https://www.paulpetro.com/ppca/current): venue logo; page last checked 2026-12-23
