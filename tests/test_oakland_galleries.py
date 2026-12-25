@@ -177,5 +177,12 @@ class RegistrationTest(unittest.TestCase):
             self.assertIn(venue, venues)        # else no map link
 
 
+class FMOaklandStartYearTest(unittest.TestCase):
+    def test_a_run_with_a_year_on_both_dates_is_found(self):
+        title, run_text, _ = fm_oakland._read_show(['Our lineup.', '“FM Annual 2026”', 'December 4th, 2026 – January 30th, 2027'])
+        self.assertEqual(run_text, 'December 4th, 2026 – January 30th, 2027')
+        self.assertEqual(title, '“FM Annual 2026”')
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -202,6 +202,13 @@ class HoffmanGalleryTest(unittest.TestCase):
         self.assertEqual(show['venue'], 'Hoffman Gallery')
 
 
+    def test_the_exhibition_dates_line_wins_over_another_shows_sentence(self):
+        text = ('Exhibition dates: January 19 - March 12 The gallery is open daily. '
+                'The exhibition opens on Sunday, August 30, 2026 and continues through to December 10th.')
+        self.assertEqual(lewis_clark_hoffman_gallery.read_dates(text, dt.date(2026, 12, 21)),
+                         (dt.date(2027, 1, 19), dt.date(2027, 3, 12)))
+
+
 class NationaleTest(unittest.TestCase):
     MENU = '<a href="/two-shows">CURRENT</a><a href="/upcoming">UPCOMING</a><a href="/project-room">PROJECT ROOM</a><a href="/past">PAST</a>'
 
