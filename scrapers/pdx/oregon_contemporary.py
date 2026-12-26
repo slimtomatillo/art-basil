@@ -3,7 +3,7 @@
 Oregon Contemporary's "On view and upcoming" page lists its shows as lines of text under "On view and upcoming at Ox": the
 title, the run without a year ("November 4th - December 19th"; the year is worked out from today) and a "Curated by" line.
 Carnation Contemporary is a members' space in the same building (its studio 3) with its own site; its Exhibitions page names
-the one current show: "CURRENT:", the title, the artists, the run ("November 7-29, 2026").
+the current and next show: "CURRENT:" or "UPCOMING:", the title, the artists, the run ("November 7-29, 2026").
 """
 import logging
 import re
@@ -53,16 +53,18 @@ def read_oregon_contemporary(lines, today):
 
 
 def read_carnation(lines, today):
-    """[(title, start, end)]: the title is the line after "CURRENT:", the artists follow it, then the run."""
-    try:
-        at = next(i for i, line in enumerate(lines) if line.upper().startswith('CURRENT'))
-    except StopIteration:
-        return []
-    for j in range(at + 1, min(at + 6, len(lines))):
-        run = _run(lines[j], today)
-        if run and j > at + 1:
-            return [(lines[at + 1], *run)]
-    return []
+    """[(title, start, end)] for the "CURRENT:" and "UPCOMING:" labels: the title is the line after the label, the artists
+    follow it, then the run."""
+    found = []
+    for at, label in enumerate(lines):
+        if not (label.upper().startswith(('CURRENT', 'UPCOMING')) and len(label) <= 20):
+            continue
+        for j in range(at + 2, min(at + 6, len(lines))):
+            run = _run(lines[j], today)
+            if run:
+                found.append((lines[at + 1], *run))
+                break
+    return found
 
 
 def _scrape(url, venue, reader, env, region, tag):
@@ -86,5 +88,5 @@ def scrape_oregon_contemporary(env='prod', region='pdx'):
 
 
 def scrape_carnation_contemporary(env='prod', region='pdx'):
-    """Scrape and process Carnation Contemporary's current exhibition."""
+    """Scrape and process Carnation Contemporary's current and upcoming exhibitions."""
     return _scrape(CARNATION_URL, CARNATION_VENUE, read_carnation, env, region, 'gallery')

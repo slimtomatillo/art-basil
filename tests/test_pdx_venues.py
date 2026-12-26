@@ -106,6 +106,10 @@ class OregonContemporaryTest(unittest.TestCase):
         lines = ['Exhibitions', 'Artists', 'CURRENT:', 'Drip Slip Lapse', 'Russell Borne & Drew Laughery', 'November 7-29, 2026', 'ARCHIVE:']
         self.assertEqual(oregon_contemporary.read_carnation(lines, TODAY), [('Drip Slip Lapse', dt.date(2026, 11, 7), dt.date(2026, 11, 29))])
 
+    def test_carnation_reads_the_upcoming_show_too(self):
+        lines = ['UPCOMING:', 'Go Regardless', 'Pamela Hadley + Marcus Fischer', 'January 9-31, 2027', 'ARCHIVE:', 'Past Exhibitions']
+        self.assertEqual(oregon_contemporary.read_carnation(lines, TODAY), [('Go Regardless', dt.date(2027, 1, 9), dt.date(2027, 1, 31))])
+
     def test_a_page_with_no_heading_or_label_gives_nothing(self):
         self.assertEqual(oregon_contemporary.read_oregon_contemporary(['Home', 'About'], TODAY), [])
         self.assertEqual(oregon_contemporary.read_carnation(['Home', 'About'], TODAY), [])
