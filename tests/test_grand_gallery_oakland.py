@@ -46,6 +46,12 @@ class GrandGalleryTest(unittest.TestCase):
         self.assertEqual(stored[0]['dates'], {'start': dt.date(2026, 11, 20), 'end': dt.date(2026, 11, 30)})
         self.assertEqual(stored[0]['phase'], 'future')
 
+    def test_any_words_can_follow_the_dates(self):
+        stored = run([slide('Holiday', 'Show Dates December 5th – 31st We had so much fun last year.'),
+                      slide('Studios', 'Show Dates December 5th & 6th, 11am - 5pm Thank you.')])
+        self.assertEqual([e['name'] for e in stored], ['Holiday'])
+        self.assertEqual(stored[0]['dates'], {'start': dt.date(2026, 12, 5), 'end': dt.date(2026, 12, 31)})
+
     def test_past_shows_classes_and_an_unreachable_page_store_nothing(self):
         self.assertEqual(run([slide('Old', 'Show Dates October 2nd – 31st Artist Reception October 3rd, Noon - 3pm Done.'),
                               slide('Class', 'Join the artist for a workshop. Date and Time Saturday, Nov 14')]), [])

@@ -1,8 +1,8 @@
 """Smack Mellon, 92 Plymouth St, DUMBO, Brooklyn: the exhibitions at smackmellon.org/exhibitions/.
 
-The page's top banner is a link (a.article) to the show on view, holding a label ("— Current Exhibition", or
-"— Upcoming Exhibition" when one is announced), the title and the run ("September 19-December 6, 2026"). The past
-exhibitions listed below it are not read. Each show's own page is linked.
+Each show is a link (a.article) holding a label ("— Current Exhibition", "— Upcoming Exhibition" or just
+"— Exhibition"), the title and the run ("September 19-December 6, 2026"). The label doesn't say which shows are over,
+so the dates do: past ones are not stored. Each show's own page is linked.
 """
 import logging
 from urllib.parse import urljoin
@@ -29,7 +29,7 @@ def scrape_smack_mellon(env='prod', region='nyc'):
         lines = [clean(t) for t in card.stripped_strings]
         lines = [line for line in lines if line]
         label = lines[0].lower() if lines else ''
-        if len(lines) < 3 or not ('current' in label or 'upcoming' in label):
+        if len(lines) < 3 or 'exhibition' not in label:
             continue
         start_date, end_date = parse_dates(lines[-1], today)
         if not (start_date or end_date):

@@ -7,6 +7,7 @@ import logging
 import re
 from urllib.parse import urljoin
 
+from date_parsing import parse_date_text
 from processing import region_today
 from scrapers.nyc._common import clean
 from scrapers.nyc._pages import _description, _meta, _picture
@@ -21,6 +22,20 @@ _DAY = r'(?:(?i:mon|tues|wednes|thurs|fri|satur|sun)day,?\s+)?'
 _DATE = r'([A-Z][a-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,\s*(\d{4}))?'
 _RUN = re.compile(r'(?i:opens?|open from|runs?|on view)\s+(?:on\s+)?' + _DAY + _DATE +
                   r'\s*(?:and\s+continues\s+(?:through|until)(?:\s+to)?|through|until|to|[-–—])\s*' + _DAY + _DATE)
+
+_LABELLED = re.compile(r'Exhibition dates:\s*([A-Z][a-z]+ \d{1,2}(?:, \d{4})?\s*[-–—]\s*[A-Z][a-z]+ \d{1,2}(?:, \d{4})?)')
+
+
+def read_dates(text, today):
+    """(start, end) from a show's page. An "Exhibition dates:" line is the show's own and comes first: the page
+    can also carry the previous show's "opens on ..." sentence."""
+    match = _LABELLED.search(clean(text))
+    if match:
+        try:
+            return parse_date_text(match.group(1), today)
+        except ValueError:
+            pass
+    return parse_sentence(text, today)
 
 
 def parse_sentence(text, today):
@@ -61,7 +76,7 @@ def scrape_hoffman_gallery(env='prod', region='pdx'):
     found = 0
     if page is not None:
         name = _meta(page, property='og:title') or clean(page.find('h1').get_text(' ') if page.find('h1') else '')
-        start, end = parse_sentence(page.get_text(' '), today)
+        start, end = read_dates(page.get_text(' '), today)
         if name and (start or end):
             found = publish(env, region, VENUE, name, start, end, url, tag='gallery', description=_description(page, name),
                             image=_picture(page, url))

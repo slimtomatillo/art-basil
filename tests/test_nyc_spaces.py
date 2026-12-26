@@ -90,6 +90,12 @@ class SmackMellonTest(unittest.TestCase):
         self.assertEqual(run(smack_mellon, 'scrape_smack_mellon', {}), {})
 
 
+    def test_an_upcoming_show_labelled_only_exhibition_is_read(self):
+        page = self.PAGE.replace('May 20-24, 2026', 'January 16 – March 14, 2027')
+        shows = run(smack_mellon, 'scrape_smack_mellon', {smack_mellon.PAGE_URL: page})
+        self.assertEqual(shows['Art Ready']['dates'], {'start': dt.date(2027, 1, 16), 'end': dt.date(2027, 3, 14)})
+
+
 class KitchenTest(unittest.TestCase):
     PAGE = ('<main><a href="/on-view/">ON VIEW</a>'
             '<a href="/on-view/cant/"><img src="https://kitchen.example/a.jpg"><span>Steffani Jemison</span><span>Cant</span>'

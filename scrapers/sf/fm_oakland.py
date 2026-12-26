@@ -19,13 +19,18 @@ HOME_URL = 'https://fmoakland.com/home.html'
 VENUE = 'FM Oakland'
 _MAX_DESCRIPTION = 400
 _ORDINAL = r'\d{1,2}(?:st|nd|rd|th)?'
-_RUN_RE = re.compile(rf'[A-Z][a-z]+ {_ORDINAL}\s*,?\s*[-–]\s*[A-Z][a-z]+ {_ORDINAL},? \d{{4}}')
+_RUN_RE = re.compile(rf'[A-Z][a-z]+ {_ORDINAL}(?:,? \d{{4}})?\s*,?\s*[-–]\s*[A-Z][a-z]+ {_ORDINAL},? \d{{4}}')
 _QUOTE_STARTS = ('“', '"', '‘', "'")
+
+
+def _is_statement(line):
+    """A quoted sentence from the artist, as opposed to a show's title that happens to be in quotes."""
+    return line.startswith(_QUOTE_STARTS) and line.rstrip('"”’\' ').endswith(('.', '!', '?', '…'))
 
 
 def _read_show(lines):
     """(title, run text, intro) from the description's lines, or None. The run is the line with a date
-    range; the title is the line before it (skipping the artist's quoted statement), or the text ahead of
+    range; the title is the line before it (skipping the artist's quoted statement, a quoted sentence), or the text ahead of
     the dates when they share a line."""
     for i, line in enumerate(lines):
         run = _RUN_RE.search(line)
@@ -36,7 +41,7 @@ def _read_show(lines):
             title, head = before, lines[:i]
         else:
             j = i - 1
-            while j >= 0 and lines[j].startswith(_QUOTE_STARTS):
+            while j >= 0 and _is_statement(lines[j]):
                 j -= 1
             if j < 0:
                 return None

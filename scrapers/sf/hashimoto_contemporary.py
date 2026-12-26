@@ -39,7 +39,8 @@ def scrape_hashimoto_contemporary(env='prod', region='sf'):
         if soup is None:
             logging.warning(f"Hashimoto Contemporary: could not fetch {url}; existing data kept.")
             continue
-        items = list(artlogic_items(soup, BASE_URL))
+        # A single show's page can carry other list items (a reception, a studio visit), which name no gallery
+        items = [i for i in artlogic_items(soup, BASE_URL) if i['location']]
         if not items and single_exhibition(soup):
             items = [single_exhibition(soup)]
         for item in items:

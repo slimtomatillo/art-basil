@@ -23,7 +23,9 @@ def scrape_spruth_magers_los_angeles(env='prod', region='la'):
         listing = Listing(env, region, VENUE, soup, url)
         # "Artist | Title | September 11–December 12, 2026 | Los Angeles | a paragraph | Explore now"
         for parts, start, end, i in dated_headings(lines, today, stops=STOPS, after=1):
-            if parts and i + 1 < len(lines) and lines[i + 1] == 'Los Angeles':
+            # an upcoming show can name its reception between the dates and the city
+            city = i + 2 if i + 1 < len(lines) and lines[i + 1].startswith('Public reception') else i + 1
+            if parts and city < len(lines) and lines[city] == 'Los Angeles':
                 listing.add(join_name(parts), start, end, anchor=parts[0], seen=seen)
         stored += listing.publish()
     if not fetched:

@@ -29,6 +29,19 @@ ARTCLOUD_SITES = {'wishboneart.com': '93234dda-ef42-40c2-a34a-f75b1565b3ee'}    
 _ARTCLOUD_PICTURE = 'https://cdn.artcld.com/img/w_640,h_640,c_fit/{id}.{ext}'
 
 
+def _fix_new_year(start, end, today):
+    """A run over New Year printed with the opening year ("12 novembre au 10 janvier 2026" for January 2027) reads
+    as ending a year ago. Move both dates on a year, only when that puts the show on now or about to open."""
+    if start and end and start.year < end.year and end < today:
+        try:
+            later = start.replace(year=start.year + 1), end.replace(year=end.year + 1)
+        except ValueError:
+            return start, end
+        if (later[0] - today).days <= 60 and later[1] >= today:
+            return later
+    return start, end
+
+
 def _name(title_lines):
     """The show's title, with its artist in front when it is a solo show ("Artist: Title")."""
     title, rest = title_lines[0], list(title_lines[1:])
@@ -124,7 +137,7 @@ def scrape_belgo_galleries(env='prod', region='mtl'):
         title_lines = [l for l in block[first:dated - ('Dates :' in block)]
                        if l not in _SKIP and not l.startswith('Commissaire')]
         venue = block[0].split(' | ')[0]
-        start, end = parse_date_text(text, today)
+        start, end = _fix_new_year(*parse_date_text(text, today), today)
         if title_lines and (start or end):
             link = tenant_links.get(venue, LISTING_URL)
             host = _site(link)
