@@ -4,15 +4,15 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-25: **910**. With their own picture: **882** (97%). Showing the venue's logo instead: **7**. No picture at all: **21**.
+Current and upcoming events on 2026-12-26: **919**. With their own picture: **889** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
 | Region | Venue | Events | Own picture | Logo | None |
 |---|---|---:|---:|---:|---:|
+| `pdx` | Adams and Ollman | 5 | 0 | 0 | 5 |
 | `sf` | Jessica Silverman Gallery | 4 | 0 | 4 | 0 |
 | `nyc` | Queens Museum | 6 | 3 | 0 | 3 |
-| `pdx` | Adams and Ollman | 3 | 0 | 0 | 3 |
 | `sf` | Marin Society of Artists | 4 | 1 | 3 | 0 |
 | `la` | Long Beach Museum of Art | 7 | 5 | 0 | 2 |
 | `ist` | Elgiz Museum of Contemporary Art | 1 | 0 | 0 | 1 |
@@ -31,6 +31,14 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 ### Events without a picture of their own
 
+**Adams and Ollman** (`pdx`)
+
+- [Peter Gallo](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
+- [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
+- [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
+- [Jay Heikes: Raspberry Puree](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-26
+- [Peter Gallo: Works on Paper (1987–2027)](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-26
+
 **Jessica Silverman Gallery** (`sf`)
 
 - [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-12-20
@@ -43,12 +51,6 @@ Venues with events that have no picture of their own, most first. Worth a look n
 - [¡Te Amo Porque S.O.S. Pueblo!: Altares Ocultos de Duelo y Memoria (Hidden Altars of Grief and Remembrance)](https://queensmuseum.org/exhibition/te-amo-porque-sos-pueblo-altares-ocultos-de-duelo-y-memoria-hidden-altars-of-grief-and-remembrance/): blank; page last checked 2026-12-13
 - [Community Ofrenda: Where Memory Becomes Home](https://queensmuseum.org/exhibition/community-ofrenda-altar-where-memory-becomes-home-2026/): blank; page last checked 2026-12-13
 - [Collection Spotlight: The Panorama Archives](https://queensmuseum.org/exhibition/collection-spotlight-the-panorama-archives-2026/): blank; page last checked 2026-12-13
-
-**Adams and Ollman** (`pdx`)
-
-- [Peter Gallo](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
-- [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
-- [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
 
 **Marin Society of Artists** (`sf`)
 
@@ -95,7 +97,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Oregon Contemporary** (`pdx`)
 
-- [A Person Ssspeaking](https://www.oregoncontemporary.org/on-view-and-upcoming): blank; page last checked 2026-12-12
+- [A Person Ssspeaking](https://www.oregoncontemporary.org/on-view-and-upcoming): blank; page last checked 2026-12-26
 
 **PDX Contemporary Art** (`pdx`)
 
