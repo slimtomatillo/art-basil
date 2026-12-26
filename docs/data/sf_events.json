@@ -44852,14 +44852,15 @@
             "image_checked": "2026-11-04",
             "hash": "39b9f740c00c7ef0186dd01cd7bd4d91"
         },
-        "In the new year two solo exhibitions featuring-Manna Gallery": {
-            "name": "In the new year two solo exhibitions featuring",
+        "Erik Friedman: Azurescens-Manna Gallery": {
+            "name": "Erik Friedman: Azurescens",
             "venue": "Manna Gallery",
-            "description": "Erik Friedman and Elena Godina, the Juror\u2019s Choice Award winner from Everything Must Go . 473 25th St Oakland Ca 94612 | info@mannagallery.com | 510 905 6330 Saturday 12 - 5 pm \u00b7 First Fridays 5 - 8 pm",
+            "description": "Azurescens, a solo exhibition of new work by Erik Friedman. In drawings made with gouache, acrylic ink, graphite, and colored pencil, Friedman explores perception, memory, and personal transformation through layered forms and luminous, shifting spaces. The series grew from a period of introspection and affirmation, translating experiences that resist ordinary language into images on paper.",
             "tags": [
                 "exhibition",
                 "future",
                 "gallery",
+                "drawing",
                 "free"
             ],
             "phase": "future",
@@ -44870,17 +44871,46 @@
             "ongoing": false,
             "links": [
                 {
-                    "link": "https://mannagallery.com/upcoming",
+                    "link": "https://mannagallery.com/current-1",
                     "description": "Event Page"
                 },
                 {
-                    "link": "https://img1.wsimg.com/isteam/ip/d8797a63-cb1c-4ca8-9192-1ae2fd3d2864/Elena%20Godina-before%20it%20falls-web%20-%20Elena%20Godin.jpg/:/rs=w:1240,cg:true,m",
+                    "link": "https://img1.wsimg.com/isteam/ip/d8797a63-cb1c-4ca8-9192-1ae2fd3d2864/1-f8f904a.jpg/:/rs=w:1240,h:620,cg:true,m/cr=w:1240,h:620",
                     "description": "Image"
                 }
             ],
-            "last_updated": "2026-12-02 11:06:55",
-            "image_checked": "2026-11-04",
-            "hash": "8d887bf71a58ada35b575a0095e82ab6"
+            "last_updated": "2026-12-26 17:26:52",
+            "hash": "89b49607c831b21fe49bec58278decf9"
+        },
+        "Elena Godina: The Shape of Blooming-Manna Gallery": {
+            "name": "Elena Godina: The Shape of Blooming",
+            "venue": "Manna Gallery",
+            "description": "The Shape of Blooming, a solo exhibition featuring paintings by Ukrainian artist and designer Elena Godina. Inspired by California\u2019s coastal flora and her transition from her native Crimea to the Bay Area, Godina enlarges botanical forms to reveal their architectural complexity and distills them into geometric shapes. The large-format paintings pair bold, high-contrast compositions with vibrant co",
+            "tags": [
+                "exhibition",
+                "future",
+                "gallery",
+                "painting",
+                "free"
+            ],
+            "phase": "future",
+            "dates": {
+                "start": "2027-01-09",
+                "end": "2027-02-20"
+            },
+            "ongoing": false,
+            "links": [
+                {
+                    "link": "https://mannagallery.com/current-1",
+                    "description": "Event Page"
+                },
+                {
+                    "link": "https://img1.wsimg.com/isteam/ip/d8797a63-cb1c-4ca8-9192-1ae2fd3d2864/Elena%20Godina-Leucadendron-web%20-%20Elena%20Godina.jpg/:/rs=w:1240,cg:true,m",
+                    "description": "Image"
+                }
+            ],
+            "last_updated": "2026-12-26 17:26:52",
+            "hash": "acb05c9c7c679f613525248595441baa"
         }
     },
     "Helvella Art": {
