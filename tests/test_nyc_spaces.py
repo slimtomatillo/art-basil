@@ -157,6 +157,14 @@ class PioneerWorksTest(unittest.TestCase):
                '<p>On View</p><p>ONGOING</p><a href="/exhibitions/ukr"><span>Molly Gochman: UKR|RUS</span></a>'
                '<p>Past Exhibitions</p><p>June 21 - Aug 9, 2026</p><a href="/exhibitions/animal"><span>ANIMAL</span><span>Ash Fure</span></a></main>')
 
+    def test_without_a_current_section_the_dated_show_under_on_view_is_read(self):
+        page = ('<main><p>On View</p><p>Ongoing</p><a href="/on-view/test-bed"><span>Test Bed</span></a>'
+                '<p>August 2026 - February 2027</p><a href="/on-view/dead-gods"><span>Jemila MacEwan: Dead Gods</span></a>'
+                '<p>Past Exhibitions</p><p>June 21 - Aug 9, 2026</p><a href="/exhibitions/animal"><span>ANIMAL</span></a></main>')
+        shows = run(pioneer_works, 'scrape_pioneer_works', {pioneer_works.PAGE_URL: page})
+        self.assertEqual(list(shows), ['Jemila MacEwan: Dead Gods'])
+        self.assertEqual(shows['Jemila MacEwan: Dead Gods']['dates'], {'start': dt.date(2026, 8, 1), 'end': dt.date(2027, 2, 28)})
+
     def test_current_shows_are_read_by_their_lines_ongoing_and_past_are_not(self):
         shows = run(pioneer_works, 'scrape_pioneer_works', {pioneer_works.PAGE_URL: self.LISTING})
         self.assertEqual(sorted(shows), ["There's no me without you", 'Tuomas A. Laitinen: Siphon'])
