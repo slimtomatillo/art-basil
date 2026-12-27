@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-26: **919**. With their own picture: **889** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
+Current and upcoming events on 2026-12-27: **919**. With their own picture: **889** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -48,9 +48,9 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Queens Museum** (`nyc`)
 
-- [¡Te Amo Porque S.O.S. Pueblo!: Altares Ocultos de Duelo y Memoria (Hidden Altars of Grief and Remembrance)](https://queensmuseum.org/exhibition/te-amo-porque-sos-pueblo-altares-ocultos-de-duelo-y-memoria-hidden-altars-of-grief-and-remembrance/): blank; page last checked 2026-12-13
-- [Community Ofrenda: Where Memory Becomes Home](https://queensmuseum.org/exhibition/community-ofrenda-altar-where-memory-becomes-home-2026/): blank; page last checked 2026-12-13
-- [Collection Spotlight: The Panorama Archives](https://queensmuseum.org/exhibition/collection-spotlight-the-panorama-archives-2026/): blank; page last checked 2026-12-13
+- [¡Te Amo Porque S.O.S. Pueblo!: Altares Ocultos de Duelo y Memoria (Hidden Altars of Grief and Remembrance)](https://queensmuseum.org/exhibition/te-amo-porque-sos-pueblo-altares-ocultos-de-duelo-y-memoria-hidden-altars-of-grief-and-remembrance/): blank; page last checked 2026-12-27
+- [Community Ofrenda: Where Memory Becomes Home](https://queensmuseum.org/exhibition/community-ofrenda-altar-where-memory-becomes-home-2026/): blank; page last checked 2026-12-27
+- [Collection Spotlight: The Panorama Archives](https://queensmuseum.org/exhibition/collection-spotlight-the-panorama-archives-2026/): blank; page last checked 2026-12-27
 
 **Marin Society of Artists** (`sf`)
 
@@ -81,11 +81,11 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Art Mûr** (`mtl`)
 
-- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-13
+- [Jean-Robert Drouillard](https://artmur.com/en/upcoming-exhibitions/): blank; page last checked 2026-12-27
 
 **Dia Chelsea** (`nyc`)
 
-- [David Lamelas: The Machine](https://diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition): blank; page last checked 2026-12-13
+- [David Lamelas: The Machine](https://diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition): blank; page last checked 2026-12-27
 
 **Jane Lombard Gallery** (`nyc`)
 
@@ -105,7 +105,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Portland Art Museum** (`pdx`)
 
-- [Titus Kaphar: Ascension](https://portlandartmuseum.org/event/titus-kaphar-ascension/): blank; page last checked 2026-12-13
+- [Titus Kaphar: Ascension](https://portlandartmuseum.org/event/titus-kaphar-ascension/): blank; page last checked 2026-12-27
 
 **Waterstone Gallery** (`pdx`)
 
