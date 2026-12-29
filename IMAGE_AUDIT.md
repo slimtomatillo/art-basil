@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-28: **917**. With their own picture: **887** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
+Current and upcoming events on 2026-12-29: **916**. With their own picture: **886** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -33,9 +33,9 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Adams and Ollman** (`pdx`)
 
-- [Peter Gallo](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
-- [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
-- [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-15
+- [Peter Gallo](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-29
+- [Bethann Parker](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-29
+- [Conny Purtill: The Ground](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-29
 - [Jay Heikes: Raspberry Puree](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-26
 - [Peter Gallo: Works on Paper (1987–2027)](https://adamsandollman.com/Upcoming-Exhibitions): blank; page last checked 2026-12-26
 
