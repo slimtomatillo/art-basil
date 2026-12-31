@@ -4,7 +4,7 @@ Written by `image_audit.py` on every daily run; do not edit by hand.
 
 ## Event pictures
 
-Current and upcoming events on 2026-12-30: **916**. With their own picture: **886** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
+Current and upcoming events on 2026-12-31: **917**. With their own picture: **887** (97%). Showing the venue's logo instead: **7**. No picture at all: **23**.
 
 Venues with events that have no picture of their own, most first. Worth a look now and then: the venue may have a better picture on its site, or its scraper may need to read one (see OPERATIONS.md, "Event images").
 
@@ -43,7 +43,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 - [Koak](https://jessicasilvermangallery.com/online-shows/koak/): venue logo; page last checked 2026-12-20
 - [Atsushi Kaga](https://jessicasilvermangallery.com/online-shows/atsushi-kaga/): venue logo; page last checked 2026-12-20
-- [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-17
+- [Tia Salmela Keobounpheng: Look Both Ways](https://jessicasilvermangallery.com/online-shows/tia-salmela-keobounpheng/): venue logo; page last checked 2026-12-31
 - [Clare Rojas: Seeing is Believing](https://jessicasilvermangallery.com/online-shows/clare-rojas/): venue logo; page last checked 2026-12-18
 
 **Queens Museum** (`nyc`)
@@ -89,7 +89,7 @@ Venues with events that have no picture of their own, most first. Worth a look n
 
 **Jane Lombard Gallery** (`nyc`)
 
-- [JLG Projects + Design](https://www.janelombardgallery.com/exhibitions/102-jlg-projects-design/): blank; page last checked 2026-12-17
+- [JLG Projects + Design](https://www.janelombardgallery.com/exhibitions/102-jlg-projects-design/): blank; page last checked 2026-12-31
 
 **Nationale** (`pdx`)
 
