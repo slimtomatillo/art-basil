@@ -3645,15 +3645,15 @@
             "description": "Les peintures d\u2019Aline Setton empruntent le langage de l\u2019architecture tout en refusant de se soumettre \u00e0 sa logique. Murs, fen\u00eatres, terrasses, piscines, colonnes et passages \u00e9voquent des espaces que l\u2019on pourrait parcourir ou habiter, mais ces structures ne se r\u00e9solvent jamais tout \u00e0 fait en lieux coh\u00e9rents. Des fragments d\u2019architecture,...",
             "tags": [
                 "exhibition",
-                "current",
+                "past",
                 "gallery",
                 "architecture",
                 "free"
             ],
-            "phase": "current",
+            "phase": "past",
             "dates": {
-                "start": "2026-11-14",
-                "end": null
+                "start": "2026-10-08",
+                "end": "2026-10-31"
             },
             "ongoing": false,
             "links": [
